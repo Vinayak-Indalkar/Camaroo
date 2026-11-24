@@ -807,10 +807,15 @@ table th,
   transition: all 0.15s ease;
 }
 
+.dt-filter-input:hover,
+.dt-filter-select:hover {
+  border-color: #00A4B7 !important;
+}
+
 .dt-filter-input:focus,
 .dt-filter-select:focus {
   outline: none;
-  border-color: #00A4B7;
+  border-color: #00A4B7 !important;
   box-shadow: 0 0 0 3px rgba(0, 164, 183, 0.1);
 }
 
@@ -1632,11 +1637,17 @@ body, #erp-app-shell, .bg-\[\#F4F5F7\] {
 
 /* Form Controls with 3:1 Non-Text Boundary Contrast */
 input, select, textarea {
-  border-color: #CBD5E1 !important;
+  border-color: #CBD5E1;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, background-color 0.15s ease-in-out !important;
+}
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+select:not(:disabled):hover,
+textarea:not(:disabled):not([readonly]):hover {
+  border-color: #00A4B7 !important;
 }
 input:focus, select:focus, textarea:focus {
-  border-color: #0284C7 !important;
-  outline: 2px solid #0284C7 !important;
+  border-color: #00A4B7 !important;
+  outline: 2px solid #00A4B7 !important;
   outline-offset: 1px !important;
 }
 
@@ -1699,6 +1710,16 @@ html.theme-dark textarea {
   background-color: #0F172A !important;
   color: #F8FAFC !important;
   border-color: #334155 !important;
+}
+
+html.theme-dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+html.theme-dark select:not(:disabled):hover,
+html.theme-dark textarea:not(:disabled):not([readonly]):hover,
+html.theme-dark .erp-input:not(:disabled):not([readonly]):hover,
+html.theme-dark .form-input:not(:disabled):not([readonly]):hover,
+html.theme-dark .form-select:not(:disabled):hover,
+html.theme-dark .form-textarea:not(:disabled):not([readonly]):hover {
+  border-color: #00A4B7 !important;
 }
 
 html.theme-dark input::placeholder,
@@ -1845,7 +1866,7 @@ textarea,
   padding: 7px 12px !important;
   min-height: 38px !important;
   box-sizing: border-box !important;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, background-color 0.15s ease-in-out !important;
   outline: none !important;
 }
 
@@ -1854,13 +1875,112 @@ textarea {
   resize: vertical;
 }
 
+/* Form field hover state - Global across entire application */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+select:not(:disabled):hover,
+textarea:not(:disabled):not([readonly]):hover,
+.erp-input:not(:disabled):not([readonly]):hover,
+.form-input:not(:disabled):not([readonly]):hover,
+.form-select:not(:disabled):hover,
+.form-textarea:not(:disabled):not([readonly]):hover,
+.dt-filter-input:not(:disabled):hover,
+.dt-filter-select:not(:disabled):hover,
+.dt-top-filter-body input:not(:disabled):not([readonly]):hover,
+.dt-top-filter-body select:not(:disabled):hover,
+.dt-rows-per-page:not(:disabled):hover,
+.erp-date-input:not(:disabled):hover,
+#erp-dropdown-search-input:not(:disabled):hover,
+#audit-search-input:not(:disabled):hover,
+#menu-dropdown-search:not(:disabled):hover {
+  border-color: #00A4B7 !important;
+}
+
+/* Search & Filters Fields Explicit Hover State */
+.dt-top-filter-card input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+.dt-top-filter-card select:not(:disabled),
+.dt-top-filter-card textarea:not(:disabled),
+.dt-top-filter-body input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+.dt-top-filter-body select:not(:disabled),
+.dt-top-filter-body textarea:not(:disabled),
+[id*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+[id*="filter-body"] select:not(:disabled),
+[class*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+[class*="filter-body"] select:not(:disabled),
+.dt-filter-input:not(:disabled),
+.dt-filter-select:not(:disabled),
+#login-email,
+#login-password,
+#login-form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not(:disabled) {
+  transition: border-color 0.15s ease-in-out, background-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out !important;
+}
+
+.dt-top-filter-card:hover {
+  border-color: #CBD5E1;
+}
+
+.dt-top-filter-card input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+.dt-top-filter-card select:not(:disabled):hover,
+.dt-top-filter-card textarea:not(:disabled):hover,
+.dt-top-filter-body input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+.dt-top-filter-body select:not(:disabled):hover,
+.dt-top-filter-body textarea:not(:disabled):hover,
+#sales-dash-flt-body input:not(:disabled):hover,
+#sales-dash-flt-body select:not(:disabled):hover,
+#rm-filter-body input:not(:disabled):hover,
+#rm-filter-body select:not(:disabled):hover,
+#comm-filter-body input:not(:disabled):hover,
+#comm-filter-body select:not(:disabled):hover,
+[id*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+[id*="filter-body"] select:not(:disabled):hover,
+[class*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+[class*="filter-body"] select:not(:disabled):hover,
+.dt-filter-input:not(:disabled):hover,
+.dt-filter-select:not(:disabled):hover,
+.dt-top-date-input:not(:disabled):hover,
+.dt-top-center-select:not(:disabled):hover,
+.dt-top-supplier-select:not(:disabled):hover,
+.dt-top-plant-select:not(:disabled):hover,
+#flt-exporter:hover,
+#flt-consignee:hover,
+#flt-brand:hover,
+#flt-country:hover,
+#flt-year:hover,
+#flt-from-date:hover,
+#flt-to-date:hover,
+#comm-station-filter:hover,
+#comm-year-filter:hover,
+#comm-month-filter:hover,
+#login-email:hover,
+#login-password:hover,
+#login-form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not(:disabled):hover {
+  border-color: #00A4B7 !important;
+  background-color: #FFFFFF !important;
+}
+
+/* Checkboxes and Radios Hover State */
+input[type="checkbox"]:not(:disabled):hover,
+input[type="radio"]:not(:disabled):hover {
+  cursor: pointer !important;
+  outline: 2px solid rgba(0, 164, 183, 0.4) !important;
+  outline-offset: 1px !important;
+}
+
+/* File Input Hover */
+input[type="file"]:not(:disabled):hover {
+  cursor: pointer !important;
+  border-color: #00A4B7 !important;
+}
+
 /* Form field focus state */
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
 select:focus,
 textarea:focus,
-.erp-input:focus {
+.erp-input:focus,
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
   border-color: #00A4B7 !important;
-  box-shadow: 0 0 0 2px rgba(3, 105, 161, 0.15) !important;
+  box-shadow: 0 0 0 2px rgba(0, 164, 183, 0.2) !important;
   outline: none !important;
 }
 
@@ -2609,7 +2729,7 @@ div:has(> h1) {
   text-transform: none !important;
 }
 #erp-dropdown-search-input:hover {
-  border-color: #94A3B8 !important;
+  border-color: #00A4B7 !important;
 }
 #erp-dropdown-search-input:focus {
   border-color: #00A4B7 !important;

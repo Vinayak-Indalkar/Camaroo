@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORTS = [8080, 3000, 5000, 5173, 8000, 8081];
+const PORT = 8080;
 const HOST = '0.0.0.0';
 
 const MIME_TYPES = {
@@ -75,15 +75,15 @@ function requestHandler(req, res) {
   });
 }
 
-// Start listeners across all ports
-PORTS.forEach(port => {
-  try {
-    const s = http.createServer(requestHandler);
-    s.listen(port, HOST, () => {
-      console.log(`[Devi Fisheries ERP] Active on http://localhost:${port} and http://127.0.0.1:${port}`);
-    });
-    s.on('error', (e) => {
-      // Port in use or restricted, quietly ignore
-    });
-  } catch (e) {}
-});
+// Start listener on port 8080
+try {
+  const s = http.createServer(requestHandler);
+  s.listen(PORT, HOST, () => {
+    console.log(`[Devi Fisheries ERP] Active on http://localhost:${PORT} and http://127.0.0.1:${PORT}`);
+  });
+  s.on('error', (e) => {
+    console.error(`[Server Error] Port ${PORT} failed:`, e.message);
+  });
+} catch (e) {
+  console.error('[Server Error]:', e);
+}

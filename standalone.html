@@ -874,10 +874,15 @@ table th,
   transition: all 0.15s ease;
 }
 
+.dt-filter-input:hover,
+.dt-filter-select:hover {
+  border-color: #00A4B7 !important;
+}
+
 .dt-filter-input:focus,
 .dt-filter-select:focus {
   outline: none;
-  border-color: #00A4B7;
+  border-color: #00A4B7 !important;
   box-shadow: 0 0 0 3px rgba(0, 164, 183, 0.1);
 }
 
@@ -1699,11 +1704,17 @@ body, #erp-app-shell, .bg-\[\#F4F5F7\] {
 
 /* Form Controls with 3:1 Non-Text Boundary Contrast */
 input, select, textarea {
-  border-color: #CBD5E1 !important;
+  border-color: #CBD5E1;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, background-color 0.15s ease-in-out !important;
+}
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+select:not(:disabled):hover,
+textarea:not(:disabled):not([readonly]):hover {
+  border-color: #00A4B7 !important;
 }
 input:focus, select:focus, textarea:focus {
-  border-color: #0284C7 !important;
-  outline: 2px solid #0284C7 !important;
+  border-color: #00A4B7 !important;
+  outline: 2px solid #00A4B7 !important;
   outline-offset: 1px !important;
 }
 
@@ -1766,6 +1777,16 @@ html.theme-dark textarea {
   background-color: #0F172A !important;
   color: #F8FAFC !important;
   border-color: #334155 !important;
+}
+
+html.theme-dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+html.theme-dark select:not(:disabled):hover,
+html.theme-dark textarea:not(:disabled):not([readonly]):hover,
+html.theme-dark .erp-input:not(:disabled):not([readonly]):hover,
+html.theme-dark .form-input:not(:disabled):not([readonly]):hover,
+html.theme-dark .form-select:not(:disabled):hover,
+html.theme-dark .form-textarea:not(:disabled):not([readonly]):hover {
+  border-color: #00A4B7 !important;
 }
 
 html.theme-dark input::placeholder,
@@ -1912,7 +1933,7 @@ textarea,
   padding: 7px 12px !important;
   min-height: 38px !important;
   box-sizing: border-box !important;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease !important;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out, background-color 0.15s ease-in-out !important;
   outline: none !important;
 }
 
@@ -1921,13 +1942,112 @@ textarea {
   resize: vertical;
 }
 
+/* Form field hover state - Global across entire application */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+select:not(:disabled):hover,
+textarea:not(:disabled):not([readonly]):hover,
+.erp-input:not(:disabled):not([readonly]):hover,
+.form-input:not(:disabled):not([readonly]):hover,
+.form-select:not(:disabled):hover,
+.form-textarea:not(:disabled):not([readonly]):hover,
+.dt-filter-input:not(:disabled):hover,
+.dt-filter-select:not(:disabled):hover,
+.dt-top-filter-body input:not(:disabled):not([readonly]):hover,
+.dt-top-filter-body select:not(:disabled):hover,
+.dt-rows-per-page:not(:disabled):hover,
+.erp-date-input:not(:disabled):hover,
+#erp-dropdown-search-input:not(:disabled):hover,
+#audit-search-input:not(:disabled):hover,
+#menu-dropdown-search:not(:disabled):hover {
+  border-color: #00A4B7 !important;
+}
+
+/* Search & Filters Fields Explicit Hover State */
+.dt-top-filter-card input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+.dt-top-filter-card select:not(:disabled),
+.dt-top-filter-card textarea:not(:disabled),
+.dt-top-filter-body input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+.dt-top-filter-body select:not(:disabled),
+.dt-top-filter-body textarea:not(:disabled),
+[id*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+[id*="filter-body"] select:not(:disabled),
+[class*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled),
+[class*="filter-body"] select:not(:disabled),
+.dt-filter-input:not(:disabled),
+.dt-filter-select:not(:disabled),
+#login-email,
+#login-password,
+#login-form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not(:disabled) {
+  transition: border-color 0.15s ease-in-out, background-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out !important;
+}
+
+.dt-top-filter-card:hover {
+  border-color: #CBD5E1;
+}
+
+.dt-top-filter-card input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+.dt-top-filter-card select:not(:disabled):hover,
+.dt-top-filter-card textarea:not(:disabled):hover,
+.dt-top-filter-body input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+.dt-top-filter-body select:not(:disabled):hover,
+.dt-top-filter-body textarea:not(:disabled):hover,
+#sales-dash-flt-body input:not(:disabled):hover,
+#sales-dash-flt-body select:not(:disabled):hover,
+#rm-filter-body input:not(:disabled):hover,
+#rm-filter-body select:not(:disabled):hover,
+#comm-filter-body input:not(:disabled):hover,
+#comm-filter-body select:not(:disabled):hover,
+[id*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+[id*="filter-body"] select:not(:disabled):hover,
+[class*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+[class*="filter-body"] select:not(:disabled):hover,
+.dt-filter-input:not(:disabled):hover,
+.dt-filter-select:not(:disabled):hover,
+.dt-top-date-input:not(:disabled):hover,
+.dt-top-center-select:not(:disabled):hover,
+.dt-top-supplier-select:not(:disabled):hover,
+.dt-top-plant-select:not(:disabled):hover,
+#flt-exporter:hover,
+#flt-consignee:hover,
+#flt-brand:hover,
+#flt-country:hover,
+#flt-year:hover,
+#flt-from-date:hover,
+#flt-to-date:hover,
+#comm-station-filter:hover,
+#comm-year-filter:hover,
+#comm-month-filter:hover,
+#login-email:hover,
+#login-password:hover,
+#login-form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not(:disabled):hover {
+  border-color: #00A4B7 !important;
+  background-color: #FFFFFF !important;
+}
+
+/* Checkboxes and Radios Hover State */
+input[type="checkbox"]:not(:disabled):hover,
+input[type="radio"]:not(:disabled):hover {
+  cursor: pointer !important;
+  outline: 2px solid rgba(0, 164, 183, 0.4) !important;
+  outline-offset: 1px !important;
+}
+
+/* File Input Hover */
+input[type="file"]:not(:disabled):hover {
+  cursor: pointer !important;
+  border-color: #00A4B7 !important;
+}
+
 /* Form field focus state */
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
 select:focus,
 textarea:focus,
-.erp-input:focus {
+.erp-input:focus,
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
   border-color: #00A4B7 !important;
-  box-shadow: 0 0 0 2px rgba(3, 105, 161, 0.15) !important;
+  box-shadow: 0 0 0 2px rgba(0, 164, 183, 0.2) !important;
   outline: none !important;
 }
 
@@ -2676,7 +2796,7 @@ div:has(> h1) {
   text-transform: none !important;
 }
 #erp-dropdown-search-input:hover {
-  border-color: #94A3B8 !important;
+  border-color: #00A4B7 !important;
 }
 #erp-dropdown-search-input:focus {
   border-color: #00A4B7 !important;
@@ -6762,7 +6882,7 @@ class DataTable {
           <div class="dt-top-filter-body mt-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 12px !important;">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT CENTER</label>
-              <select class="dt-top-center-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="dt-top-center-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="ALL">All Centers (Select)</option>
                 <option value="Bhimavaram Center #1">Bhimavaram Center #1</option>
                 <option value="Kakinada Sea Intake #2">Kakinada Sea Intake #2</option>
@@ -6775,7 +6895,7 @@ class DataTable {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT SUPPLIER</label>
-              <select class="dt-top-supplier-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="dt-top-supplier-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="ALL">All Suppliers (Select)</option>
                 <option value="Godavari Coastal Aqua Farms">Godavari Coastal Aqua Farms</option>
                 <option value="Sagar Marine Hatcheries">Sagar Marine Hatcheries</option>
@@ -6788,7 +6908,7 @@ class DataTable {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT ARRIVAL PLANT</label>
-              <select class="dt-top-plant-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="dt-top-plant-select w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="ALL">All Arrival Plants (Select)</option>
                 <option value="DFL UNIT-1 (VSP)">DFL UNIT-1 (VSP)</option>
                 <option value="DFL UNIT-2 (KKD)">DFL UNIT-2 (KKD)</option>
@@ -6802,7 +6922,7 @@ class DataTable {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" value="2026-10-06" class="dt-top-date-input erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+                <input type="date" value="2026-10-06" class="dt-top-date-input erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors" />
               </div>
             </div>
 
@@ -12949,7 +13069,7 @@ const LoginView = {
                     id="login-email" 
                     required 
                     value="${emailVal}" 
-                    class="w-full text-xs px-3.5 py-2.5 bg-[#FAFBFC] border border-[#DFE1E6] rounded-xl focus:bg-white focus:outline-none focus:border-[#0284C7] focus:ring-1 focus:ring-[#0284C7] transition-all"
+                    class="w-full text-xs px-3.5 py-2.5 bg-[#FAFBFC] hover:bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded-xl focus:bg-white focus:outline-none focus:border-[#00A4B7] focus:ring-1 focus:ring-[#00A4B7] transition-all"
                   />
                 </div>
 
@@ -12961,7 +13081,7 @@ const LoginView = {
                       id="login-password" 
                       required 
                       value="${pwdVal}" 
-                      class="w-full text-xs px-3.5 py-2.5 pr-10 bg-[#FAFBFC] border border-[#DFE1E6] rounded-xl focus:bg-white focus:outline-none focus:border-[#0284C7] focus:ring-1 focus:ring-[#0284C7] transition-all"
+                      class="w-full text-xs px-3.5 py-2.5 pr-10 bg-[#FAFBFC] hover:bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded-xl focus:bg-white focus:outline-none focus:border-[#00A4B7] focus:ring-1 focus:ring-[#00A4B7] transition-all"
                     />
                     <button 
                       type="button" 
@@ -13455,7 +13575,7 @@ const PurchaseView = {
         </div>
         
         <!-- Main Dashboard Header Card with Collapsible Filters -->
-        <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
+        <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
           <div class="flex items-center justify-between pb-1">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
@@ -13475,10 +13595,10 @@ const PurchaseView = {
           </div>
 
           <!-- Collapsible Filter Inputs Grid -->
-          <div id="rm-filter-body" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
+          <div id="rm-filter-body" class="dt-top-filter-body mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Species (Select)</option>
                 <option selected>Vannamei (VM)</option>
                 <option>Black Tiger (BT)</option>
@@ -13488,7 +13608,7 @@ const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CENTER</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Centers (Select)</option>
                 <option>Bhimavaram Center #1</option>
                 <option>Kakinada Sea Intake #2</option>
@@ -13498,7 +13618,7 @@ const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Plants (Select)</option>
                 <option>DFL UNIT-5 (JPT)</option>
                 <option>DFL UNIT-3 (PSP)</option>
@@ -13510,14 +13630,14 @@ const PurchaseView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" value="2026-10-05" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" value="2026-10-05" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -14071,7 +14191,7 @@ const PurchaseView = {
         </div>
 
         <!-- Collapsible Search & Filters Card -->
-        <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
+        <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
           <div class="flex items-center justify-between pb-1">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"></path></svg>
@@ -14091,10 +14211,10 @@ const PurchaseView = {
           </div>
 
           <!-- Collapsible Filter Inputs Grid -->
-          <div id="comm-filter-body" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
+          <div id="comm-filter-body" class="dt-top-filter-body mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PURCHASE STATION</label>
-              <select id="comm-station-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-station-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="ALL">All Purchase Station</option>
                 <option value="SKM">Srikakulam Station (SKM)</option>
                 <option value="RPL">Rajahmundry Plant (RPL)</option>
@@ -14106,7 +14226,7 @@ const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="comm-year-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-year-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="2026">2026</option>
                 <option value="2025">2025</option>
                 <option value="2024">2024</option>
@@ -14115,7 +14235,7 @@ const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MONTH</label>
-              <select id="comm-month-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-month-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="October">October</option>
                 <option value="September">September</option>
                 <option value="August">August</option>
@@ -72192,10 +72312,10 @@ const SalesView = {
                 </button>
               </div>
             </div>
-            <div id="sales-dash-flt-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+            <div id="sales-dash-flt-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Exporter:</label>
-                <select id="flt-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="DEVI FISHERIES LIMITED" selected>DEVI FISHERIES LIMITED</option>
                   <option value="DEVI MARINE FOOD EXPORTS">DEVI MARINE FOOD EXPORTS</option>
                   <option value="DEVI AQUA PRODUCTS">DEVI AQUA PRODUCTS</option>
@@ -72203,7 +72323,7 @@ const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Consignee:</label>
-                <select id="flt-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="Red Lobster Supply Chain LLC">Red Lobster Supply Chain LLC</option>
                   <option value="Maruha Nichiro Corporation">Maruha Nichiro Corporation</option>
@@ -72214,7 +72334,7 @@ const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Brand:</label>
-                <select id="flt-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="Devi Classic">Devi Classic</option>
                   <option value="Portico Classic">Portico Classic</option>
@@ -72225,7 +72345,7 @@ const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Country:</label>
-                <select id="flt-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="U.S.A.">U.S.A.</option>
                   <option value="China">China</option>
@@ -72238,7 +72358,7 @@ const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Year:</label>
-                <select id="flt-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="Select Year">Select Year</option>
                   <option value="2026-2027" selected>2026-2027</option>
                   <option value="2025-2026">2025-2026</option>
@@ -72247,19 +72367,18 @@ const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">From Date</label>
-                <input type="date" id="flt-from-date" value="2026-04-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <input type="date" id="flt-from-date" value="2026-04-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs cursor-pointer transition-colors">
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">To Date</label>
-                <input type="date" id="flt-to-date" value="2027-03-31" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <input type="date" id="flt-to-date" value="2027-03-31" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs cursor-pointer transition-colors">
               </div>
-            </div>
-            <!-- Search Button Centered Below Inputs (Matching Screenshot 1) -->
-            <div class="flex items-center justify-center pt-3 border-t border-[#F1F5F9] mt-3">
-              <button type="button" id="btn-sales-dash-search" class="btn-primary px-6 py-2 rounded-full text-xs font-bold inline-flex items-center gap-2 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer">
-                <span>Search</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </button>
+              <div class="flex items-end">
+                <button type="button" id="btn-sales-dash-search" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                  <span>Search</span>
+                </button>
+              </div>
             </div>
           </div>
 
@@ -72342,52 +72461,60 @@ const SalesView = {
               <span class="px-3.5 py-1 rounded-full text-[11px] font-extrabold tracking-wider uppercase bg-[#00A4B7] text-white shadow-2xs">Last 2 Days</span>
             </div>
 
-            <!-- Subcard: Filter Records (Screenshot 1) -->
-            <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 mb-4 shadow-2xs">
-              <div class="flex items-center gap-2 mb-3">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D]">Filter Records</h4>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs items-end">
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Start Date / Time</label>
-                  <div class="relative">
-                    <input type="text" id="log-start-time" value="10/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                  </div>
-                </div>
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">End Date / Time</label>
-                  <div class="relative">
-                    <input type="text" id="log-end-time" value="12/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                  </div>
-                </div>
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Module</label>
-                  <select id="log-module-select" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <option value="ALL" selected>All Modules</option>
-                    <option value="QUALITY CONTROL">Quality Control</option>
-                    <option value="SALES / EXPORT">Sales / Export</option>
-                    <option value="PURCHASE">Purchase</option>
-                    <option value="PRE-PROCESSING">Pre-Processing</option>
-                    <option value="PRODUCTION">Production</option>
-                  </select>
-                </div>
+            <!-- Subcard: Filter Records (Matching Enterprise Design System) -->
+            <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 mb-4 shadow-xs transition-all duration-200">
+              <div class="flex items-center justify-between pb-1">
                 <div class="flex items-center gap-2">
-                  <button type="button" id="btn-log-apply" class="btn-primary px-4 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px]">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
-                    <span>Apply Filters</span>
-                  </button>
-                  <button type="button" id="btn-log-reset" class="btn-secondary px-3 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1 border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer h-[32px]">
+                  <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+                  <h4 class="text-xs font-bold text-[#172B4D]">Filter Records</h4>
+                </div>
+                <div class="inline-flex items-center gap-2">
+                  <button type="button" id="btn-log-reset" class="dt-action-btn dt-top-filter-reset-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Reset all filters">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-                    <span>Reset</span>
+                  </button>
+                  <button type="button" id="btn-log-toggle" class="dt-action-btn dt-top-filter-toggle-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Hide Filter">
+                    <svg class="w-3.5 h-3.5 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                   </button>
                 </div>
               </div>
-              <div class="text-[11px] text-[#64748B] mt-2.5 flex items-center gap-1.5">
-                <svg class="w-3.5 h-3.5 text-[#00A4B7] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>Rows are matched on the module's activity date/time. Where a business table has no insertion timestamp, the closest business date is used and is shown in the Date Source column.</span>
+              <div id="log-filter-body" class="dt-top-filter-body" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs items-end">
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Start Date / Time</label>
+                    <div class="relative">
+                      <input type="text" id="log-start-time" value="10/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">End Date / Time</label>
+                    <div class="relative">
+                      <input type="text" id="log-end-time" value="12/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Module</label>
+                    <select id="log-module-select" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <option value="ALL" selected>All Modules</option>
+                      <option value="QUALITY CONTROL">Quality Control</option>
+                      <option value="SALES / EXPORT">Sales / Export</option>
+                      <option value="PURCHASE">Purchase</option>
+                      <option value="PRE-PROCESSING">Pre-Processing</option>
+                      <option value="PRODUCTION">Production</option>
+                    </select>
+                  </div>
+                  <div class="flex items-end">
+                    <button type="button" id="btn-log-apply" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                      <span>Search</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="text-[11px] text-[#64748B] mt-2.5 flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 text-[#00A4B7] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <span>Rows are matched on the module's activity date/time. Where a business table has no insertion timestamp, the closest business date is used and is shown in the Date Source column.</span>
+                </div>
               </div>
             </div>
 
@@ -72673,7 +72800,14 @@ const SalesView = {
       // Insertion log filter
       const btnLogApply = container.querySelector('#btn-log-apply');
       const btnLogReset = container.querySelector('#btn-log-reset');
+      const btnLogToggle = container.querySelector('#btn-log-toggle');
+      const logFltBody = container.querySelector('#log-filter-body');
       const modSelect = container.querySelector('#log-module-select');
+
+      btnLogToggle?.addEventListener('click', () => {
+        logFltBody?.classList.toggle('hidden');
+        btnLogToggle.querySelector('svg')?.classList.toggle('-rotate-90');
+      });
 
       btnLogApply?.addEventListener('click', () => {
         const modVal = modSelect ? modSelect.value : 'ALL';

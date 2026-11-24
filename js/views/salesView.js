@@ -3144,10 +3144,10 @@ export const SalesView = {
                 </button>
               </div>
             </div>
-            <div id="sales-dash-flt-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+            <div id="sales-dash-flt-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Exporter:</label>
-                <select id="flt-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="DEVI FISHERIES LIMITED" selected>DEVI FISHERIES LIMITED</option>
                   <option value="DEVI MARINE FOOD EXPORTS">DEVI MARINE FOOD EXPORTS</option>
                   <option value="DEVI AQUA PRODUCTS">DEVI AQUA PRODUCTS</option>
@@ -3155,7 +3155,7 @@ export const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Consignee:</label>
-                <select id="flt-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="Red Lobster Supply Chain LLC">Red Lobster Supply Chain LLC</option>
                   <option value="Maruha Nichiro Corporation">Maruha Nichiro Corporation</option>
@@ -3166,7 +3166,7 @@ export const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Brand:</label>
-                <select id="flt-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="Devi Classic">Devi Classic</option>
                   <option value="Portico Classic">Portico Classic</option>
@@ -3177,7 +3177,7 @@ export const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Country:</label>
-                <select id="flt-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="All" selected>All</option>
                   <option value="U.S.A.">U.S.A.</option>
                   <option value="China">China</option>
@@ -3190,7 +3190,7 @@ export const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Year:</label>
-                <select id="flt-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <select id="flt-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
                   <option value="Select Year">Select Year</option>
                   <option value="2026-2027" selected>2026-2027</option>
                   <option value="2025-2026">2025-2026</option>
@@ -3199,19 +3199,18 @@ export const SalesView = {
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">From Date</label>
-                <input type="date" id="flt-from-date" value="2026-04-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <input type="date" id="flt-from-date" value="2026-04-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs cursor-pointer transition-colors">
               </div>
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">To Date</label>
-                <input type="date" id="flt-to-date" value="2027-03-31" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                <input type="date" id="flt-to-date" value="2027-03-31" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs cursor-pointer transition-colors">
               </div>
-            </div>
-            <!-- Search Button Centered Below Inputs (Matching Screenshot 1) -->
-            <div class="flex items-center justify-center pt-3 border-t border-[#F1F5F9] mt-3">
-              <button type="button" id="btn-sales-dash-search" class="btn-primary px-6 py-2 rounded-full text-xs font-bold inline-flex items-center gap-2 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer">
-                <span>Search</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </button>
+              <div class="flex items-end">
+                <button type="button" id="btn-sales-dash-search" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                  <span>Search</span>
+                </button>
+              </div>
             </div>
           </div>
 
@@ -3294,52 +3293,60 @@ export const SalesView = {
               <span class="px-3.5 py-1 rounded-full text-[11px] font-extrabold tracking-wider uppercase bg-[#00A4B7] text-white shadow-2xs">Last 2 Days</span>
             </div>
 
-            <!-- Subcard: Filter Records (Screenshot 1) -->
-            <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 mb-4 shadow-2xs">
-              <div class="flex items-center gap-2 mb-3">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D]">Filter Records</h4>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs items-end">
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Start Date / Time</label>
-                  <div class="relative">
-                    <input type="text" id="log-start-time" value="10/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                  </div>
-                </div>
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">End Date / Time</label>
-                  <div class="relative">
-                    <input type="text" id="log-end-time" value="12/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                  </div>
-                </div>
-                <div>
-                  <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Module</label>
-                  <select id="log-module-select" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
-                    <option value="ALL" selected>All Modules</option>
-                    <option value="QUALITY CONTROL">Quality Control</option>
-                    <option value="SALES / EXPORT">Sales / Export</option>
-                    <option value="PURCHASE">Purchase</option>
-                    <option value="PRE-PROCESSING">Pre-Processing</option>
-                    <option value="PRODUCTION">Production</option>
-                  </select>
-                </div>
+            <!-- Subcard: Filter Records (Matching Enterprise Design System) -->
+            <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 mb-4 shadow-xs transition-all duration-200">
+              <div class="flex items-center justify-between pb-1">
                 <div class="flex items-center gap-2">
-                  <button type="button" id="btn-log-apply" class="btn-primary px-4 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px]">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
-                    <span>Apply Filters</span>
-                  </button>
-                  <button type="button" id="btn-log-reset" class="btn-secondary px-3 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1 border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer h-[32px]">
+                  <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+                  <h4 class="text-xs font-bold text-[#172B4D]">Filter Records</h4>
+                </div>
+                <div class="inline-flex items-center gap-2">
+                  <button type="button" id="btn-log-reset" class="dt-action-btn dt-top-filter-reset-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Reset all filters">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-                    <span>Reset</span>
+                  </button>
+                  <button type="button" id="btn-log-toggle" class="dt-action-btn dt-top-filter-toggle-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Hide Filter">
+                    <svg class="w-3.5 h-3.5 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                   </button>
                 </div>
               </div>
-              <div class="text-[11px] text-[#64748B] mt-2.5 flex items-center gap-1.5">
-                <svg class="w-3.5 h-3.5 text-[#00A4B7] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                <span>Rows are matched on the module's activity date/time. Where a business table has no insertion timestamp, the closest business date is used and is shown in the Date Source column.</span>
+              <div id="log-filter-body" class="dt-top-filter-body" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs items-end">
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Start Date / Time</label>
+                    <div class="relative">
+                      <input type="text" id="log-start-time" value="10/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">End Date / Time</label>
+                    <div class="relative">
+                      <input type="text" id="log-end-time" value="12/11/2026, 06:02 pm" class="w-full text-xs pl-2.5 pr-8 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <svg class="w-4 h-4 text-[#5E6C84] absolute right-2.5 top-2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Module</label>
+                    <select id="log-module-select" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs transition-colors">
+                      <option value="ALL" selected>All Modules</option>
+                      <option value="QUALITY CONTROL">Quality Control</option>
+                      <option value="SALES / EXPORT">Sales / Export</option>
+                      <option value="PURCHASE">Purchase</option>
+                      <option value="PRE-PROCESSING">Pre-Processing</option>
+                      <option value="PRODUCTION">Production</option>
+                    </select>
+                  </div>
+                  <div class="flex items-end">
+                    <button type="button" id="btn-log-apply" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                      <span>Search</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="text-[11px] text-[#64748B] mt-2.5 flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 text-[#00A4B7] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  <span>Rows are matched on the module's activity date/time. Where a business table has no insertion timestamp, the closest business date is used and is shown in the Date Source column.</span>
+                </div>
               </div>
             </div>
 
@@ -3625,7 +3632,14 @@ export const SalesView = {
       // Insertion log filter
       const btnLogApply = container.querySelector('#btn-log-apply');
       const btnLogReset = container.querySelector('#btn-log-reset');
+      const btnLogToggle = container.querySelector('#btn-log-toggle');
+      const logFltBody = container.querySelector('#log-filter-body');
       const modSelect = container.querySelector('#log-module-select');
+
+      btnLogToggle?.addEventListener('click', () => {
+        logFltBody?.classList.toggle('hidden');
+        btnLogToggle.querySelector('svg')?.classList.toggle('-rotate-90');
+      });
 
       btnLogApply?.addEventListener('click', () => {
         const modVal = modSelect ? modSelect.value : 'ALL';

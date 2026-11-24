@@ -287,7 +287,7 @@ export const PurchaseView = {
         </div>
         
         <!-- Main Dashboard Header Card with Collapsible Filters -->
-        <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
+        <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
           <div class="flex items-center justify-between pb-1">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
@@ -307,10 +307,10 @@ export const PurchaseView = {
           </div>
 
           <!-- Collapsible Filter Inputs Grid -->
-          <div id="rm-filter-body" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
+          <div id="rm-filter-body" class="dt-top-filter-body mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Species (Select)</option>
                 <option selected>Vannamei (VM)</option>
                 <option>Black Tiger (BT)</option>
@@ -320,7 +320,7 @@ export const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CENTER</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Centers (Select)</option>
                 <option>Bhimavaram Center #1</option>
                 <option>Kakinada Sea Intake #2</option>
@@ -330,7 +330,7 @@ export const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option>All Plants (Select)</option>
                 <option>DFL UNIT-5 (JPT)</option>
                 <option>DFL UNIT-3 (PSP)</option>
@@ -342,14 +342,14 @@ export const PurchaseView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" value="2026-10-05" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" value="2026-10-05" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -903,7 +903,7 @@ export const PurchaseView = {
         </div>
 
         <!-- Collapsible Search & Filters Card -->
-        <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
+        <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
           <div class="flex items-center justify-between pb-1">
             <div class="flex items-center gap-2">
               <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"></path></svg>
@@ -923,10 +923,10 @@ export const PurchaseView = {
           </div>
 
           <!-- Collapsible Filter Inputs Grid -->
-          <div id="comm-filter-body" class="mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
+          <div id="comm-filter-body" class="dt-top-filter-body mt-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PURCHASE STATION</label>
-              <select id="comm-station-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-station-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="ALL">All Purchase Station</option>
                 <option value="SKM">Srikakulam Station (SKM)</option>
                 <option value="RPL">Rajahmundry Plant (RPL)</option>
@@ -938,7 +938,7 @@ export const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="comm-year-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-year-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="2026">2026</option>
                 <option value="2025">2025</option>
                 <option value="2024">2024</option>
@@ -947,7 +947,7 @@ export const PurchaseView = {
 
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MONTH</label>
-              <select id="comm-month-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="comm-month-filter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded focus:outline-none focus:border-[#00A4B7] transition-colors">
                 <option value="October">October</option>
                 <option value="September">September</option>
                 <option value="August">August</option>

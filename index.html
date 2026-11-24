@@ -235,7 +235,83 @@
       text-transform: none !important;
     }
     #erp-dropdown-search-input:hover {
-      border-color: #94A3B8 !important;
+      border-color: #00A4B7 !important;
+    }
+
+    /* Global Input Hover State across application */
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):not([readonly]):hover,
+    select:not(:disabled):hover,
+    textarea:not(:disabled):not([readonly]):hover,
+    .erp-input:not(:disabled):not([readonly]):hover,
+    .form-input:not(:disabled):not([readonly]):hover,
+    .form-select:not(:disabled):hover,
+    .form-textarea:not(:disabled):not([readonly]):hover,
+    .dt-filter-input:not(:disabled):hover,
+    .dt-filter-select:not(:disabled):hover,
+    .dt-top-filter-body input:not(:disabled):not([readonly]):hover,
+    .dt-top-filter-body select:not(:disabled):hover,
+    .dt-rows-per-page:not(:disabled):hover,
+    .erp-date-input:not(:disabled):hover {
+      border-color: #00A4B7 !important;
+    }
+
+    /* Search & Filters Card Explicit Hover State */
+    .dt-top-filter-card:hover {
+      border-color: #CBD5E1;
+    }
+
+    .dt-top-filter-card input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+    .dt-top-filter-card select:not(:disabled):hover,
+    .dt-top-filter-card textarea:not(:disabled):hover,
+    .dt-top-filter-body input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+    .dt-top-filter-body select:not(:disabled):hover,
+    .dt-top-filter-body textarea:not(:disabled):hover,
+    #sales-dash-flt-body input:not(:disabled):hover,
+    #sales-dash-flt-body select:not(:disabled):hover,
+    #rm-filter-body input:not(:disabled):hover,
+    #rm-filter-body select:not(:disabled):hover,
+    #comm-filter-body input:not(:disabled):hover,
+    #comm-filter-body select:not(:disabled):hover,
+    [id*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+    [id*="filter-body"] select:not(:disabled):hover,
+    [class*="filter-body"] input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="hidden"]):not(:disabled):hover,
+    [class*="filter-body"] select:not(:disabled):hover,
+    .dt-top-date-input:not(:disabled):hover,
+    .dt-top-center-select:not(:disabled):hover,
+    .dt-top-supplier-select:not(:disabled):hover,
+    .dt-top-plant-select:not(:disabled):hover,
+    #flt-exporter:hover,
+    #flt-consignee:hover,
+    #flt-brand:hover,
+    #flt-country:hover,
+    #flt-year:hover,
+    #flt-from-date:hover,
+    #flt-to-date:hover,
+    #comm-station-filter:hover,
+    #comm-year-filter:hover,
+    #comm-month-filter:hover {
+      border-color: #00A4B7 !important;
+      background-color: #FFFFFF !important;
+    }
+
+    /* Login Page Fields Explicit Hover State */
+    #login-email:hover,
+    #login-password:hover,
+    #login-form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not(:disabled):hover {
+      border-color: #00A4B7 !important;
+      background-color: #FFFFFF !important;
+    }
+
+    input[type="checkbox"]:not(:disabled):hover,
+    input[type="radio"]:not(:disabled):hover {
+      cursor: pointer !important;
+      outline: 2px solid rgba(0, 164, 183, 0.4) !important;
+      outline-offset: 1px !important;
+    }
+
+    input[type="file"]:not(:disabled):hover {
+      cursor: pointer !important;
+      border-color: #00A4B7 !important;
     }
     #erp-dropdown-search-input:focus {
       border-color: #00A4B7 !important;

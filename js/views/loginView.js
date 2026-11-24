@@ -998,7 +998,7 @@ export const LoginView = {
                     id="login-email" 
                     required 
                     value="${emailVal}" 
-                    class="w-full text-xs px-3.5 py-2.5 bg-[#FAFBFC] border border-[#DFE1E6] rounded-xl focus:bg-white focus:outline-none focus:border-[#0284C7] focus:ring-1 focus:ring-[#0284C7] transition-all"
+                    class="w-full text-xs px-3.5 py-2.5 bg-[#FAFBFC] hover:bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded-xl focus:bg-white focus:outline-none focus:border-[#00A4B7] focus:ring-1 focus:ring-[#00A4B7] transition-all"
                   />
                 </div>
 
@@ -1010,7 +1010,7 @@ export const LoginView = {
                       id="login-password" 
                       required 
                       value="${pwdVal}" 
-                      class="w-full text-xs px-3.5 py-2.5 pr-10 bg-[#FAFBFC] border border-[#DFE1E6] rounded-xl focus:bg-white focus:outline-none focus:border-[#0284C7] focus:ring-1 focus:ring-[#0284C7] transition-all"
+                      class="w-full text-xs px-3.5 py-2.5 pr-10 bg-[#FAFBFC] hover:bg-white border border-[#DFE1E6] hover:border-[#00A4B7] rounded-xl focus:bg-white focus:outline-none focus:border-[#00A4B7] focus:ring-1 focus:ring-[#00A4B7] transition-all"
                     />
                     <button 
                       type="button" 
