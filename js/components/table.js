@@ -133,6 +133,94 @@ export class DataTable {
     return f === 'actions' || f === 'action' || f === '__actions__' || h === 'actions' || h === 'action' || col.sticky === 'right' || Boolean(col.isAction);
   }
 
+  isAmountColumn(col, cellVal) {
+    if (!col) return false;
+    if (col.align === 'right' || col.textAlign === 'right' || col.isAmount || col.isNumeric) return true;
+    const f = String(col.field || '').toLowerCase().trim();
+    const h = String(col.header || '').toLowerCase().trim();
+
+    // Explicit non-amount identifiers
+    const nonAmountFields = [
+      'id', 'sno', 's_no', '__sno__', 'date', 'time', 'status', 'state', 'phone', 'email',
+      'name', 'type', 'brand', 'grade', 'plant', 'center', 'buyer', 'supplier', 'consignee',
+      'exporter', 'species', 'variety', 'country', 'port', 'shift', 'chamber', 'rack',
+      'remarks', 'purpose', 'uom', 'docno', 'billno', 'orderno', 'trackid', 'trackcode',
+      'lotno', 'batchno', 'blno', 'blnumber', 'containerno'
+    ];
+    const isExplicitNonAmount = nonAmountFields.some(na => f === na || (f.includes(na) && !f.includes('amount') && !f.includes('value') && !f.includes('rate') && !f.includes('price') && !f.includes('cost') && !f.includes('usd') && !f.includes('inr')));
+    if (isExplicitNonAmount) return false;
+
+    const amountKeywords = [
+      'amount', 'totalamount', 'netamount', 'grossamount', 'invoiceamount', 'billamount',
+      'paidamount', 'dueamount', 'pendingamount', 'balanceamount', 'settledamount', 'claimamount',
+      'value', 'totalvalue', 'totalvalueusd', 'bookedvalue', 'utilizedvalue', 'balancevalue', 'balanceusd',
+      'cifvalue', 'fobvalue', 'invoicevalue',
+      'price', 'unitprice', 'unitpriceusd', 'baseprice', 'totalcost', 'unitcost', 'cost',
+      'rate', 'bookedrate', 'spotrate', 'premiumrate', 'branchmargin', 'totalrate', 'freightrate', 'insurancerate',
+      'usd', 'inr', 'eur', 'fee', 'duty', 'freight', 'insurance', 'charges', 'margin', 'premium',
+      'subtotal', 'realization', 'collections'
+    ];
+
+    if (amountKeywords.some(kw => f.includes(kw) || h.toLowerCase().includes(kw))) {
+      return true;
+    }
+
+    if (cellVal !== undefined && cellVal !== null) {
+      const str = String(cellVal).trim();
+      if (/^[₹\$€£]/.test(str) || /^\d+(\.\d+)?\s*(usd|inr|eur)$/i.test(str)) {
+        return true;
+      }
+    }
+
+    return false;
+  }
+
+  formatTableCell(content, isAmount) {
+    if (content === undefined || content === null || content === '') {
+      content = '-';
+    }
+    let str = String(content).trim();
+
+    // Standardize colors, backgrounds and borders to enterprise design system
+    str = str
+      .replace(/text-\[#(?:00A4B7|008F9F|007A87|5E6C84|64748B|334155|006644|DE350B|403294|0F172A|94A3B8|CBD5E1|0284C7|00875A)[^\]]*\]/gi, 'text-[#172B4D]')
+      .replace(/text-(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d+/gi, 'text-[#172B4D]')
+      .replace(/bg-\[#(?:EAE6FF|E0F2FE|F0F9FF|F8FAFC|F1F5F9|BEE3F8)[^\]]*\]/gi, 'bg-transparent')
+      .replace(/border-\[#(?:D3C7FF|BAE6FD|DFE1E6|CBD5E1|E2E8F0|BEE3F8)[^\]]*\]/gi, 'border-transparent')
+      .replace(/\bfont-(?:bold|black|extrabold|medium|normal)\b/gi, 'font-semibold')
+      .replace(/\btext-(?:xs|sm|base|lg|xl|\[\d+(?:\.\d+)?px\])(?=[\s"']|$)/gi, 'text-[13px]');
+
+    const alignClass = isAmount ? 'text-right inline-block w-full' : '';
+
+    // If string is already wrapped in a span with classes
+    if (/^<span\b[^>]*class=["'][^"']*["'][^>]*>.*<\/span>$/is.test(str)) {
+      return str.replace(/^<span\b([^>]*class=["'])([^"']*)(["'][^>]*>)/is, (m, p1, classes, p3) => {
+        let newClasses = classes
+          .replace(/\bfont-(?:bold|black|extrabold|medium|normal)\b/gi, 'font-semibold')
+          .replace(/\btext-(?:xs|sm|base|lg|xl|\[\d+(?:\.\d+)?px\])(?=[\s"']|$)/gi, 'text-[13px]');
+        if (!newClasses.includes('px-2')) newClasses += ' px-2';
+        if (!newClasses.includes('py-0.5')) newClasses += ' py-0.5';
+        if (!newClasses.includes('rounded')) newClasses += ' rounded';
+        if (!newClasses.includes('text-[13px]')) newClasses += ' text-[13px]';
+        if (!newClasses.includes('font-semibold')) newClasses += ' font-semibold';
+        if (!newClasses.includes('text-[#172B4D]')) newClasses += ' text-[#172B4D]';
+        if (!newClasses.includes('bg-transparent')) newClasses += ' bg-transparent';
+        if (!newClasses.includes('border-transparent')) newClasses += ' border-transparent';
+        if (!newClasses.includes('whitespace-nowrap')) newClasses += ' whitespace-nowrap';
+        if (isAmount && !newClasses.includes('text-right')) newClasses += ' text-right inline-block w-full';
+        return `<span class="${newClasses.replace(/\s+/g, ' ').trim()}"${p3.replace(/^[^>]*>/, '>')}`;
+      });
+    }
+
+    // Multi-line content containing div
+    if (/^<div\b/i.test(str)) {
+      return str;
+    }
+
+    // Plain text or numbers: wrap in exact user requested span style
+    return `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-transparent text-[#172B4D] border border-transparent whitespace-nowrap ${alignClass}">${str}</span>`;
+  }
+
   getVisibleColumns() {
     const cols = this.columns.filter(c => !this.hiddenColumns.has(c.field));
     const nonActionCols = cols.filter(c => !this.isActionColumn(c));
@@ -786,6 +874,7 @@ export class DataTable {
 
     visibleCols.forEach(col => {
       const isAction = this.isActionColumn(col);
+      const isAmount = this.isAmountColumn(col);
       const isSorted = this.sortColumn === col.field;
       const sortIcon = isSorted 
         ? (this.sortDirection === 'asc' ? '↑' : '↓')
@@ -793,13 +882,16 @@ export class DataTable {
       
       const sortClass = col.sortable !== false && !isAction ? 'cursor-pointer hover:bg-[#EBECF0] transition-colors select-none' : '';
       const actionClass = isAction ? 'sticky-action-col text-center' : '';
+      const amountClass = isAmount ? 'dt-col-amount text-right' : '';
       const customWidth = this.colWidths[col.field] 
         ? `style="width: ${this.colWidths[col.field]}px; min-width: ${this.colWidths[col.field]}px; max-width: ${this.colWidths[col.field]}px; ${isAction ? 'position: sticky !important; right: 0 !important; z-index: 20 !important;' : ''}"` 
         : (isAction ? 'style="min-width: 120px; position: sticky !important; right: 0 !important; z-index: 20 !important;"' : '');
 
+      const flexAlignClass = isAction ? 'justify-center w-full' : (isAmount ? 'justify-end w-full' : '');
+
       html += `
-        <th data-field="${col.field}" class="${sortClass} ${actionClass} sticky top-0 z-20" ${customWidth}>
-          <div class="flex items-center gap-1.5 pr-2 ${isAction ? 'justify-center w-full' : ''}">
+        <th data-field="${col.field}" class="${sortClass} ${actionClass} ${amountClass} sticky top-0 z-20" ${customWidth}>
+          <div class="flex items-center gap-1.5 pr-2 ${flexAlignClass}">
             <span>${col.header}</span>
             ${sortIcon ? `<span class="text-xs text-[#0284C7] font-bold">${sortIcon}</span>` : ''}
           </div>
@@ -966,16 +1058,7 @@ export class DataTable {
           content = this.renderStatusLozenge(cellVal);
         }
 
-        // Apply single dark black color (#172B4D) to all non-status cell values across the application
-        if (!isAction && !isStatusCol && content !== undefined && content !== null) {
-          if (typeof content === 'string') {
-            content = content
-              .replace(/text-\[#(?:00A4B7|008F9F|007A87|5E6C84|64748B|334155|006644|DE350B|403294|0F172A|94A3B8|CBD5E1|0284C7)[^\]]*\]/gi, 'text-[#172B4D]')
-              .replace(/text-(?:slate|gray|zinc|neutral|stone|red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose)-\d+/gi, 'text-[#172B4D]')
-              .replace(/bg-\[#(?:EAE6FF|E0F2FE|F0F9FF|F8FAFC|F1F5F9)[^\]]*\]/gi, 'bg-transparent')
-              .replace(/border-\[#(?:D3C7FF|BAE6FD|DFE1E6|CBD5E1|E2E8F0)[^\]]*\]/gi, 'border-transparent');
-          }
-        }
+        const isAmount = this.isAmountColumn(col, cellVal);
 
         let rawPlainText = '';
         if (content !== undefined && content !== null) {
@@ -993,9 +1076,13 @@ export class DataTable {
           const actionStyle = 'min-width: 120px; position: sticky !important; right: 0 !important; z-index: 10 !important; text-align: center !important; overflow: visible !important;';
           rowsHtml += `<td class="text-center whitespace-nowrap sticky-action-col" style="${actionStyle}" data-field="${col.field}">${content}</td>`;
         } else if (isStatusCol) {
-          rowsHtml += `<td title="${rawPlainText.replace(/"/g, '&quot;')}" class="truncate" data-field="${col.field}">${content}</td>`;
+          rowsHtml += `<td title="${rawPlainText.replace(/"/g, '&quot;')}" class="truncate text-[13px]" style="font-size: 13px !important;" data-field="${col.field}">${content}</td>`;
+        } else if (isAmount) {
+          const formatted = this.formatTableCell(content, true);
+          rowsHtml += `<td title="${rawPlainText.replace(/"/g, '&quot;')}" class="dt-cell-amount text-right whitespace-nowrap truncate font-semibold text-[13px] text-[#172B4D]" style="text-align: right !important; color: #172B4D !important; font-size: 13px !important;" data-field="${col.field}">${formatted}</td>`;
         } else {
-          rowsHtml += `<td title="${rawPlainText.replace(/"/g, '&quot;')}" class="truncate text-[#172B4D]" style="color: #172B4D !important;" data-field="${col.field}">${content}</td>`;
+          const formatted = this.formatTableCell(content, false);
+          rowsHtml += `<td title="${rawPlainText.replace(/"/g, '&quot;')}" class="whitespace-nowrap truncate font-semibold text-[13px] text-[#172B4D]" style="color: #172B4D !important; font-size: 13px !important;" data-field="${col.field}">${formatted}</td>`;
         }
       });
 

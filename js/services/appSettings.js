@@ -34,6 +34,7 @@ export const DEFAULT_SETTINGS = {
   themeMode: 'light',
   sidebarStyle: 'dark-navy',
   tableDensity: 'comfortable',
+  appFontSize: 'medium',
   accentTone: '#00A4B7',
   highContrast: false,
   smoothAnimations: true,
@@ -175,6 +176,16 @@ export const AppSettings = {
 
     // 3. Table Density
     document.documentElement.setAttribute('data-density', s.tableDensity || 'comfortable');
+
+    // 3b. Application Global Font Size
+    const fontSize = s.appFontSize || 'medium';
+    document.documentElement.setAttribute('data-app-font-size', fontSize);
+    ['app-font-small', 'app-font-medium', 'app-font-large', 'app-font-xl', 'app-font-18px', 'app-font-20px', 'app-font-2xl', 'app-font-3xl'].forEach(cls => {
+      document.documentElement.classList.remove(cls);
+      document.body.classList.remove(cls);
+    });
+    document.documentElement.classList.add(`app-font-${fontSize}`);
+    document.body.classList.add(`app-font-${fontSize}`);
 
     // 4. Sidebar Style
     document.documentElement.setAttribute('data-sidebar-style', s.sidebarStyle || 'dark-navy');

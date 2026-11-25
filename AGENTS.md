@@ -87,6 +87,7 @@ All screens, views, components, and user workflows MUST strictly conform to the 
 ## 4. Data Tables (`DataTable`)
 - Always construct using `new DataTable({...})`.
 - **Title**: `${sectionTitle} (${recordCount})`
+- **Cell Font Size Standard**: Strictly 13px (`text-[13px] font-semibold text-[#172B4D] whitespace-nowrap` for standard/text cells, `text-right font-mono font-semibold text-[13px] text-[#172B4D] whitespace-nowrap` for amounts and numbers) across all data tables and staged preview tables in the application.
 - **Toolbar**: Column visibility dropdown, Export menu (Excel, CSV, PDF), quick search.
 - **Selection**: When selection is needed, set `selectable: true` and `showSelectedCount: false` so that popup count banners are suppressed.
 - **Action Column**:
@@ -122,6 +123,26 @@ All screens, views, components, and user workflows MUST strictly conform to the 
   - **Footer Buttons**:
     - Close / Secondary button: `btn-secondary px-5 py-2 rounded-full text-xs font-semibold border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer`
     - Primary action button: `btn-primary px-5 py-2 rounded-full text-xs font-bold shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer`
+- **Add & Edit Form Modals Standard**:
+  - **Modal Container Width**: 80% screen width centered (`w-[80vw] max-w-[80vw]` and `style="width: 80vw !important; max-width: 80vw !important;"`).
+  - **Modal Header**: `style="padding: 12px 24px !important;"` with clean title and circular/close action.
+  - **Modal Body**: `style="padding: 24px !important;"` scrollable container.
+  - **Section 1 (Header Information)**:
+    - Section header divider: `flex items-center justify-between pb-2 border-b border-[#DFE1E6]` (NO `mb-3`, NO SVG icons before header text).
+    - Header input card: `bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-2.5 shadow-2xs` with `style="padding: 10px !important;"`.
+  - **Section 2 (Item Details / Workflow Fields)**:
+    - Section header divider: `flex items-center justify-between pb-2 border-b border-[#DFE1E6]` (NO `mb-3`, NO SVG icons, NO item count badges).
+    - Item input card: `bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-4 space-y-3 shadow-2xs` with `style="padding: 16px !important;"`.
+    - Circular 32x32 delete buttons: `dt-action-btn dt-delete-action` with red trash icon.
+  - **Staged Item Preview Table**:
+    - Text cells: `text-[#5E6C84] whitespace-nowrap` (with `font-mono` where applicable).
+    - Numeric & amount cells: right-aligned and semi-bold in dark neutral `text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap`.
+  - **Section 3 (Summary Calculation Card)**:
+    - Background: `bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-3 flex flex-wrap items-center justify-between gap-4`.
+    - All metric values unified in single dark neutral `text-sm font-mono font-bold text-[#172B4D]` (NO multicolors like green `#00875A` or teal `#00A4B7`).
+  - **Modal Footer Buttons**:
+    - Secondary outline button: `btn-secondary px-5 py-2 rounded-full text-xs font-semibold border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#475569] transition-all cursor-pointer`.
+    - Primary button: `btn-primary px-5 py-2 rounded-full text-xs font-bold shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer`.
 
 ---
 

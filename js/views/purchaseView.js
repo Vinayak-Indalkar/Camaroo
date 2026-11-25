@@ -1811,7 +1811,7 @@ export const PurchaseView = {
 
       totalsContainer.innerHTML = `
         <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+          <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
             <div class="flex items-center">
               <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Bookings Total Summary</h3>
             </div>
@@ -1888,7 +1888,7 @@ export const PurchaseView = {
         { 
           field: 'purchaseType', 
           header: 'Purchase Type', 
-          render: (v) => `<span class="font-medium text-[#172B4D] bg-[#F4F5F7] px-2 py-0.5 rounded text-[11px] border border-[#DFE1E6]">${v || 'Direct Procurement'}</span>` 
+          render: (v) => `<span class="font-medium text-[#172B4D] bg-[#F4F5F7] px-2 py-0.5 rounded text-[13px] border border-[#DFE1E6]">${v || 'Direct Procurement'}</span>` 
         },
         { 
           field: 'grader', 
@@ -2164,7 +2164,7 @@ export const PurchaseView = {
 
       totalsContainer.innerHTML = `
         <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+          <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
             <div class="flex items-center">
               <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Raw Material Arrivals Total Summary</h3>
             </div>
@@ -2458,7 +2458,7 @@ export const PurchaseView = {
 
       totalsContainer.innerHTML = `
         <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+          <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
             <div class="flex items-center">
               <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Arrivals Total Summary</h3>
             </div>
@@ -2543,7 +2543,7 @@ export const PurchaseView = {
         { 
           field: 'purchaseType', 
           header: 'Purchase Type', 
-          render: (val) => `<span class="font-medium text-[#172B4D] bg-[#F4F5F7] px-2 py-0.5 rounded text-[11px] border border-[#DFE1E6]">${val || 'Site Weightment'}</span>` 
+          render: (val) => `<span class="font-medium text-[#172B4D] bg-[#F4F5F7] px-2 py-0.5 rounded text-[13px] border border-[#DFE1E6]">${val || 'Site Weightment'}</span>` 
         },
         { 
           field: 'supplier', 
@@ -3541,7 +3541,7 @@ export const PurchaseView = {
         { 
           field: 'paymentMode', 
           header: 'Payment Mode',
-          render: (v) => `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-[#FAFBFC] text-[#172B4D] border border-[#DFE1E6]">${v}</span>`
+          render: (v) => `<span class="inline-flex items-center px-2 py-0.5 rounded text-[13px] font-semibold bg-[#FAFBFC] text-[#172B4D] border border-[#DFE1E6]">${v}</span>`
         },
         { 
           field: 'amountInr', 
@@ -4388,7 +4388,7 @@ export const PurchaseView = {
         <form id="form-create-arrival-record" class="space-y-4 text-xs">
           <!-- Section 1: Required Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Required Fields</h4>
             </div>
 
@@ -4552,7 +4552,7 @@ export const PurchaseView = {
 
           <!-- Section 2: Optional Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#5E6C84] uppercase tracking-wider">Optional Fields</h4>
             </div>
             
@@ -4566,7 +4566,7 @@ export const PurchaseView = {
 
           <!-- Section 3: Details Section -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Details Section</h4>
             </div>
 
@@ -4792,7 +4792,7 @@ export const PurchaseView = {
         <form id="form-edit-arrival-record" class="space-y-4 text-xs">
           <!-- Section 1: Required Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Required Fields</h4>
             </div>
 
@@ -4947,7 +4947,7 @@ export const PurchaseView = {
 
           <!-- Section 2: Optional Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#5E6C84] uppercase tracking-wider">Optional Fields</h4>
             </div>
             
@@ -4961,7 +4961,7 @@ export const PurchaseView = {
 
           <!-- Section 3: Details Section -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#EBECF0]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#EBECF0]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Details Section</h4>
             </div>
 
@@ -6590,7 +6590,7 @@ export const PurchaseView = {
         <form class="space-y-4 text-xs" onsubmit="return false;">
           <!-- Top Section: Read-Only / Auto-Populated Fields (11 Fields) -->
           <div class="bg-transparent border-0 p-0 shadow-none">
-            <div class="flex items-center mb-3 pb-2 border-b border-[#EBECF0]">
+            <div class="flex items-center pb-2 border-b border-[#EBECF0]">
               <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Arrival &amp; Bill Information (Read-Only / Auto-Populated)</h3>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -6672,7 +6672,7 @@ export const PurchaseView = {
 
           <!-- Middle Section: Editable Fields -->
           <div class="bg-transparent border-0 p-0 shadow-none">
-            <div class="flex items-center mb-3 pb-2 border-b border-[#EBECF0]">
+            <div class="flex items-center pb-2 border-b border-[#EBECF0]">
               <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Settlement Parameters (Editable)</h3>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">

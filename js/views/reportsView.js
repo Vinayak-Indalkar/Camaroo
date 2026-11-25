@@ -1014,7 +1014,7 @@ export const ReportsView = {
           { field: 'totalAmount', header: 'Total Amount (₹)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">₹${Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>` },
           { field: 'centerName', header: 'Center Name', sortable: true, render: v => `<span class="text-xs text-[#5E6C84]">${v}</span>` },
           { field: 'sampleChecked', header: 'Sample Count Test', sortable: true, render: v => `<span class="font-mono text-xs text-[#475569]">${v}</span>` },
-          { field: 'status', header: 'Count Quality', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
+          { field: 'status', header: 'Count Quality', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
         ];
         rows = [
           { id: 1, variety: 'Vannamei Fresh', countGrade: '20 Count', totalQty: 18500, avgRate: 460.00, totalAmount: 8510000.00, centerName: 'Bhimavaram Center', sampleChecked: '19.8 / Kg', status: 'Optimal Grade' },
@@ -1034,7 +1034,7 @@ export const ReportsView = {
           { field: 'totalQty', header: 'Total Quantity (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D]">${Number(v).toLocaleString()} Kg</span>` },
           { field: 'purchaseAmount', header: 'Purchase Value (₹)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">₹${Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>` },
           { field: 'avgRate', header: 'Avg Rate (₹/Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">₹${Number(v).toFixed(2)}</span>` },
-          { field: 'dispatchStatus', header: 'Dispatch State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'dispatchStatus', header: 'Dispatch State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, centerName: 'Bhimavaram Center', centerCode: 'CTR-BV-01', totalBills: 42, totalFarmers: 28, totalQty: 68450, purchaseAmount: 26353250.00, avgRate: 385.00, dispatchStatus: 'Dispatched to Unit 1' },
@@ -1077,7 +1077,7 @@ export const ReportsView = {
           { field: 'grossWt', header: 'Gross Weight (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'tareWt', header: 'Tare Weight (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#5E6C84]">${Number(v).toLocaleString()}</span>` },
           { field: 'netWeight', header: 'Net Raw Material (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()} Kg</span>` },
-          { field: 'gateStatus', header: 'Gate Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
+          { field: 'gateStatus', header: 'Gate Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
         ];
         rows = [
           { id: 1, arrivalNo: 'ARR-PUR-2026-081', arrivalDate: '2026-10-28 07:45 AM', vehicleNumber: 'AP 39 TE 2450', sourceCenter: 'Bhimavaram Center', arrivalPlant: 'Unit 1 - Processing (Vizag)', grossWt: 16200, tareWt: 7750, netWeight: 8450, gateStatus: 'Weighed & Unloaded' },
@@ -1114,14 +1114,14 @@ export const ReportsView = {
           { field: 'supplier', header: 'Supplier', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'centerName', header: 'Center Name', sortable: true, render: v => `<span class="text-xs font-medium text-[#5E6C84] whitespace-nowrap">${v}</span>` },
           { field: 'productionPlant', header: 'Production Plant', sortable: true, render: v => `<span class="text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
-          { field: 'variety', header: 'Variety', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F1F5F9] text-[#172B4D] whitespace-nowrap">${v}</span>` },
+          { field: 'variety', header: 'Variety', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F1F5F9] text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'count', header: 'Count', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] whitespace-nowrap">${v}</span>` },
           { field: 'vehicleNumber', header: 'Vehicle Number', sortable: true, render: v => `<span class="font-mono text-xs font-semibold text-[#475569] whitespace-nowrap">${v}</span>` },
           { field: 'rmProductionPlant', header: 'RM Production Plant', sortable: true, render: v => `<span class="text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'finalQuantity', header: 'Final Quantity', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D] whitespace-nowrap">${Number(v).toLocaleString()} Kg</span>` },
           { field: 'rate', header: 'Rate', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D] whitespace-nowrap">₹${Number(v).toFixed(2)}</span>` },
           { field: 'amount', header: 'Amount', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D] whitespace-nowrap">₹${Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>` },
-          { field: 'harvest', header: 'Harvest', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#FEF3C7] text-[#92400E] whitespace-nowrap">${v}</span>` },
+          { field: 'harvest', header: 'Harvest', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#FEF3C7] text-[#92400E] whitespace-nowrap">${v}</span>` },
           { field: 'harvestAmount', header: 'Harvest Amount', sortable: true, render: v => `<span class="font-mono text-xs text-[#64748B] whitespace-nowrap">₹${Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>` },
           { field: 'finalAmount', header: 'Final Amount', sortable: true, render: v => `<span class="font-mono font-extrabold text-xs text-[#00875A] whitespace-nowrap">₹${Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>` }
         ];
@@ -1160,13 +1160,13 @@ export const ReportsView = {
         columns = [
           sNoCol,
           { field: 'jobOrder', header: 'VA Order Ref', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
-          { field: 'style', header: 'Product Style', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'style', header: 'Product Style', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'tableNo', header: 'VA Table', sortable: true, render: v => `<span class="text-xs text-[#172B4D] font-medium">${v}</span>` },
           { field: 'rawInput', header: 'Raw Material (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'finishedOutput', header: 'Finished VA (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()}</span>` },
           { field: 'recovery', header: 'VA Recovery %', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">${v}%</span>` },
           { field: 'workers', header: 'Workers Count', sortable: true, render: v => `<span class="font-mono text-xs text-[#5E6C84]">${v}</span>` },
-          { field: 'status', header: 'Floor State', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
+          { field: 'status', header: 'Floor State', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
         ];
         rows = [
           { id: 1, jobOrder: 'VA-ORD-2026-081', style: 'PDTO (Peeled Deveined Tail On)', tableNo: 'VA Table 1', rawInput: 5400, finishedOutput: 4428, recovery: 82.0, workers: 36, status: 'Completed & Chilled' },
@@ -1181,11 +1181,11 @@ export const ReportsView = {
           { field: 'trackId', header: 'TRACK ID / LOT NO', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'date', header: 'Shift Date', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${v}</span>` },
           { field: 'facility', header: 'Line / Machine Bay', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'variety', header: 'Raw Material Species', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'variety', header: 'Raw Material Species', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'inflowQty', header: 'Inflow Wt (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#5E6C84]">${Number(v).toLocaleString()}</span>` },
           { field: 'outflowQty', header: 'Yielded Wt (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()}</span>` },
           { field: 'recovery', header: 'Yield Recovery %', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">${v}%</span>` },
-          { field: 'status', header: 'Floor State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'status', header: 'Floor State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, trackId: 'TRK-PP-2026-081', date: '2026-10-28', facility: 'Deheading Line 1', variety: 'Vannamei Fresh (Headon)', inflowQty: 12000, outflowQty: 7920, recovery: 66.0, status: 'Transferred to Grading' },
@@ -1206,10 +1206,10 @@ export const ReportsView = {
           { field: 'syscoPo', header: 'Sysco PO No', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'product', header: 'Product Description', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
           { field: 'cartons', header: 'Master Cartons', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${Number(v).toLocaleString()} MCs</span>` },
-          { field: 'microTest', header: 'Microbiological Test', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` },
-          { field: 'residue', header: 'Antibiotic Residue Check', sortable: true, render: v => `<span class="font-mono text-[11px] text-[#00875A] font-bold">${v}</span>` },
+          { field: 'microTest', header: 'Microbiological Test', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` },
+          { field: 'residue', header: 'Antibiotic Residue Check', sortable: true, render: v => `<span class="font-mono text-[13px] text-[#00875A] font-bold">${v}</span>` },
           { field: 'netWtCheck', header: 'Net Weight Verification', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D] font-medium">${v}</span>` },
-          { field: 'syscoSignoff', header: 'Sysco QA Approval', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'syscoSignoff', header: 'Sysco QA Approval', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, syscoPo: 'SYS-PO-2026-081', product: 'Vannamei PDTO 31/40 (10x1 kg)', cartons: 1400, microTest: 'Passed (Zero Salmonella/E.Coli)', residue: 'ND (LC-MS Certified)', netWtCheck: '100% Target Met', syscoSignoff: 'Sysco Lead Approved' },
@@ -1224,10 +1224,10 @@ export const ReportsView = {
           { field: 'qcNo', header: 'QC Dossier / Audit ID', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'target', header: 'Buyer / Standard Scope', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
           { field: 'batchCode', header: 'Inspected Lot / Trace Code', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'antibioticCheck', header: 'Antibiotic / Residue', sortable: true, render: v => `<span class="font-semibold text-[11px] text-[#00875A]">${v}</span>` },
-          { field: 'sensoryGrade', header: 'Sensory / Organoleptic', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#E3FCEF] text-[#006644]">${v}</span>` },
+          { field: 'antibioticCheck', header: 'Antibiotic / Residue', sortable: true, render: v => `<span class="font-semibold text-[13px] text-[#00875A]">${v}</span>` },
+          { field: 'sensoryGrade', header: 'Sensory / Organoleptic', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#E3FCEF] text-[#006644]">${v}</span>` },
           { field: 'inspector', header: 'QC Auditor', sortable: true, render: v => `<span class="text-xs text-[#5E6C84] font-medium">${v}</span>` },
-          { field: 'status', header: 'Certification Status', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'status', header: 'Certification Status', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, qcNo: 'QC-AUD-2026-091', target: 'Sysco Corporation (BRCGS Audit)', batchCode: 'LOT-EXP-2026-081', antibioticCheck: 'ND (Chloramphenicol / Nitrofurans)', sensoryGrade: 'Grade A Export Spec', inspector: 'Dr. K. Srinivas Rao (Lead Auditor)', status: 'Approved & Certified' },
@@ -1251,7 +1251,7 @@ export const ReportsView = {
           { field: 'postSoak', header: 'Post-Soak Wt (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()}</span>` },
           { field: 'gainPct', header: 'Moisture Gain %', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">+${v}%</span>` },
           { field: 'hours', header: 'Soak Duration', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'state', header: 'Floor Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
+          { field: 'state', header: 'Floor Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
         ];
         rows = [
           { id: 1, tankNo: 'Tank A1', batchRef: 'RUN-SOAK-2026-104', grade: 'Vannamei PDTO 31/40', preSoak: 6000, postSoak: 6240, gainPct: 4.0, hours: '1 hr 45 min', state: 'Passed to Freezing' },
@@ -1266,11 +1266,11 @@ export const ReportsView = {
           { field: 'batchNo', header: 'Production Run / Ref', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'date', header: 'Date', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${v}</span>` },
           { field: 'unit', header: 'Process Unit / Bay', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'variety', header: 'Product Spec', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'variety', header: 'Product Spec', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'inQty', header: 'Input (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#5E6C84]">${Number(v).toLocaleString()}</span>` },
           { field: 'outQty', header: 'Finished (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()}</span>` },
           { field: 'yieldPct', header: 'Yield %', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">${v}%</span>` },
-          { field: 'status', header: 'Log Status', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'status', header: 'Log Status', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, batchNo: 'RUN-SOAK-2026-104', date: '2026-10-28', unit: 'Soaking Bay A', variety: 'Vannamei PDTO 31/40', inQty: 6000, outQty: 6240, yieldPct: 104.0, status: 'Passed to Freezing' },
@@ -1293,7 +1293,7 @@ export const ReportsView = {
           { field: 'reqQty', header: 'Required Qty (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'availQty', header: 'Coldstore Stock (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">${Number(v).toLocaleString()}</span>` },
           { field: 'shortfall', header: 'Shortfall (Kg)', sortable: true, render: v => `<span class="font-mono text-xs text-[#5E6C84]">${Number(v).toLocaleString()}</span>` },
-          { field: 'status', header: 'Fulfillment Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
+          { field: 'status', header: 'Fulfillment Status', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E3FCEF] text-[#006644]">${v}</span>` }
         ];
         rows = [
           { id: 1, reqNo: 'REQ-RM-2026-051', unit: 'Processing Line 1', product: 'Raw Headless Vannamei 31/40 Buffer', reqQty: 10450, availQty: 12500, shortfall: 0, status: 'Fully Allocated' },
@@ -1307,11 +1307,11 @@ export const ReportsView = {
           sNoCol,
           { field: 'rackNo', header: 'RACK / PALLET / INWARD REF', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'chamber', header: 'Chamber / Facility', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'product', header: 'Finished Product Style', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'product', header: 'Finished Product Style', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'cartons', header: 'Master Cartons', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7]">${Number(v).toLocaleString()} MCs</span>` },
           { field: 'netWt', header: 'Net Weight (Kg)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'temp', header: 'Chamber Temp', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00875A]">${v}°C</span>` },
-          { field: 'status', header: 'Storage State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
+          { field: 'status', header: 'Storage State', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">${v}</span>` }
         ];
         rows = [
           { id: 1, rackNo: 'RCK-CS-A12 / PLT-1081', chamber: 'Chamber 1 (-22°C Bulk Finished)', product: 'IQF Cooked Tail-On Vannamei 26/30 (6x2kg)', cartons: 640, netWt: 7680, temp: -21.8, status: 'In Coldstore Stock' },
@@ -1332,7 +1332,7 @@ export const ReportsView = {
           { field: 'orderNo', header: 'ORDER NO', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'buyer', header: 'BUYER', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
           { field: 'brand', header: 'BRAND', sortable: true, render: v => `<span class="text-xs text-[#5E6C84]">${v}</span>` },
-          { field: 'variety', header: 'VARIETY', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'variety', header: 'VARIETY', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'mcs', header: 'MCS', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'pack', header: 'PACK', sortable: true, render: v => `<span class="text-xs text-[#5E6C84] font-medium">${v}</span>` },
           { field: 'grade', header: 'GRADE', sortable: true, render: v => `<span class="font-mono text-xs text-[#172B4D]">${v}</span>` },
@@ -1359,10 +1359,10 @@ export const ReportsView = {
           sNoCol,
           { field: 'refNo', header: 'REFERENCE / LOT NO', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer">${v}</span>` },
           { field: 'buyer', header: 'BUYER / IMPORTER', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D]">${v}</span>` },
-          { field: 'product', header: 'PRODUCT & SPEC', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
+          { field: 'product', header: 'PRODUCT & SPEC', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#F1F5F9] text-[#172B4D]">${v}</span>` },
           { field: 'volume', header: 'VOLUME (KGS / MCS)', sortable: true, render: v => `<span class="font-mono font-bold text-xs text-[#172B4D]">${Number(v).toLocaleString()}</span>` },
           { field: 'port', header: 'PORT / LOGISTICS', sortable: true, render: v => `<span class="text-xs text-[#5E6C84] font-medium">${v}</span>` },
-          { field: 'status', header: 'AUDIT / COMPLIANCE STATUS', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]"><span class="w-1.5 h-1.5 rounded-full bg-[#00875A]"></span>${v}</span>` }
+          { field: 'status', header: 'AUDIT / COMPLIANCE STATUS', sortable: true, render: v => `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]"><span class="w-1.5 h-1.5 rounded-full bg-[#00875A]"></span>${v}</span>` }
         ];
         rows = [
           { id: 1, refNo: 'EXP-DFL-2026-041', buyer: 'Sysco Corporation USA', product: 'Vannamei PDTO 31/40 (10x1kg)', volume: 14000, port: 'Port of Los Angeles / Maersk', status: 'Export Verified & Clean' },

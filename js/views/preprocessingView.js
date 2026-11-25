@@ -1845,7 +1845,7 @@ export const PreprocessingView = {
           {
             field: 'shift',
             header: 'Shift',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 7. SuperVisor
           {
@@ -3117,7 +3117,7 @@ export const PreprocessingView = {
           {
             field: 'gradingMachine',
             header: 'Grading Machine',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 7. Shift / Time
           {
@@ -3281,7 +3281,7 @@ export const PreprocessingView = {
 
           <!-- Section 1: Facility & Station Allocation -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Facility &amp; Station Allocation</h4>
             </div>
@@ -3307,7 +3307,7 @@ export const PreprocessingView = {
 
           <!-- Section 2: Operation & Shift Details -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Operation &amp; Shift Details</h4>
             </div>
@@ -3333,7 +3333,7 @@ export const PreprocessingView = {
 
           <!-- Section 3: Count & Quantity Analysis -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Count &amp; Quantity Analysis</h4>
             </div>
@@ -3375,7 +3375,7 @@ export const PreprocessingView = {
 
           <!-- Section 4: Auxiliary & Processing Remarks -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">4</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Auxiliary &amp; Processing Remarks</h4>
             </div>
@@ -4211,7 +4211,7 @@ export const PreprocessingView = {
         <form id="form-gen-rm-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 Track ID Primary Registry Details
               </span>
@@ -4798,7 +4798,7 @@ export const PreprocessingView = {
         <form id="form-edit-rm-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 Edit RM Track ID Registry Record
               </span>
@@ -5496,7 +5496,7 @@ export const PreprocessingView = {
           {
             field: 'shift',
             header: 'Shift',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 7. Supervisor
           {
@@ -5750,7 +5750,7 @@ export const PreprocessingView = {
         <form id="form-gen-dh-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 De-Heading Track ID Primary Registry Details
               </span>
@@ -6281,7 +6281,7 @@ export const PreprocessingView = {
         <form id="form-edit-dh-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 Edit De-Heading Registry Details
               </span>
@@ -6706,7 +6706,7 @@ export const PreprocessingView = {
 
           <!-- Section 1: Facility & Station Allocation -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Facility &amp; Station Allocation</h4>
             </div>
@@ -6732,7 +6732,7 @@ export const PreprocessingView = {
 
           <!-- Section 2: Operation & Shift Details -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Operation &amp; Shift Details</h4>
             </div>
@@ -6758,7 +6758,7 @@ export const PreprocessingView = {
 
           <!-- Section 3: Count & Quality Metrics -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Count &amp; Quality Metrics</h4>
             </div>
@@ -6800,7 +6800,7 @@ export const PreprocessingView = {
 
           <!-- Section 4: Auxiliary & Remarks -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2 mb-3">
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
               <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">4</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Auxiliary &amp; Processing Remarks</h4>
             </div>
@@ -7091,13 +7091,13 @@ export const PreprocessingView = {
           {
             field: 'treatment',
             header: 'Treatment',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 6. Freezing
           {
             field: 'freezing',
             header: 'Freezing',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E6FCFF] text-[#008DA6] border border-[#B6F0F7] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E6FCFF] text-[#008DA6] border border-[#B6F0F7] whitespace-nowrap">${v}</span>`
           },
           // 7. No Of Crates
           {
@@ -8243,7 +8243,7 @@ export const PreprocessingView = {
           {
             field: 'shift',
             header: 'Shift',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 7. Supervisor
           {
@@ -8596,7 +8596,7 @@ export const PreprocessingView = {
         <form id="form-gen-va-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 Value Addition Primary Track Code Registry
               </span>
@@ -9191,7 +9191,7 @@ export const PreprocessingView = {
         <form id="form-edit-va-track" class="space-y-4" onsubmit="return false;">
           <!-- 1. HEADER SPECIFICATION SECTION -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 Edit Value Addition Track Registry
               </span>
@@ -10199,7 +10199,7 @@ export const PreprocessingView = {
         <form id="form-add-hon-transfer" class="space-y-4" onsubmit="return false;">
           <!-- 1. Header Registry Specification Section -->
           <div class="bg-[#F8FAFC] p-4 rounded-xl border border-[#DFE1E6]">
-            <div class="mb-3 border-b border-[#E2E8F0] pb-2">
+            <div class="border-b border-[#E2E8F0] pb-2">
               <span class="text-xs font-extrabold text-[#172B4D] uppercase tracking-wider">
                 HON QTY Transfer Primary Registry Details
               </span>
@@ -10952,7 +10952,7 @@ export const PreprocessingView = {
           {
             field: 'modeOfImport',
             header: 'Mode of Import',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${v}</span>`
           },
           // 8. Quantity(Bags)
           {

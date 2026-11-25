@@ -1781,7 +1781,7 @@ export const ProductionView = {
           {
             field: 'typeOfProduct',
             header: 'Type Of Product',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 13. Treatment
           {
@@ -1793,7 +1793,7 @@ export const ProductionView = {
           {
             field: 'grade',
             header: 'Grade',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 15. Line List
           {
@@ -2807,13 +2807,13 @@ export const ProductionView = {
           {
             field: 'group',
             header: 'Group',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 9. Shift
           {
             field: 'shift',
             header: 'Shift',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 10. Start Timer
           {
@@ -2837,7 +2837,7 @@ export const ProductionView = {
           {
             field: 'grade',
             header: 'Grade',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 14. Packing Style
           {
@@ -2849,13 +2849,13 @@ export const ProductionView = {
           {
             field: 'packingType',
             header: 'Packing Type',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 16. Product Category
           {
             field: 'productCategory',
             header: 'Product Category',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#0369A1] border border-[#BAE6FD] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E0F2FE] text-[#0369A1] border border-[#BAE6FD] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           // 17. Ab Status
           {
@@ -3884,12 +3884,12 @@ export const ProductionView = {
           {
             field: 'typeOfProduct',
             header: 'Type of Product',
-            render: (v, row) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || row.typeProduct || '')}</span>`
+            render: (v, row) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${this.escape(v || row.typeProduct || '')}</span>`
           },
           {
             field: 'grade',
             header: 'Grade',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v)}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v)}</span>`
           },
           {
             field: 'count',
@@ -3899,7 +3899,7 @@ export const ProductionView = {
           {
             field: 'freezingType',
             header: 'Freezing Type',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#E0F2FE] text-[#0369A1] border border-[#BAE6FD] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-medium bg-[#E0F2FE] text-[#0369A1] border border-[#BAE6FD] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           {
             field: 'treatment',
@@ -4526,7 +4526,7 @@ export const ProductionView = {
           {
             field: 'shift',
             header: 'Shift',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           {
             field: 'startTime',
@@ -5674,7 +5674,7 @@ export const ProductionView = {
           {
             field: 'grade',
             header: 'Grade',
-            render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
+            render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${this.escape(v || '-')}</span>`
           },
           {
             field: 'freezingType',
@@ -6476,19 +6476,19 @@ export const ProductionView = {
           { field: 'productionPlant', header: 'Production Plant', render: (v) => `<span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'stockBelongsTo', header: 'Stock Belongs to', render: (v) => `<span class="text-xs text-[#5E6C84] whitespace-nowrap">${v}</span>` },
           { field: 'date', header: 'Date', render: (v) => `<span class="font-mono text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
-          { field: 'group', header: 'Group', render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${v}</span>` },
+          { field: 'group', header: 'Group', render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF] whitespace-nowrap">${v}</span>` },
           { field: 'poNumber', header: 'Po Number', render: (v) => `<span class="font-mono font-bold text-xs text-[#00A4B7] whitespace-nowrap">${v || '—'}</span>` },
           { field: 'supc', header: 'SUPC', render: (v) => `<span class="font-mono text-xs font-semibold text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'product', header: 'Product', render: (v) => `<span class="font-bold text-xs text-[#172B4D] whitespace-nowrap">${v}</span>` },
           { field: 'fromPlant', header: 'From Plant', render: (v) => `<span class="text-xs text-[#5E6C84] whitespace-nowrap">${v}</span>` },
           { field: 'toPlant', header: 'To Plant', render: (v) => `<span class="text-xs text-[#5E6C84] whitespace-nowrap">${v}</span>` },
-          { field: 'grade', header: 'Grade', render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F1F5F9] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${v}</span>` },
+          { field: 'grade', header: 'Grade', render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F1F5F9] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${v}</span>` },
           { field: 'packingStyle', header: 'Packing Style', render: (v) => `<span class="text-xs text-[#5E6C84] whitespace-nowrap">${v}</span>` },
-          { field: 'productCategory', header: 'Product Category', render: (v) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#E0F2FE] text-[#00A4B7] border border-[#BAE6FD] whitespace-nowrap">${v}</span>` },
+          { field: 'productCategory', header: 'Product Category', render: (v) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#E0F2FE] text-[#00A4B7] border border-[#BAE6FD] whitespace-nowrap">${v}</span>` },
           { field: 'slabs', header: 'Slabs', render: (v) => `<span class="font-mono font-bold text-xs text-[#172B4D] whitespace-nowrap">${Number(v).toLocaleString()}</span>` },
           { field: 'kgs', header: 'Kgs', render: (v) => `<span class="font-mono font-extrabold text-xs text-[#006644] whitespace-nowrap">${Number(v).toLocaleString()} KG</span>` },
-          { field: 'lastUpdatedDate', header: 'Last Updated Date', render: (v) => `<span class="font-mono text-[11px] text-[#5E6C84] whitespace-nowrap">${v}</span>` },
-          { field: 'remarks', header: 'Remarks', render: (v) => `<span class="text-[11px] text-[#5E6C84] truncate max-w-[160px] block" title="${v}">${v || '—'}</span>` },
+          { field: 'lastUpdatedDate', header: 'Last Updated Date', render: (v) => `<span class="font-mono text-[13px] text-[#5E6C84] whitespace-nowrap">${v}</span>` },
+          { field: 'remarks', header: 'Remarks', render: (v) => `<span class="text-[13px] text-[#5E6C84] truncate max-w-[160px] block" title="${v}">${v || '—'}</span>` },
           {
             field: 'actions',
             header: 'Actions',

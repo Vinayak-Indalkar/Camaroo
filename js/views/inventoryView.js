@@ -1319,11 +1319,8 @@ export const InventoryView = {
         <form id="modal-add-indent-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Indent Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Indent Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -1365,12 +1362,9 @@ export const InventoryView = {
 
           <!-- Section 2: Item Details Section -->
           <div class="pt-2 border-t border-[#DFE1E6]">
-            <div class="flex items-center justify-between pb-2 mb-3">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details</h4>
-              </div>
-              <span id="modal-staged-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD]">${modalStagedItems.length} Item(s) Added</span>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details</h4>
+              
             </div>
 
             <!-- Item Input Grid Card -->
@@ -1704,8 +1698,7 @@ export const InventoryView = {
           <!-- Requisitioned Items Table Card -->
           <div class="bg-white border border-[#DFE1E6] rounded-xl overflow-hidden shadow-2xs">
             <div class="px-4 py-2.5 bg-[#FAFBFC] border-b border-[#DFE1E6] flex items-center justify-between">
-              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider flex items-center gap-1.5">
-                <svg class="w-3.5 h-3.5 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">
                 Requisitioned Items (${items.length})
               </h3>
               <span class="text-[11px] font-semibold text-[#5E6C84]">Total Requested: <strong>${items.reduce((acc, it) => acc + (it.requestedQty || 0), 0)} units</strong></span>
@@ -2109,11 +2102,8 @@ export const InventoryView = {
         <form id="modal-add-po-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -2201,14 +2191,9 @@ export const InventoryView = {
 
           <!-- Section 2: Work Flow Item Details -->
           <div class="pt-2 border-t border-[#DFE1E6]">
-            <div class="flex items-center justify-between pb-2 mb-3">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow (From Indent) - Item Details</h4>
-              </div>
-              <span id="modal-po-items-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD]">
-                ${modalStagedPoItems.length} Item(s) in Order
-              </span>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow (From Indent) - Item Details</h4>
+              
             </div>
 
             <!-- Item Input Grid Card -->
@@ -2693,11 +2678,8 @@ export const InventoryView = {
       confirmActions: false,
       content: `
         <form id="form-edit-po" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-            <div class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Header Information</h4>
-            </div>
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Header Information</h4>
             <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
           </div>
 
@@ -3070,11 +3052,8 @@ export const InventoryView = {
         <form id="modal-add-grn-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">GRN Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">GRN Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -3170,14 +3149,9 @@ export const InventoryView = {
 
           <!-- Section 2: Work Flow - Item Details -->
           <div class="pt-2 border-t border-[#DFE1E6]">
-            <div class="flex items-center justify-between pb-2 mb-3">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details</h4>
-              </div>
-              <span id="modal-grn-items-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD]">
-                ${modalStagedGrnItems.length} Item(s) in GRN
-              </span>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details</h4>
+              
             </div>
 
             <!-- Item Input Grid Card (4-Column Layout) -->
@@ -3610,9 +3584,8 @@ export const InventoryView = {
 
           <!-- Work Flow Item Details Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2">
-              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider flex items-center gap-1.5">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">
                 Item Details (${row.items?.length || 0})
               </h4>
               <div class="flex items-center gap-3">
@@ -3689,11 +3662,8 @@ export const InventoryView = {
       confirmActions: false,
       content: `
         <form id="form-edit-grn" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-            <div class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">GRN Header Information</h4>
-            </div>
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">GRN Header Information</h4>
             <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
           </div>
 
@@ -4086,11 +4056,8 @@ export const InventoryView = {
         <form id="modal-add-issue-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Issue Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Issue Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -4146,14 +4113,9 @@ export const InventoryView = {
 
           <!-- Section 2: Work Flow - Item Details -->
           <div class="pt-2 border-t border-[#DFE1E6]">
-            <div class="flex items-center justify-between pb-2 mb-3">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details</h4>
-              </div>
-              <span id="modal-issue-items-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD]">
-                ${modalStagedIssueItems.length} Item(s) in Issue
-              </span>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details</h4>
+              
             </div>
 
             <!-- Item Input Grid Card (4-Column Layout) -->
@@ -4519,9 +4481,8 @@ export const InventoryView = {
 
           <!-- Items Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2">
-              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider flex items-center gap-1.5">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">
                 Issued Items (${row.items?.length || 0})
               </h4>
               <div class="flex items-center gap-3">
@@ -4603,11 +4564,8 @@ export const InventoryView = {
       confirmActions: false,
       content: `
         <form id="form-edit-issue" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
-          <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-            <div class="flex items-center gap-2">
-              <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Issue Header Information</h4>
-            </div>
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Issue Header Information</h4>
             <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
           </div>
 
@@ -4801,7 +4759,7 @@ export const InventoryView = {
             render: (v, r) => `
               <div class="flex flex-col">
                 <span class="font-mono font-bold text-xs text-[#172B4D] hover:text-[#00A4B7] cursor-pointer">${v || r.piNumber || '-'}</span>
-                <span class="text-[11px] text-[#5E6C84] truncate max-w-[200px]">${r.consignee || r.supplierName || ''}</span>
+                <span class="text-[13px] text-[#5E6C84] truncate max-w-[200px]">${r.consignee || r.supplierName || ''}</span>
               </div>
             `
           },
@@ -4922,11 +4880,8 @@ export const InventoryView = {
         <form id="modal-add-pm-pi-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Proforma Invoice Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Proforma Invoice Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -5117,18 +5072,13 @@ export const InventoryView = {
 
           <!-- Section 2: Work Flow - Item Details Fields -->
           <div class="pt-2 border-t border-[#DFE1E6]">
-            <div class="flex items-center justify-between pb-2 mb-3">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details Fields</h4>
-              </div>
-              <span id="modal-pi-items-count" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD]">
-                ${modalStagedItems.length} Item(s) Added
-              </span>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details Fields</h4>
+              
             </div>
 
             <!-- Item Input Grid Card (4 columns responsive layout) -->
-            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-3.5 space-y-3 shadow-2xs">
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-4 space-y-3 shadow-2xs" style="padding: 16px !important;">
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 <!-- 1. Variety * -->
                 <div>
@@ -5377,7 +5327,7 @@ export const InventoryView = {
           <td class="py-2.5 px-3 text-[#172B4D]">${it.packingStyle}</td>
           <td class="py-2.5 px-3 text-[#5E6C84]">${it.processType}</td>
           <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${it.brand}</td>
-          <td class="py-2.5 px-3 text-[11px] text-[#0284C7] font-semibold">${it.bapMaster}</td>
+          <td class="py-2.5 px-3 text-[13px] text-[#0284C7] font-semibold">${it.bapMaster}</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D]">${Number(it.noOfCartons).toLocaleString()}</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A]">${Number(it.totalNetWeight).toLocaleString()} KGs</td>
           <td class="py-2.5 px-3 text-center">
@@ -5603,7 +5553,7 @@ export const InventoryView = {
 
           <!-- Items Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2 border-b border-[#DFE1E6]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details (${items.length})</h4>
             </div>
             <div class="overflow-x-auto border border-[#DFE1E6] rounded-xl bg-white shadow-2xs">
@@ -5628,7 +5578,7 @@ export const InventoryView = {
                       <td class="py-2.5 px-3 text-[#172B4D]">${it.packingStyle || it.unit || '-'}</td>
                       <td class="py-2.5 px-3 text-[#5E6C84]">${it.processType || '-'}</td>
                       <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${it.brand || '-'}</td>
-                      <td class="py-2.5 px-3 text-[11px] text-[#0284C7] font-semibold">${it.bapMaster || '-'}</td>
+                      <td class="py-2.5 px-3 text-[13px] text-[#0284C7] font-semibold">${it.bapMaster || '-'}</td>
                       <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D]">${Number(it.noOfCartons || it.quantity || 0).toLocaleString()}</td>
                       <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A]">${Number(it.totalNetWeight || it.baseValue || 0).toLocaleString()} KGs</td>
                     </tr>
@@ -5960,23 +5910,23 @@ export const InventoryView = {
 
       tbody.innerHTML = orderItems.map((it, idx) => `
         <tr class="hover:bg-[#F8FAFC]">
-          <td class="py-2.5 px-3 font-mono font-semibold text-[#00A4B7] whitespace-nowrap">${it.proNumber || '-'}</td>
-          <td class="py-2.5 px-3 font-semibold text-[#172B4D] whitespace-nowrap">${it.variety}</td>
+          <td class="py-2.5 px-3 font-mono text-[#5E6C84] whitespace-nowrap">${it.proNumber || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.variety}</td>
           <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.grade || '-'}</td>
           <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.packingStyle || '-'}</td>
-          <td class="py-2.5 px-3 text-[#172B4D] whitespace-nowrap">${it.brand || '-'}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">${Number(it.proQty || 0).toLocaleString()}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#172B4D] whitespace-nowrap">${Number(it.weightKg || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#172B4D] whitespace-nowrap">₹${Number(it.rate || 0).toFixed(2)}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">₹${Number(it.gross || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">${it.gstPercent}%</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.sgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.cgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmt || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[11px]">${it.plantCode || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.brand || '-'}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${Number(it.proQty || 0).toLocaleString()}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${Number(it.weightKg || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.rate || 0).toFixed(2)}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.gross || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${it.gstPercent}%</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.sgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.cgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.invoiceAmt || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[13px]">${it.plantCode || '-'}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-pm-po-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-pm-po-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -6001,16 +5951,14 @@ export const InventoryView = {
         <form id="modal-add-pm-po-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Purchase Order Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Purchase Order Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
-            <!-- Header Form Input Fields (Clean 4 columns responsive layout without extra padding/border/bg) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+            <!-- Header Form Input Fields Card (Same card container like Work Flow - Item Details Fields with 10px padding) -->
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-2.5 shadow-2xs" style="padding: 10px !important;">
+              <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <!-- 1. DOC NO -->
               <div>
                 <label for="pm-mpo-doc-no" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">DOC NO <span class="text-[#DE350B]">*</span></label>
@@ -6081,20 +6029,18 @@ export const InventoryView = {
                 <input type="text" id="pm-mpo-narration" placeholder="Purchase order purpose and special packaging instructions..." value="Packaging materials procurement against approved indent for export pack" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-medium text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" />
               </div>
             </div>
+            </div>
           </div>
 
           <!-- Section 2: Work Flow (From Indent) - Item Details Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow (From Indent) - Item Details Fields</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow (From Indent) - Item Details Fields</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
             <!-- Item Input Grid Card (4 columns responsive layout) -->
-            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-3.5 space-y-3 shadow-2xs">
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-4 space-y-3 shadow-2xs" style="padding: 16px !important;">
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 <!-- 1. PRO Number -->
                 <div>
@@ -6303,19 +6249,19 @@ export const InventoryView = {
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Total SGST</span>
-                <span id="pm-po-modal-total-sgst" class="text-sm font-mono font-semibold text-[#00A4B7]">₹0.00</span>
+                <span id="pm-po-modal-total-sgst" class="text-sm font-mono font-semibold text-[#172B4D]">₹0.00</span>
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Total CGST</span>
-                <span id="pm-po-modal-total-cgst" class="text-sm font-mono font-semibold text-[#00A4B7]">₹0.00</span>
+                <span id="pm-po-modal-total-cgst" class="text-sm font-mono font-semibold text-[#172B4D]">₹0.00</span>
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Total Tax</span>
-                <span id="pm-po-modal-total-tax" class="text-sm font-mono font-bold text-[#00A4B7]">₹0.00</span>
+                <span id="pm-po-modal-total-tax" class="text-sm font-mono font-bold text-[#172B4D]">₹0.00</span>
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Net Invoice Value</span>
-                <span id="pm-po-modal-net-inv" class="text-base font-mono font-bold text-[#00875A]">₹0.00</span>
+                <span id="pm-po-modal-net-inv" class="text-base font-mono font-bold text-[#172B4D]">₹0.00</span>
               </div>
             </div>
           </div>
@@ -6549,10 +6495,10 @@ export const InventoryView = {
           <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.sgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.cgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmt || it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[11px]">${it.plantCode || '-'}</td>
+          <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[13px]">${it.plantCode || '-'}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-edit-pm-po-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-edit-pm-po-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -6577,11 +6523,8 @@ export const InventoryView = {
         <div class="space-y-4 text-xs text-[#172B4D]">
           <!-- Section 1: Header Details -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Purchase Order Header Details</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Purchase Order Header Details</h4>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <div>
@@ -6818,7 +6761,7 @@ export const InventoryView = {
 
           <!-- Items Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2 border-b border-[#DFE1E6]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow (From Indent) - Item Details (${items.length})</h4>
             </div>
             <div class="overflow-x-auto border border-[#DFE1E6] rounded-xl bg-white shadow-2xs">
@@ -6857,7 +6800,7 @@ export const InventoryView = {
                       <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.sgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
                       <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.cgst || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
                       <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmt || it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-                      <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[11px]">${it.plantCode || '-'}</td>
+                      <td class="py-2.5 px-3 text-center text-[#5E6C84] whitespace-nowrap text-[13px]">${it.plantCode || '-'}</td>
                     </tr>
                   `).join('')}
                 </tbody>
@@ -7196,23 +7139,23 @@ export const InventoryView = {
 
       tbody.innerHTML = grnItems.map((it, idx) => `
         <tr class="hover:bg-[#F8FAFC]">
-          <td class="py-2.5 px-3 font-mono font-semibold text-[#00A4B7] whitespace-nowrap">${it.proNumber || '-'}</td>
-          <td class="py-2.5 px-3 font-semibold text-[#172B4D] whitespace-nowrap">${it.variety}</td>
+          <td class="py-2.5 px-3 font-mono text-[#5E6C84] whitespace-nowrap">${it.proNumber || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.variety}</td>
           <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.grade || '-'}</td>
           <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.packingStyle || '-'}</td>
-          <td class="py-2.5 px-3 text-[#172B4D] whitespace-nowrap">${it.location || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] whitespace-nowrap">${it.location || '-'}</td>
           <td class="py-2.5 px-3 font-mono text-[#5E6C84] whitespace-nowrap">${it.batch || '-'}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#5E6C84] whitespace-nowrap">${Number(it.ppoQty || 0).toLocaleString()}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">${Number(it.receivedQty || 0).toLocaleString()}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold ${(it.deviationQty || 0) < 0 ? 'text-[#DE350B]' : (it.deviationQty > 0 ? 'text-[#00875A]' : 'text-[#5E6C84]')} whitespace-nowrap">${it.deviationQty || 0}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#172B4D] whitespace-nowrap">₹${Number(it.itemPrice || 0).toFixed(2)}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">₹${Number(it.baseValue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">${it.gstPercent}%</td>
-          <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.taxAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${Number(it.ppoQty || 0).toLocaleString()}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${Number(it.receivedQty || 0).toLocaleString()}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${it.deviationQty || 0}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.itemPrice || 0).toFixed(2)}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.baseValue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">${it.gstPercent}%</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.taxAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold text-[#172B4D] whitespace-nowrap">₹${Number(it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-pm-grn-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-pm-grn-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -7237,16 +7180,14 @@ export const InventoryView = {
         <form id="modal-add-pm-grn-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Goods Receipt Note Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Goods Receipt Note Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
-            <!-- Header Form Input Fields (Clean 4 columns responsive layout) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+            <!-- Header Form Input Fields Card (10px padding like Work Flow Details Fields) -->
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-2.5 shadow-2xs" style="padding: 10px !important;">
+              <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <!-- 1. DOC NO -->
               <div>
                 <label for="pm-mgrn-doc" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">DOC NO <span class="text-[#DE350B]">*</span></label>
@@ -7337,20 +7278,18 @@ export const InventoryView = {
                 <input type="text" id="pm-mgrn-narration" placeholder="Inward receipt notes and physical verification remarks..." value="Packaging materials inward receipt against Purchase Order for export line" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-medium text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" />
               </div>
             </div>
+            </div>
           </div>
 
           <!-- Section 2: Work Flow - Item Details Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details Fields</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details Fields</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
             <!-- Item Input Grid Card (4 columns responsive layout) -->
-            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-3.5 space-y-3 shadow-2xs">
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-4 space-y-3 shadow-2xs" style="padding: 16px !important;">
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 <!-- 1. PRO Number -->
                 <div>
@@ -7583,15 +7522,15 @@ export const InventoryView = {
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Total Deviation</span>
-                <span id="pm-grn-modal-total-dev" class="text-sm font-mono font-bold text-[#5E6C84]">₹0.00</span>
+                <span id="pm-grn-modal-total-dev" class="text-sm font-mono font-bold text-[#172B4D]">₹0.00</span>
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Total Tax</span>
-                <span id="pm-grn-modal-total-tax" class="text-sm font-mono font-bold text-[#00A4B7]">₹0.00</span>
+                <span id="pm-grn-modal-total-tax" class="text-sm font-mono font-bold text-[#172B4D]">₹0.00</span>
               </div>
               <div>
                 <span class="text-[10px] uppercase font-bold text-[#5E6C84] block">Net Invoice Value</span>
-                <span id="pm-grn-modal-net-inv" class="text-base font-mono font-bold text-[#00875A]">₹0.00</span>
+                <span id="pm-grn-modal-net-inv" class="text-base font-mono font-bold text-[#172B4D]">₹0.00</span>
               </div>
             </div>
           </div>
@@ -7844,8 +7783,8 @@ export const InventoryView = {
           <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">₹${Number(it.taxAmount || it.gstTaxAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmount || (it.baseValue || 0) + (it.taxAmount || it.gstTaxAmount || 0)).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-edit-pm-grn-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-edit-pm-grn-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -7870,11 +7809,8 @@ export const InventoryView = {
         <div class="space-y-4 text-xs text-[#172B4D]">
           <!-- Section 1: Header Details -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Goods Receipt Note Header Details</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Goods Receipt Note Header Details</h4>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <div>
@@ -8136,7 +8072,7 @@ export const InventoryView = {
 
           <!-- Items Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2 border-b border-[#DFE1E6]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Work Flow - Item Details (${items.length})</h4>
             </div>
             <div class="overflow-x-auto border border-[#DFE1E6] rounded-xl bg-white shadow-2xs">
@@ -8480,10 +8416,10 @@ export const InventoryView = {
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">₹${Number(it.baseValue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">${it.gstPercent}%</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-[#5E6C84] text-[11px] whitespace-nowrap truncate max-w-[150px]">${it.purpose || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] text-[13px] whitespace-nowrap truncate max-w-[150px]">${it.purpose || '-'}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-pm-issue-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-pm-issue-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -8508,11 +8444,8 @@ export const InventoryView = {
         <form id="modal-add-pm-issue-form" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: Header Information -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Material Issue Header Information</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Material Issue Header Information</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
@@ -8546,16 +8479,13 @@ export const InventoryView = {
 
           <!-- Section 2: Item Details Fields -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details Fields</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Item Details Fields</h4>
               <span class="text-[11px] font-semibold text-[#5E6C84]">All fields marked with <span class="text-[#DE350B] font-bold">*</span> are required</span>
             </div>
 
             <!-- Item Input Grid Card (4 columns responsive layout) -->
-            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-3.5 space-y-3 shadow-2xs">
+            <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-xl p-4 space-y-3 shadow-2xs" style="padding: 16px !important;">
               <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 <!-- 1. Warehouse -->
                 <div>
@@ -8957,10 +8887,10 @@ export const InventoryView = {
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">₹${Number(it.baseValue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
           <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">${it.gstPercent || 0}%</td>
           <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-          <td class="py-2.5 px-3 text-[#5E6C84] text-[11px] whitespace-nowrap truncate max-w-[150px]">${it.purpose || '-'}</td>
+          <td class="py-2.5 px-3 text-[#5E6C84] text-[13px] whitespace-nowrap truncate max-w-[150px]">${it.purpose || '-'}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">
-            <button type="button" class="btn-remove-edit-pm-issue-item text-[#DE350B] hover:text-[#BF2600] p-1 rounded hover:bg-[#FFEBE6] transition-colors cursor-pointer" data-idx="${idx}" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+            <button type="button" class="dt-action-btn dt-delete-action btn-remove-edit-pm-issue-item" data-idx="${idx}" title="Remove item" aria-label="Remove item">
+              <svg class="w-4 h-4 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
         </tr>
@@ -8985,11 +8915,8 @@ export const InventoryView = {
         <div class="space-y-4 text-xs text-[#172B4D]">
           <!-- Section 1: Header Details -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-3 border-b border-[#DFE1E6]">
-              <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-                <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Material Issue Header Details</h4>
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Material Issue Header Details</h4>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <div>
@@ -9153,7 +9080,7 @@ export const InventoryView = {
 
           <!-- Items Table -->
           <div>
-            <div class="flex items-center justify-between pb-2 mb-2 border-b border-[#DFE1E6]">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Issued Items (${items.length})</h4>
             </div>
             <div class="overflow-x-auto border border-[#DFE1E6] rounded-xl bg-white shadow-2xs">
@@ -9190,7 +9117,7 @@ export const InventoryView = {
                       <td class="py-2.5 px-3 text-right font-mono font-bold text-[#172B4D] whitespace-nowrap">₹${Number(it.baseValue || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
                       <td class="py-2.5 px-3 text-right font-mono text-[#00A4B7] whitespace-nowrap">${it.gstPercent || 0}%</td>
                       <td class="py-2.5 px-3 text-right font-mono font-bold text-[#00875A] whitespace-nowrap">₹${Number(it.invoiceAmount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2 })}</td>
-                      <td class="py-2.5 px-3 text-[#5E6C84] text-[11px] whitespace-nowrap">${it.purpose || '-'}</td>
+                      <td class="py-2.5 px-3 text-[#5E6C84] text-[13px] whitespace-nowrap">${it.purpose || '-'}</td>
                     </tr>
                   `).join('')}
                 </tbody>

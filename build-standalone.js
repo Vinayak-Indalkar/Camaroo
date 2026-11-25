@@ -111,6 +111,56 @@ const html = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Devi Fisheries Limited ERP — Enterprise Seafood Processing & Export SaaS</title>
   
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Devi Fisheries Limited ERP is a next-generation enterprise management platform for seafood processing, aquaculture supply chains, cold storage management, customs clearance, and global seafood export logistics." />
+  <meta name="keywords" content="Devi Fisheries, seafood ERP, aquaculture ERP, seafood export SaaS, seafood processing, cold chain management, customs invoice, shipping bill EDI, ISF 10+2, FDA clearance, Vannamei shrimp" />
+  <meta name="author" content="Devi Fisheries Limited" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#00A4B7" />
+  <link rel="canonical" href="https://devifisheries.com/erp/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://devifisheries.com/erp/" />
+  <meta property="og:title" content="Devi Fisheries Limited ERP — Enterprise Seafood Processing & Export SaaS" />
+  <meta property="og:description" content="Enterprise cloud management platform for seafood processing, cold chain logistics, inventory traceability, and global export operations." />
+  <meta property="og:site_name" content="Devi Fisheries ERP" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Devi Fisheries Limited ERP — Enterprise Seafood Processing & Export SaaS" />
+  <meta name="twitter:description" content="Enterprise cloud management platform for seafood processing, cold chain logistics, inventory traceability, and global export operations." />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Devi Fisheries ERP",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All modern browsers (Chrome, Edge, Safari, Firefox)",
+        "description": "Comprehensive enterprise seafood processing, aquaculture supply chain, and export compliance software solution.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Devi Fisheries Limited",
+        "url": "https://devifisheries.com",
+        "sameAs": [
+          "https://www.linkedin.com/company/devi-fisheries-limited"
+        ]
+      }
+    ]
+  }
+  </script>
+  
   <!-- Single Unified Google Font: Noto Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

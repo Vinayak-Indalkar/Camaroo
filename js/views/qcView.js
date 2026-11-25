@@ -1478,7 +1478,7 @@ export const QCView = {
           return {
             field: 'gradeScore',
             header: 'Grade/Score',
-            render: val => `<span class="inline-flex items-center justify-center font-bold px-2 py-0.5 rounded text-[11px] bg-[#E3FCEF] text-[#006644]">${this.escape(val || '-')}</span>`
+            render: val => `<span class="inline-flex items-center justify-center font-bold px-2 py-0.5 rounded text-[13px] bg-[#E3FCEF] text-[#006644]">${this.escape(val || '-')}</span>`
           };
         }
         if (field.key === 'auditStartDate') {
@@ -1583,7 +1583,7 @@ export const QCView = {
           return {
             field: 'auditType',
             header: 'Audit Type',
-            render: val => `<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6]">${this.escape(val || '-')}</span>`
+            render: val => `<span class="inline-flex px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6]">${this.escape(val || '-')}</span>`
           };
         }
         if (field.key === 'certAuthority') {
@@ -1653,7 +1653,7 @@ export const QCView = {
           return {
             field: 'auditGrade',
             header: 'Audit Grade',
-            render: val => `<span class="inline-flex items-center justify-center font-bold px-2 py-0.5 rounded text-[11px] bg-[#E3FCEF] text-[#006644]">${this.escape(val || '-')}</span>`
+            render: val => `<span class="inline-flex items-center justify-center font-bold px-2 py-0.5 rounded text-[13px] bg-[#E3FCEF] text-[#006644]">${this.escape(val || '-')}</span>`
           };
         }
         if (field.key === 'status') {
@@ -1718,7 +1718,7 @@ export const QCView = {
           return {
             field: 'govAuthority',
             header: 'Government Authority',
-            render: val => `<span class="inline-flex px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6]">${this.escape(val || '-')}</span>`
+            render: val => `<span class="inline-flex px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6]">${this.escape(val || '-')}</span>`
           };
         }
         if (field.key === 'govRegNumber') {
@@ -3156,7 +3156,7 @@ export const QCView = {
                 <tr>
                   <td colspan="3" class="py-2.5 px-3 text-right uppercase tracking-wider text-[#475569]">Total Quantity:</td>
                   <td class="py-2.5 px-3 text-right font-mono text-sm text-[#00875A]">${totalQty.toLocaleString()} Kg</td>
-                  <td colspan="10" class="py-2.5 px-3 text-right text-[11px] text-[#64748B] italic">All 5 Antibiotic Metabolites within LOD / MRL specifications</td>
+                  <td colspan="10" class="py-2.5 px-3 text-right text-[13px] text-[#64748B] italic">All 5 Antibiotic Metabolites within LOD / MRL specifications</td>
                 </tr>
               </tfoot>
             </table>
@@ -3984,7 +3984,7 @@ export const QCView = {
           field: 'center',
           header: 'Center',
           sortable: true,
-          render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#42526E]">${v}</span>`
+          render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#42526E]">${v}</span>`
         },
         {
           field: 'arrivalDate',

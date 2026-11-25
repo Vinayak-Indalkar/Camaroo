@@ -654,11 +654,28 @@ table th,
 }
 
 .erp-table td {
-  padding: 11px 14px;
-  font-size: 13.5px !important; /* +1px from 12.5px */
+  padding: 8px 12px;
+  font-size: 13px !important;
+  font-weight: 600 !important;
   border-bottom: 1px solid #EAF0F6 !important;
-  color: #0F172A !important;
+  color: #172B4D !important;
   vertical-align: middle;
+  white-space: nowrap !important;
+}
+
+.erp-table td.dt-cell-amount,
+.erp-table th.dt-col-amount {
+  text-align: right !important;
+}
+
+.erp-table th.dt-col-amount > div {
+  justify-content: flex-end !important;
+}
+
+.erp-table td.dt-cell-amount span {
+  text-align: right !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
 }
 .erp-table tr:hover td {
   background-color: #F4F8FD !important;
@@ -2747,12 +2764,12 @@ div:has(> h1) {
 .erp-global-calendar-popup {
   position: fixed !important;
   z-index: 999999 !important;
-  width: 280px !important;
+  width: 290px !important;
   background-color: #FFFFFF !important;
   border: 1px solid #DFE1E6 !important;
-  border-radius: 16px !important;
-  padding: 14px !important;
-  box-shadow: 0 14px 30px -4px rgba(15, 23, 42, 0.16), 0 10px 10px -5px rgba(15, 23, 42, 0.06) !important;
+  border-radius: 0.75rem !important;
+  padding: 16px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
   display: none;
   animation: calendarAnim 0.15s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
@@ -3554,6 +3571,81 @@ html[data-density="spacious"] table td {
   line-height: 1.6 !important;
 }
 
+/* 1b. Application Global Font Size Engine */
+html[data-app-font-size="small"] {
+  font-size: 14.5px !important;
+}
+html[data-app-font-size="small"] body {
+  font-size: 12px;
+}
+html[data-app-font-size="small"] .erp-table td,
+html[data-app-font-size="small"] .erp-table td span {
+  font-size: 10px !important;
+}
+
+html[data-app-font-size="medium"] {
+  font-size: 16px !important;
+}
+html[data-app-font-size="medium"] body {
+  font-size: 13px;
+}
+html[data-app-font-size="medium"] .erp-table td,
+html[data-app-font-size="medium"] .erp-table td span {
+  font-size: 13px !important;
+}
+
+html[data-app-font-size="large"] {
+  font-size: 17.5px !important;
+}
+html[data-app-font-size="large"] body {
+  font-size: 14.5px;
+}
+html[data-app-font-size="large"] .erp-table td,
+html[data-app-font-size="large"] .erp-table td span {
+  font-size: 12px !important;
+}
+
+html[data-app-font-size="xl"] {
+  font-size: 19px !important;
+}
+html[data-app-font-size="xl"] body {
+  font-size: 16px;
+}
+html[data-app-font-size="xl"] .erp-table td,
+html[data-app-font-size="xl"] .erp-table td span {
+  font-size: 13px !important;
+}
+
+html[data-app-font-size="18px"],
+html[data-app-font-size="2xl"] {
+  font-size: 21px !important;
+}
+html[data-app-font-size="18px"] body,
+html[data-app-font-size="2xl"] body {
+  font-size: 18px;
+}
+html[data-app-font-size="18px"] .erp-table td,
+html[data-app-font-size="18px"] .erp-table td span,
+html[data-app-font-size="2xl"] .erp-table td,
+html[data-app-font-size="2xl"] .erp-table td span {
+  font-size: 14.5px !important;
+}
+
+html[data-app-font-size="20px"],
+html[data-app-font-size="3xl"] {
+  font-size: 23px !important;
+}
+html[data-app-font-size="20px"] body,
+html[data-app-font-size="3xl"] body {
+  font-size: 20px;
+}
+html[data-app-font-size="20px"] .erp-table td,
+html[data-app-font-size="20px"] .erp-table td span,
+html[data-app-font-size="3xl"] .erp-table td,
+html[data-app-font-size="3xl"] .erp-table td span {
+  font-size: 16px !important;
+}
+
 /* 2. High Contrast Theme Mode */
 html.theme-high-contrast {
   filter: contrast(1.12);
@@ -3657,4 +3749,205 @@ span.text-\[\#FF8B00\] {
 /* All table cell values in single black color (#172B4D), EXCEPT status lozenges/badges */
 .erp-table tbody td:not(.sticky-action-col):not([data-field*="status" i]):not([data-field*="Status"]) *:not([class*="bg-[#E3FCEF]"]):not([class*="bg-[#FFFAE6]"]):not([class*="bg-[#FFEBE6]"]):not([class*="bg-[#E0F2FE]"]):not([class*="bg-[#F1F5F9]"]):not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]):not(.dt-action-btn):not(svg):not(path) {
   color: #172B4D !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.erp-table tbody td.dt-cell-amount,
+.erp-table tbody td.dt-cell-amount * {
+  text-align: right !important;
+}
+
+/* ==========================================================================
+   Enterprise Standard Add & Edit Modals UI Design System Rules
+   ========================================================================== */
+
+/* 1. Modal Container & Dialog Sizing (80% screen width centered) */
+#erp-modal-root > div[class*="max-w-5xl"],
+#erp-modal-root > div[class*="w-[80vw]"],
+#erp-modal-root > div[class*="max-w-[80vw]"] {
+  width: 80vw !important;
+  max-width: 80vw !important;
+}
+
+#erp-modal-root > div[class*="rounded-"] {
+  border-radius: 0.75rem !important; /* rounded-xl */
+}
+
+/* 2. Modal Header: 12px top/bottom, 24px left/right */
+#erp-modal-root > div > div:first-child[class*="border-b"],
+#erp-drawer-root > div > div:first-child[class*="border-b"] {
+  padding: 12px 24px !important;
+}
+
+/* 3. Modal Body: 24px padding on all sides */
+#erp-modal-root > div > .p-6.overflow-y-auto,
+#erp-modal-root .modal-body,
+#erp-drawer-root > div > .p-6.overflow-y-auto {
+  padding: 24px !important;
+}
+
+/* 4. Section Headers inside Modals: Clean without bottom margin, icons, or count badges */
+#erp-modal-root form .border-b,
+#erp-modal-root form div:has(> h4),
+#erp-modal-root form div:has(> h3:not(#erp-modal-title)),
+#erp-modal-root form .flex.items-center.justify-between:has(h4),
+#erp-modal-root form .flex.items-center.justify-between:has(h3:not(#erp-modal-title)) {
+  margin-bottom: 0 !important;
+  padding-bottom: 8px !important;
+}
+
+#erp-modal-root form h4 svg,
+#erp-modal-root form h3:not(#erp-modal-title) svg,
+#erp-modal-root form div:has(> h4) > svg,
+#erp-modal-root form div:has(> h3) > svg,
+#erp-modal-root form .flex.items-center.gap-2 > svg,
+#erp-modal-root form .flex.items-center.gap-1\.5 > svg,
+#erp-modal-root form .border-b[class*="border-[#DFE1E6]"] h4 svg,
+#erp-modal-root form .border-b[class*="border-[#DFE1E6]"] div:has(h4) > svg,
+#erp-modal-root form .border-b[class*="border-[#DFE1E6]"] .flex > svg {
+  display: none !important;
+}
+
+#erp-modal-root form .flex.items-center.justify-between > span[class*="rounded-full"][class*="bg-[#E0F2FE]"],
+#erp-modal-root form .flex.items-center.justify-between > span[id*="-count"] {
+  display: none !important;
+}
+
+/* Suppress any details boxes inside action completed / success popups */
+#erp-modal-root #erp-confirm-msg ~ div[class*="bg-[#F4F5F7]"],
+#erp-modal-root #erp-confirm-msg + div[class*="bg-[#F4F5F7]"] {
+  display: none !important;
+}
+
+/* Remove side border, heading, and card padding from form sections inside modal forms */
+#erp-modal-root form .bg-white.rounded-xl.border,
+#erp-modal-root form div[class*="bg-white"][class*="rounded-xl"][class*="border"] {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+#erp-modal-root form .bg-white.rounded-xl.border > div[class*="border-b"]:has(h4),
+#erp-modal-root form div[class*="bg-white"][class*="rounded-xl"][class*="border"] > div[class*="border-b"]:has(h4),
+#erp-modal-root form .bg-white.rounded-xl.border > .flex.items-center:has(h4),
+#erp-modal-root form div[class*="bg-white"][class*="rounded-xl"][class*="border"] > .flex.items-center:has(h4) {
+  display: none !important;
+}
+
+/* 5. Header Information Form Input Cards: 10px padding */
+#erp-modal-root form > div > .grid:not(.dt-top-filter-body):not([class*="rounded-xl"]):not(:has(table)),
+#erp-modal-root form > .grid:not(.dt-top-filter-body):not([class*="rounded-xl"]):not(:has(table)) {
+  background-color: #F8FAFC !important;
+  border: 1px solid #DFE1E6 !important;
+  border-radius: 0.75rem !important;
+  padding: 10px !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  margin-top: 8px !important;
+}
+
+/* 6. Summary Calculation Cards: Clean Single Dark Neutral Color (No Multicolors) */
+#erp-modal-root [class*="rounded-xl"][class*="bg-[#F8FAFC]"] [class*="font-mono"][class*="text-[#00A4B7]"],
+#erp-modal-root [class*="rounded-xl"][class*="bg-[#F8FAFC]"] [class*="font-mono"][class*="text-[#00875A]"],
+#erp-modal-root [class*="rounded-xl"][class*="bg-[#F8FAFC]"] [class*="font-mono"][class*="text-[#0284C7]"] {
+  color: #172B4D !important;
+}
+
+/* 7. Modal Staged Items Table Data Styling */
+#erp-modal-root table tbody td:not(.text-right):not(.text-center):not(:has(button)):not(:has(svg)) {
+  color: #5E6C84 !important;
+  font-weight: 400 !important;
+  font-size: 13px !important;
+}
+
+#erp-modal-root table tbody td.text-right,
+#erp-modal-root table tbody td.dt-cell-amount {
+  text-align: right !important;
+  font-weight: 600 !important;
+  color: #172B4D !important;
+  font-size: 13px !important;
+}
+
+/* ==========================================================================
+   Universal Data Table Cell Font Size: Strict 13px Everywhere
+   ========================================================================== */
+.erp-table td,
+.erp-table td span,
+.erp-table tbody td,
+.erp-table tbody td span,
+.dt-table-scroll td,
+.dt-table-scroll td span,
+table.erp-table td,
+table.erp-table td span,
+.data-table-container table td,
+.data-table-container table td span,
+#erp-modal-root table tbody td,
+#erp-modal-root table tbody td span {
+  font-size: 13px !important;
+}
+
+/* 8. Modal Table Action / Remove Buttons - Circular 32x32 Delete Action */
+#erp-modal-root table tbody td [class*="btn-remove-"],
+#erp-modal-root table tbody td button[class*="hover:bg-[#FFEBE6]"],
+#erp-modal-root table tbody td button[class*="text-[#DE350B]"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  min-height: 32px !important;
+  border-radius: 50% !important;
+  background-color: #FFFFFF !important;
+  border: 1px solid #CBD5E1 !important;
+  color: #DC2626 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  transition: all 0.15s ease !important;
+}
+
+#erp-modal-root table tbody td [class*="btn-remove-"]:hover,
+#erp-modal-root table tbody td button[class*="hover:bg-[#FFEBE6]"]:hover,
+#erp-modal-root table tbody td button[class*="text-[#DE350B]"]:hover {
+  background-color: #FEE2E2 !important;
+  border-color: #DC2626 !important;
+  color: #DC2626 !important;
+}
+
+#erp-modal-root table tbody td [class*="btn-remove-"] svg,
+#erp-modal-root table tbody td button[class*="hover:bg-[#FFEBE6]"] svg,
+#erp-modal-root table tbody td button[class*="text-[#DE350B]"] svg {
+  width: 15px !important;
+  height: 15px !important;
+  min-width: 15px !important;
+  min-height: 15px !important;
+  color: #DC2626 !important;
+}
+
+/* 9. Modal Footer Buttons Standard */
+#erp-modal-root #erp-modal-footer {
+  padding: 14px 24px !important;
+}
+
+#erp-modal-root #erp-modal-footer .btn-secondary,
+#erp-modal-root #erp-modal-footer button:not(.btn-primary):not(.btn-danger) {
+  border-radius: 9999px !important;
+  padding: 8px 20px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  border: 1px solid #CBD5E1 !important;
+  background-color: #FFFFFF !important;
+  color: #475569 !important;
+}
+
+#erp-modal-root #erp-modal-footer .btn-primary,
+#erp-modal-root #erp-modal-footer button.btn-primary {
+  border-radius: 9999px !important;
+  padding: 8px 24px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  background-color: #00A4B7 !important;
+  color: #FFFFFF !important;
+  border: none !important;
 }

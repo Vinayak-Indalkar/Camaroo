@@ -3769,26 +3769,38 @@ openRoleModal(role = null, onSaved) {
                 <div class="col-span-2">
                   <label class="block text-[10px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Color Theme Mode</label>
                   <select id="g-theme-mode" class="w-full text-xs px-3 py-1.5 bg-white border border-[#DFE1E6] rounded-lg font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
-                    <option value="light" selected="">Light Theme (Official ERP Standard)</option>
-                    <option value="dark">Dark Charcoal Theme</option>
-                    <option value="auto">Auto (Follow OS Preference)</option>
+                    <option value="light" ${g.themeMode === 'light' ? 'selected' : ''}>Light Theme (Official ERP Standard)</option>
+                    <option value="dark" ${g.themeMode === 'dark' ? 'selected' : ''}>Dark Charcoal Theme</option>
+                    <option value="auto" ${g.themeMode === 'auto' || g.themeMode === 'system' ? 'selected' : ''}>Auto (Follow OS Preference)</option>
+                  </select>
+                </div>
+
+                <div class="col-span-2">
+                  <label class="block text-[10px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Application Font Size</label>
+                  <select id="g-app-font-size" class="w-full text-xs px-3 py-1.5 bg-white border border-[#DFE1E6] rounded-lg font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
+                    <option value="small" ${g.appFontSize === 'small' ? 'selected' : ''}>Small (Compact — 12px Base)</option>
+                    <option value="medium" ${!g.appFontSize || g.appFontSize === 'medium' ? 'selected' : ''}>Medium (Standard ERP — Default)</option>
+                    <option value="large" ${g.appFontSize === 'large' ? 'selected' : ''}>Large (Enhanced — 14px Base)</option>
+                    <option value="xl" ${g.appFontSize === 'xl' ? 'selected' : ''}>Extra Large (High Visibility — 16px Base)</option>
+                    <option value="18px" ${g.appFontSize === '18px' || g.appFontSize === '2xl' ? 'selected' : ''}>18px (Huge — Presentation Mode)</option>
+                    <option value="20px" ${g.appFontSize === '20px' || g.appFontSize === '3xl' ? 'selected' : ''}>20px (Maximum — Ultra Accessibility)</option>
                   </select>
                 </div>
 
                 <div>
                   <label class="block text-[10px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Sidebar Style</label>
                   <select id="g-sidebar-style" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded-lg font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
-                    <option value="dark-navy" selected="">Navy Slate (#0F172A)</option>
-                    <option value="pure-black">Midnight Black</option>
+                    <option value="dark-navy" ${g.sidebarStyle === 'dark-navy' ? 'selected' : ''}>Navy Slate (#0F172A)</option>
+                    <option value="pure-black" ${g.sidebarStyle === 'pure-black' ? 'selected' : ''}>Midnight Black</option>
                   </select>
                 </div>
 
                 <div>
                   <label class="block text-[10px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Table Row Density</label>
                   <select id="g-table-density" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded-lg font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
-                    <option value="compact">Compact (32px)</option>
-                    <option value="comfortable" selected="">Comfortable (40px)</option>
-                    <option value="spacious">Spacious (48px)</option>
+                    <option value="compact" ${g.tableDensity === 'compact' ? 'selected' : ''}>Compact (32px)</option>
+                    <option value="comfortable" ${!g.tableDensity || g.tableDensity === 'comfortable' ? 'selected' : ''}>Comfortable (40px)</option>
+                    <option value="spacious" ${g.tableDensity === 'spacious' ? 'selected' : ''}>Spacious (48px)</option>
                   </select>
                 </div>
               </div>
@@ -4151,6 +4163,7 @@ openRoleModal(role = null, onSaved) {
               alertTone: document.getElementById('g-sound-tone')?.value || g.alertTone,
 
               themeMode: document.getElementById('g-theme-mode')?.value || g.themeMode,
+              appFontSize: document.getElementById('g-app-font-size')?.value || g.appFontSize,
               sidebarStyle: document.getElementById('g-sidebar-style')?.value || g.sidebarStyle,
               tableDensity: document.getElementById('g-table-density')?.value || g.tableDensity,
               highContrast: document.getElementById('g-high-contrast')?.checked ?? g.highContrast,
@@ -4399,6 +4412,12 @@ openRoleModal(role = null, onSaved) {
       Toast.show(`Table density set to ${e.target.value.toUpperCase()}`, 'info', 'Density');
     });
 
+    document.getElementById('g-app-font-size')?.addEventListener('change', (e) => {
+      AppSettings.applyAll({ ...AppSettings.getAll(), appFontSize: e.target.value });
+      const label = e.target.options[e.target.selectedIndex]?.text.split('(')[0].trim() || e.target.value;
+      Toast.show(`Application font size set to ${label}`, 'info', 'Font Size');
+    });
+
     document.getElementById('g-sidebar-style')?.addEventListener('change', (e) => {
       AppSettings.applyAll({ ...AppSettings.getAll(), sidebarStyle: e.target.value });
       Toast.show(`Sidebar style updated`, 'info', 'Sidebar');
@@ -4561,7 +4580,7 @@ openRoleModal(role = null, onSaved) {
           field: 'code',
           header: 'Form Code',
           sortable: true,
-          render: (val) => `<span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[11px]">${val}</span>`
+          render: (val) => `<span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[13px]">${val}</span>`
         },
         {
           field: 'name',
@@ -4578,7 +4597,7 @@ openRoleModal(role = null, onSaved) {
           field: 'category',
           header: 'Category',
           sortable: true,
-          render: (val) => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF]">${val}</span>`
+          render: (val) => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF]">${val}</span>`
         },
         {
           field: 'fieldsCount',
@@ -4855,7 +4874,7 @@ openRoleModal(role = null, onSaved) {
           sortable: true,
           render: (val, row) => `
             <div>
-              <span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[11px]">${val}</span>
+              <span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[13px]">${val}</span>
               <div class="text-[11px] text-[#5E6C84] truncate max-w-[200px] mt-0.5">${row.formName}</div>
             </div>
           `
@@ -5629,7 +5648,7 @@ openRoleModal(role = null, onSaved) {
           field: 'id',
           header: 'ID',
           sortable: true,
-          render: (val) => `<span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[11px]">${val}</span>`
+          render: (val) => `<span class="font-mono font-bold text-[#00A4B7] bg-[#F0F9FF] px-2 py-0.5 rounded border border-[#BAE6FD] text-[13px]">${val}</span>`
         },
         {
           field: 'buyer',
@@ -5647,7 +5666,7 @@ openRoleModal(role = null, onSaved) {
           field: 'container',
           header: 'Container / Reefer',
           sortable: true,
-          render: (val) => `<span class="font-mono text-[11px] text-[#5E6C84]">${val}</span>`
+          render: (val) => `<span class="font-mono text-[13px] text-[#5E6C84]">${val}</span>`
         },
         {
           field: 'port',

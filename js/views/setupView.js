@@ -5618,7 +5618,7 @@ export const SetupView = {
       columns: [
         { field: 'code', header: 'Code / ID', render: (v) => `<span class="font-bold text-[#172B4D] font-mono">${v}</span>` },
         { field: 'name', header: 'Name / Entity Description', render: (v) => `<span class="font-bold text-[#172B4D]">${v}</span>` },
-        { field: 'details', header: 'Configuration Details & Parameters', render: (v) => `<span class="text-[11px] text-[#5E6C84]">${v || '—'}</span>` },
+        { field: 'details', header: 'Configuration Details & Parameters', render: (v) => `<span class="text-[13px] text-[#5E6C84]">${v || '—'}</span>` },
         { field: 'status', header: 'Operating Status', type: 'status' }
       ],
       actions: [
@@ -6062,17 +6062,17 @@ export const SetupView = {
                   </tr>
                 ` : clientUsers.slice(0, 10).map((u, idx) => `
                   <tr class="hover:bg-[#F9FAFB] transition-colors cursor-pointer client-user-row" data-user-id="${u.id}" title="Click to view full user details, role & assigned modules">
-                    <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[11px]">${idx + 1}</td>
+                    <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[13px]">${idx + 1}</td>
                     <td class="py-2.5 px-3 font-mono font-bold text-[#0284C7]">${u.username || u.id.toLowerCase()}</td>
                     <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${u.name || u.username || '—'}</td>
-                    <td class="py-2.5 px-3 font-mono text-[11px] text-[#5E6C84]">${u.id}</td>
+                    <td class="py-2.5 px-3 font-mono text-[13px] text-[#5E6C84]">${u.id}</td>
                     <td class="py-2.5 px-3">
                       <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#F0F9FF] border border-[#BAE6FD] text-[#0284C7] whitespace-nowrap shrink-0 shadow-2xs" style="border-radius: 9999px !important; font-size: 10px !important; line-height: 14px !important;">
                         <span>${u.role || '—'}</span>
                       </span>
                     </td>
                     <td class="py-2.5 px-3 text-[#42526E] font-medium">${u.department || '—'}</td>
-                    <td class="py-2.5 px-3 text-[#5E6C84] text-[11px]">${u.productionPlant || (u.plantAccess ? u.plantAccess[0] : 'All Plants')}</td>
+                    <td class="py-2.5 px-3 text-[#5E6C84] text-[13px]">${u.productionPlant || (u.plantAccess ? u.plantAccess[0] : 'All Plants')}</td>
                     <td class="py-2.5 px-3 text-center">
                       <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold ${
                         u.status === 'Active' ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#FFEBE6] text-[#BF2600]'
@@ -6159,17 +6159,17 @@ export const SetupView = {
           <tr><td colspan="8" class="py-8 text-center text-xs text-[#8993A4] italic">No users found.</td></tr>
         ` : pItems.map((u, i) => `
           <tr class="hover:bg-[#F9FAFB] transition-colors cursor-pointer client-user-row" data-user-id="${u.id}" title="Click to view full user details, role & assigned modules">
-            <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[11px]">${startIdx + i + 1}</td>
+            <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[13px]">${startIdx + i + 1}</td>
             <td class="py-2.5 px-3 font-mono font-bold text-[#0284C7]">${u.username || u.id.toLowerCase()}</td>
             <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${u.name || u.username || '—'}</td>
-            <td class="py-2.5 px-3 font-mono text-[11px] text-[#5E6C84]">${u.id}</td>
+            <td class="py-2.5 px-3 font-mono text-[13px] text-[#5E6C84]">${u.id}</td>
             <td class="py-2.5 px-3">
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[#F0F9FF] border border-[#BAE6FD] text-[#0284C7] whitespace-nowrap shrink-0 shadow-2xs" style="border-radius: 9999px !important; font-size: 10px !important; line-height: 14px !important;">
                 <span>${u.role || '—'}</span>
               </span>
             </td>
             <td class="py-2.5 px-3 text-[#42526E] font-medium">${u.department || '—'}</td>
-            <td class="py-2.5 px-3 text-[#5E6C84] text-[11px]">${u.productionPlant || (u.plantAccess ? u.plantAccess[0] : 'All Plants')}</td>
+            <td class="py-2.5 px-3 text-[#5E6C84] text-[13px]">${u.productionPlant || (u.plantAccess ? u.plantAccess[0] : 'All Plants')}</td>
             <td class="py-2.5 px-3 text-center">
               <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold ${
                 u.status === 'Active' ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#FFEBE6] text-[#BF2600]'
@@ -10856,9 +10856,9 @@ export const SetupView = {
 
                     return `
                       <tr class="hover:bg-[#F8FAFC] transition-colors">
-                        <td class="py-2.5 px-3 text-center font-bold text-[#8993A4] font-mono text-[11px]">${idx + 1}</td>
+                        <td class="py-2.5 px-3 text-center font-bold text-[#8993A4] font-mono text-[13px]">${idx + 1}</td>
                         <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${smTitle}</td>
-                        <td class="py-2.5 px-3 font-mono text-[11px] text-[#00A4B7]">${smRoute}</td>
+                        <td class="py-2.5 px-3 font-mono text-[13px] text-[#00A4B7]">${smRoute}</td>
                         <td class="py-2.5 px-3 text-center">
                           <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold ${smIsAct ? 'bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]' : 'bg-[#FFEBE6] text-[#DE350B] border border-[#FFBDAD]'}">
                             ${smStatus}
@@ -10908,9 +10908,9 @@ export const SetupView = {
 
                     return `
                       <tr class="hover:bg-[#F8FAFC] transition-colors">
-                        <td class="py-2.5 px-3 text-center font-bold text-[#8993A4] font-mono text-[11px]">${idx + 1}</td>
+                        <td class="py-2.5 px-3 text-center font-bold text-[#8993A4] font-mono text-[13px]">${idx + 1}</td>
                         <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${tb.label}</td>
-                        <td class="py-2.5 px-3 font-mono text-[11px] text-[#00A4B7]">${tb.route}</td>
+                        <td class="py-2.5 px-3 font-mono text-[13px] text-[#00A4B7]">${tb.route}</td>
                         <td class="py-2.5 px-3">
                           <span class="px-2 py-0.5 rounded text-[10.5px] font-semibold border ${typeBadgeClass} uppercase">
                             ${tb.type || 'system'}
@@ -11023,9 +11023,9 @@ export const SetupView = {
                 const smRoute = sm.tabs?.[0]?.route || sm.route || sm.url || sm.hash || '—';
                 return `
                 <tr class="hover:bg-[#F9FAFB] transition-colors">
-                  <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[11px]">${actualIdx + 1}</td>
+                  <td class="py-2.5 px-3 text-[#8993A4] font-mono text-[13px]">${actualIdx + 1}</td>
                   <td class="py-2.5 px-3 font-semibold text-[#172B4D]">${sm.title || sm.name}</td>
-                  <td class="py-2.5 px-3 font-mono text-[11px] text-[#0284C7]">${smRoute}</td>
+                  <td class="py-2.5 px-3 font-mono text-[13px] text-[#0284C7]">${smRoute}</td>
                   <td class="py-2.5 px-3 text-center">
                     <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold ${
                       sm.status === 'Inactive' ? 'bg-rose-50 text-[#FF5630] border border-rose-200' : 'bg-emerald-50 text-[#00875A] border border-emerald-200'
@@ -12685,7 +12685,7 @@ export const SetupView = {
           field: 'menuLabel',
           header: 'Main Menu',
           render: (v, r) => `
-            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F0F9FF] text-[#00A4B7] border border-[#BAE6FD]">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[13px] font-bold bg-[#F0F9FF] text-[#00A4B7] border border-[#BAE6FD]">
               ${v || (r.menuKey ? r.menuKey.toUpperCase() : 'GENERAL')}
             </span>
           `
@@ -12694,7 +12694,7 @@ export const SetupView = {
           field: 'submenuTitle',
           header: 'Sub Menu',
           render: (v, r) => `
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-medium bg-[#FAFBFC] border border-[#DFE1E6] text-[#172B4D]">
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[13px] font-medium bg-[#FAFBFC] border border-[#DFE1E6] text-[#172B4D]">
               ${v || r.submenuId || 'Configuration'}
             </span>
           `
@@ -12702,7 +12702,7 @@ export const SetupView = {
         {
           field: 'route',
           header: 'Route URL Hash',
-          render: (v) => `<span class="font-mono text-[11px] text-[#5E6C84] block truncate max-w-[200px]" title="${v || ''}">${v || '—'}</span>`
+          render: (v) => `<span class="font-mono text-[13px] text-[#5E6C84] block truncate max-w-[200px]" title="${v || ''}">${v || '—'}</span>`
         },
         {
           field: 'type',
@@ -14337,7 +14337,7 @@ export const SetupView = {
         pageSize: 10,
         columns: [
           { field: 'id', header: 'Log ID', render: (v) => `<span class="font-mono font-bold text-[#172B4D]">${v}</span>` },
-          { field: 'timestamp', header: 'Timestamp', render: (v) => `<span class="text-[#5E6C84] text-[11px] whitespace-nowrap">${v}</span>` },
+          { field: 'timestamp', header: 'Timestamp', render: (v) => `<span class="text-[#5E6C84] text-[13px] whitespace-nowrap">${v}</span>` },
           { 
             field: 'user', 
             header: 'User & Role', 

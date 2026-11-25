@@ -3956,7 +3956,7 @@ export const ColdstoreView = {
             field: 'grade',
             header: 'Grade',
             sortable: true,
-            render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D]">${v}</span>`
+            render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D]">${v}</span>`
           },
           // 8. Species
           {
@@ -5664,7 +5664,7 @@ export const ColdstoreView = {
             field: 'grade',
             header: 'Grade',
             sortable: true,
-            render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v}</span>`
+            render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v}</span>`
           },
           // 13. Ordered Mcs
           {
@@ -6763,7 +6763,7 @@ export const ColdstoreView = {
             field: 'grade',
             header: 'GRADE',
             sortable: true,
-            render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v}</span>`
+            render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v}</span>`
           },
           // 8. SOAKING
           {
@@ -9945,9 +9945,8 @@ export const ColdstoreView = {
 
           <!-- Line Items Section Heading -->
           <div class="flex items-center justify-between pt-1">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider flex items-center gap-1.5">
-              <svg class="w-3.5 h-3.5 text-[#0284C7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
-              <span>Transferred Stock Items (${items.length})</span>
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">
+              Transferred Stock Items (${items.length})
             </h4>
           </div>
 
@@ -9994,7 +9993,7 @@ export const ColdstoreView = {
         // 13. Kgs
         { field: 'kgs', header: 'Kgs', sortable: true, render: v => `<span class="font-mono font-bold text-[#00875A] whitespace-nowrap">${Number(v || 0).toFixed(2)}</span>` },
         // 14. Reason
-        { field: 'reason', header: 'Reason', sortable: true, render: v => `<span class="text-[#5E6C84] text-[11px] whitespace-nowrap">${v || 'Inter-Branch Stock Balancing'}</span>` }
+        { field: 'reason', header: 'Reason', sortable: true, render: v => `<span class="text-[#5E6C84] text-[13px] whitespace-nowrap">${v || 'Inter-Branch Stock Balancing'}</span>` }
       ],
       actionsTitle: 'Actions',
       actions: [
@@ -10278,7 +10277,7 @@ export const ColdstoreView = {
           // 6. Variety
           { field: 'variety', header: 'Variety', sortable: true, render: v => `<span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
           // 7. Grade
-          { field: 'grade', header: 'Grade', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
+          { field: 'grade', header: 'Grade', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#F4F5F7] text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
           // 8. Species
           { field: 'species', header: 'Species', sortable: true, render: v => `<span class="text-xs text-[#5E6C84] italic whitespace-nowrap">${v || '-'}</span>` },
           // 9. FreezingType
@@ -10958,9 +10957,9 @@ export const ColdstoreView = {
           { field: 'barCode', header: 'Bar Code', sortable: true, render: v => `<span class="font-mono font-semibold text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
           { field: 'poNumber', header: 'Po Number', sortable: true, render: v => `<span class="font-mono font-bold text-[#0284C7] whitespace-nowrap">${v || '-'}</span>` },
           { field: 'productionPlant', header: 'Production Plant', sortable: true, render: v => `<span class="font-medium text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
-          { field: 'group', header: 'Group', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${v || '-'}</span>` },
+          { field: 'group', header: 'Group', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-semibold bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6] whitespace-nowrap">${v || '-'}</span>` },
           { field: 'variety', header: 'Variety', sortable: true, render: v => `<span class="font-medium text-[#172B4D] whitespace-nowrap">${v || '-'}</span>` },
-          { field: 'grade', header: 'Grade', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#0284C7] whitespace-nowrap">${v || '-'}</span>` },
+          { field: 'grade', header: 'Grade', sortable: true, render: v => `<span class="px-2 py-0.5 rounded text-[13px] font-bold bg-[#E0F2FE] text-[#0284C7] whitespace-nowrap">${v || '-'}</span>` },
           { field: 'mcs', header: 'Mcs', sortable: true, render: v => `<span class="font-mono font-bold text-[#00875A]">${Number(v || 0).toLocaleString()}</span>` },
           { field: 'bags', header: 'Bags', sortable: true, render: v => `<span class="font-mono font-bold text-[#172B4D]">${Number(v || 0).toLocaleString()}</span>` },
           { field: 'packingStyle', header: 'Packing Style', sortable: true, render: v => `<span class="whitespace-nowrap font-medium text-[#172B4D]">${v || '-'}</span>` },

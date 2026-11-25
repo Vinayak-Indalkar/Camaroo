@@ -54,13 +54,13 @@ export const Modal = {
       sm: 'max-w-md',
       md: 'max-w-xl',
       lg: 'max-w-3xl',
-      xl: 'max-w-5xl',
+      xl: 'w-[80vw] max-w-[80vw]',
       '2xl': 'max-w-6xl',
       '3xl': 'max-w-7xl',
       '4xl': 'max-w-[90vw]',
       full: 'max-w-[95vw]'
     };
-    const modalWidthClass = sizeClasses[size] || (typeof size === 'string' && size.startsWith('max-w-') ? size : 'max-w-xl');
+    const modalWidthClass = sizeClasses[size] || (typeof size === 'string' && (size.startsWith('max-w-') || size.startsWith('w-')) ? size : 'max-w-xl');
 
     const modalEl = document.createElement('div');
     modalEl.id = 'erp-modal-root';
@@ -78,10 +78,16 @@ export const Modal = {
       buttonsHtml += `<button id="modal-btn-${idx}" type="button" class="${cls}">${btn.label || btn.text || ""}</button>`;
     });
 
+    const isWCustom = modalWidthClass.includes('w-[');
+    const widthBase = isWCustom ? '' : 'w-full';
+    const inlineWidthStyle = (size === 'xl' || modalWidthClass.includes('80vw'))
+      ? 'style="width: 80vw !important; max-width: 80vw !important;"'
+      : '';
+
     modalEl.innerHTML = `
-      <div class="bg-white rounded-lg shadow-2xl border border-[#DFE1E6] w-full ${modalWidthClass} flex flex-col max-h-[90vh] animate-fade-in overflow-hidden" role="dialog" aria-modal="true" aria-labelledby="erp-modal-title">
+      <div class="bg-white rounded-xl shadow-2xl border border-[#DFE1E6] ${widthBase} ${modalWidthClass} flex flex-col max-h-[90vh] animate-fade-in overflow-hidden" role="dialog" aria-modal="true" aria-labelledby="erp-modal-title" ${inlineWidthStyle}>
         <!-- Modal Header -->
-        <div class="px-6 py-4 border-b border-[#DFE1E6] flex items-center justify-between bg-[#FAFBFC]">
+        <div class="px-6 py-4 border-b border-[#DFE1E6] flex items-center justify-between bg-[#FAFBFC]" style="padding: 12px 24px !important;">
           <h3 id="erp-modal-title" class="text-base font-semibold text-[#172B4D] flex items-center gap-2">
             ${title}
           </h3>
@@ -91,7 +97,7 @@ export const Modal = {
         </div>
 
         <!-- Modal Body -->
-        <div class="p-6 overflow-y-auto flex-1 text-sm text-[#172B4D]">
+        <div class="p-6 overflow-y-auto flex-1 text-sm text-[#172B4D]" style="padding: 24px !important;">
           ${content}
         </div>
 
@@ -179,7 +185,7 @@ export const Modal = {
     drawerEl.innerHTML = `
       <div class="bg-white h-full shadow-2xl border-l border-[#DFE1E6] ${width} flex flex-col drawer-panel transform transition-transform duration-300 translate-x-full">
         <!-- Drawer Header -->
-        <div class="px-6 py-4 border-b border-[#DFE1E6] flex items-center justify-between bg-[#FAFBFC]">
+        <div class="px-6 py-4 border-b border-[#DFE1E6] flex items-center justify-between bg-[#FAFBFC]" style="padding: 12px 24px !important;">
           <div>
             <h3 id="erp-confirm-title" class="text-base font-bold text-[#172B4D]">${title}</h3>
             ${subtitle ? `<p class="text-xs text-[#5E6C84] mt-0.5">${subtitle}</p>` : ''}
@@ -190,7 +196,7 @@ export const Modal = {
         </div>
 
         <!-- Drawer Content -->
-        <div class="p-6 overflow-y-auto flex-1 text-sm text-[#172B4D]">
+        <div class="p-6 overflow-y-auto flex-1 text-sm text-[#172B4D]" style="padding: 24px !important;">
           ${content}
         </div>
 
@@ -220,7 +226,7 @@ export const Modal = {
     }
   },
 
-  // Confirmation Dialog
+  // Confirmation Dialog (Centered Card Popup matching Enterprise Design System)
   confirm({ title = 'Confirm Action', message, confirmText = 'Confirm', confirmLabel = null, cancelText = 'Cancel', isDestructive = false, type = 'primary', onConfirm, context = null }) {
     const finalConfirmText = confirmLabel || confirmText;
     const finalIsDestructive = Boolean(isDestructive || type === 'danger');
@@ -240,28 +246,56 @@ export const Modal = {
       this.activeModal = previous;
       this.onDismiss = previousDismiss;
     };
-    this.open({
-      title,
-      content: `<div class="py-2 text-[#42526E]">${message}</div>`,
-      confirmActions: false,
-      onClose: restore,
-      footerButtons: [
-        {
-          label: cancelText,
-          type: 'secondary',
-          onClick: (modal) => modal.close()
-        },
-        {
-          label: finalConfirmText,
-          type: finalIsDestructive ? 'danger' : 'primary',
-          onClick: (modal) => {
-            this.onDismiss = null;
-            modal.close();
-            restore();
-            if (onConfirm) this.completeAction(onConfirm, context || previous);
-          }
-        }
-      ]
+
+    const modalEl = document.createElement('div');
+    modalEl.id = 'erp-modal-root';
+    modalEl.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 drawer-backdrop';
+
+    const iconBg = finalIsDestructive ? 'bg-[#FFEBE6] text-[#DE350B]' : 'bg-[#E0F2FE] text-[#00A4B7]';
+    const iconSvg = finalIsDestructive
+      ? `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>`
+      : `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>`;
+
+    modalEl.innerHTML = `
+      <div class="bg-white rounded-xl shadow-2xl border border-[#DFE1E6] w-full max-w-md flex flex-col animate-fade-in overflow-hidden text-center p-6">
+        <div class="w-12 h-12 rounded-full ${iconBg} mx-auto flex items-center justify-center mb-3 shadow-xs">
+          ${iconSvg}
+        </div>
+        
+        <h3 class="text-base font-extrabold text-[#172B4D] mb-1.5">${title}</h3>
+        <p id="erp-confirm-msg" class="text-xs text-[#5E6C84] leading-relaxed">${message}</p>
+
+        <div class="mt-5 flex items-center justify-center gap-3">
+          <button id="modal-confirm-cancel-btn" type="button" class="btn-secondary w-full py-2.5 rounded-full text-xs font-semibold border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer">
+            ${cancelText}
+          </button>
+          <button id="modal-confirm-ok-btn" type="button" class="${finalIsDestructive ? 'btn-danger bg-[#DE350B] hover:bg-[#BF2600]' : 'btn-primary bg-[#00A4B7] hover:bg-[#008F9F]'} w-full py-2.5 rounded-full text-xs font-bold text-white shadow-xs hover:shadow cursor-pointer transition-all">
+            ${finalConfirmText}
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.body.appendChild(modalEl);
+    this.activeModal = modalEl;
+
+    const handleCancel = () => {
+      modalEl.remove();
+      this.activeModal = null;
+      restore();
+    };
+
+    const handleConfirm = () => {
+      modalEl.remove();
+      this.activeModal = null;
+      restore();
+      if (onConfirm) this.completeAction(onConfirm, context || previous);
+    };
+
+    modalEl.querySelector('#modal-confirm-cancel-btn').addEventListener('click', handleCancel);
+    modalEl.querySelector('#modal-confirm-ok-btn').addEventListener('click', handleConfirm);
+    modalEl.addEventListener('click', (e) => {
+      if (e.target === modalEl) handleCancel();
     });
   },
 
@@ -273,20 +307,6 @@ export const Modal = {
     modalEl.id = 'erp-modal-root';
     modalEl.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 drawer-backdrop';
 
-    let detailsHtml = '';
-    if (details && Array.isArray(details) && details.length > 0) {
-      detailsHtml = `
-        <div class="mt-3.5 p-3 bg-[#F4F5F7] rounded-lg border border-[#DFE1E6] text-xs space-y-1.5 text-left">
-          ${details.map(d => `
-            <div class="flex items-center justify-between">
-              <span class="text-[#6B778C] font-medium">${d.label}:</span>
-              <span class="font-bold text-[#172B4D]">${d.value}</span>
-            </div>
-          `).join('')}
-        </div>
-      `;
-    }
-
     modalEl.innerHTML = `
       <div class="bg-white rounded-xl shadow-2xl border border-[#DFE1E6] w-full max-w-md flex flex-col animate-fade-in overflow-hidden text-center p-6">
         <div class="w-12 h-12 rounded-full bg-[#E3FCEF] text-[#006644] mx-auto flex items-center justify-center mb-3 shadow-xs">
@@ -295,8 +315,6 @@ export const Modal = {
         
         <h3 class="text-base font-extrabold text-[#172B4D] mb-1.5">${title}</h3>
         <p id="erp-confirm-msg" class="text-xs text-[#5E6C84] leading-relaxed">${message}</p>
-        
-        ${detailsHtml}
 
         <div class="mt-5 flex justify-center">
           <button id="modal-success-btn" class="btn-primary w-full py-2.5 rounded-full text-xs font-bold shadow-xs hover:shadow cursor-pointer">
@@ -333,5 +351,52 @@ export const Modal = {
         handleDismiss();
       }
     }, 5000);
+  },
+
+  // Alert / Info Dialog matching Enterprise Card Popup Design System
+  alert({ title = 'Notice', message = '', buttonText = 'OK', type = 'info', onConfirm = null }) {
+    this.close();
+
+    const modalEl = document.createElement('div');
+    modalEl.id = 'erp-modal-root';
+    modalEl.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 drawer-backdrop';
+
+    const isWarning = type === 'warning';
+    const isDanger = type === 'danger' || type === 'error';
+    const iconBg = isDanger ? 'bg-[#FFEBE6] text-[#DE350B]' : (isWarning ? 'bg-[#FFFAE6] text-[#FF8B00]' : 'bg-[#E0F2FE] text-[#00A4B7]');
+    const iconSvg = isDanger 
+      ? `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>`
+      : `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>`;
+
+    modalEl.innerHTML = `
+      <div class="bg-white rounded-xl shadow-2xl border border-[#DFE1E6] w-full max-w-md flex flex-col animate-fade-in overflow-hidden text-center p-6">
+        <div class="w-12 h-12 rounded-full ${iconBg} mx-auto flex items-center justify-center mb-3 shadow-xs">
+          ${iconSvg}
+        </div>
+        
+        <h3 class="text-base font-extrabold text-[#172B4D] mb-1.5">${title}</h3>
+        <p id="erp-confirm-msg" class="text-xs text-[#5E6C84] leading-relaxed">${message}</p>
+
+        <div class="mt-5 flex justify-center">
+          <button id="modal-alert-btn" class="btn-primary w-full py-2.5 rounded-full text-xs font-bold shadow-xs hover:shadow cursor-pointer">
+            ${buttonText}
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.body.appendChild(modalEl);
+    this.activeModal = modalEl;
+
+    const handleDismiss = () => {
+      this.close();
+      if (onConfirm) onConfirm();
+    };
+
+    const btn = modalEl.querySelector('#modal-alert-btn');
+    if (btn) btn.addEventListener('click', handleDismiss);
+    modalEl.addEventListener('click', (e) => {
+      if (e.target === modalEl) handleDismiss();
+    });
   }
 };
