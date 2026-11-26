@@ -773,7 +773,7 @@ table th,
 .erp-table td {
   padding: 8px 12px;
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: 400 !important;
   border-bottom: 1px solid #EAF0F6 !important;
   color: #172B4D !important;
   vertical-align: middle;
@@ -791,7 +791,7 @@ table th,
 
 .erp-table td.dt-cell-amount span {
   text-align: right !important;
-  font-weight: 600 !important;
+  font-weight: 400 !important;
   font-size: 13px !important;
 }
 .erp-table tr:hover td {
@@ -3863,11 +3863,11 @@ span.text-\[\#FF8B00\] {
 }
 
 
-/* All table cell values in single black color (#172B4D), EXCEPT status lozenges/badges */
+/* All table cell values in single black color (#172B4D) and regular weight (400), EXCEPT status lozenges/badges */
 .erp-table tbody td:not(.sticky-action-col):not([data-field*="status" i]):not([data-field*="Status"]) *:not([class*="bg-[#E3FCEF]"]):not([class*="bg-[#FFFAE6]"]):not([class*="bg-[#FFEBE6]"]):not([class*="bg-[#E0F2FE]"]):not([class*="bg-[#F1F5F9]"]):not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]):not(.dt-action-btn):not(svg):not(path) {
   color: #172B4D !important;
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: 400 !important;
 }
 
 .erp-table tbody td.dt-cell-amount,
@@ -3981,13 +3981,13 @@ span.text-\[\#FF8B00\] {
 #erp-modal-root table tbody td.text-right,
 #erp-modal-root table tbody td.dt-cell-amount {
   text-align: right !important;
-  font-weight: 600 !important;
+  font-weight: 400 !important;
   color: #172B4D !important;
   font-size: 13px !important;
 }
 
 /* ==========================================================================
-   Universal Data Table Cell Font Size: Strict 13px Everywhere
+   Universal Data Table Cell Font Size & Weight: Strict 13px Regular Everywhere
    ========================================================================== */
 .erp-table td,
 .erp-table td span,
@@ -4002,6 +4002,17 @@ table.erp-table td span,
 #erp-modal-root table tbody td,
 #erp-modal-root table tbody td span {
   font-size: 13px !important;
+}
+
+.erp-table tbody td:not(.sticky-action-col),
+.dt-table-scroll tbody td:not(.sticky-action-col),
+table.erp-table tbody td:not(.sticky-action-col),
+.data-table-container table tbody td:not(.sticky-action-col),
+.erp-table tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]),
+.dt-table-scroll tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]),
+table.erp-table tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]),
+.data-table-container table tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]) {
+  font-weight: 400 !important;
 }
 
 /* 8. Modal Table Action / Remove Buttons - Circular 32x32 Delete Action */
