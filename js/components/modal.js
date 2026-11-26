@@ -71,10 +71,10 @@ export const Modal = {
     activeFooterButtons.forEach((btn, idx) => {
       const btnType = btn.type || btn.variant || 'secondary';
       const cls = btn.class || (btnType === 'primary' 
-        ? 'btn-primary px-5 py-2 rounded-full text-sm font-bold shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer' 
+        ? 'btn-primary px-5 py-2 rounded-full text-xs font-bold shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer' 
         : btnType === 'danger'
-        ? 'btn-danger px-5 py-2 rounded-full text-sm font-semibold shadow-xs bg-[#DE350B] hover:bg-[#BF2600] text-white transition-all cursor-pointer' 
-        : 'btn-secondary px-5 py-2 rounded-full text-sm font-semibold border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer');
+        ? 'btn-danger px-5 py-2 rounded-full text-xs font-semibold shadow-xs bg-[#DE350B] hover:bg-[#BF2600] text-white transition-all cursor-pointer' 
+        : 'btn-secondary px-5 py-2 rounded-full text-xs font-semibold border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#172B4D] transition-all cursor-pointer');
       buttonsHtml += `<button id="modal-btn-${idx}" type="button" class="${cls}">${btn.label || btn.text || ""}</button>`;
     });
 
@@ -88,11 +88,11 @@ export const Modal = {
       <div class="bg-white rounded-xl shadow-2xl border border-[#DFE1E6] ${widthBase} ${modalWidthClass} flex flex-col max-h-[90vh] animate-fade-in overflow-hidden" role="dialog" aria-modal="true" aria-labelledby="erp-modal-title" ${inlineWidthStyle}>
         <!-- Modal Header -->
         <div class="px-6 py-4 border-b border-[#DFE1E6] flex items-center justify-between bg-[#FAFBFC]" style="padding: 12px 24px !important;">
-          <h3 id="erp-modal-title" class="text-base font-semibold text-[#172B4D] flex items-center gap-2">
+          <h3 id="erp-modal-title" class="text-base font-bold text-[#172B4D] tracking-tight">
             ${title}
           </h3>
-          <button id="erp-modal-close-btn" class="text-[#6B778C] hover:text-[#172B4D] p-1.5 rounded hover:bg-[#EBECF0] transition-colors" aria-label="Close modal" title="Close modal">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          <button id="erp-modal-close-btn" class="dt-action-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" aria-label="Close modal" title="Close modal">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
 

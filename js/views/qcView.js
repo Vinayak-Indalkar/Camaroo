@@ -1196,7 +1196,7 @@ export const QCView = {
             ${['food-audit-list', 'social-audit-list', 'farm-audit-list', 'hatchery-audit-list', 'feed-mill-audit-list'].includes(key) ? `
               <div>
                 <label for="qc-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-                <select id="qc-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Production Plants</option>
                   <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -1205,7 +1205,7 @@ export const QCView = {
               </div>
               <div>
                 <label for="qc-filter-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT YEAR</label>
-                <select id="qc-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Years</option>
                   <option value="2026" selected>2026</option>
                   <option value="2025">2025</option>
@@ -1216,14 +1216,14 @@ export const QCView = {
             ` : key === 'documentation' ? `
               <div>
                 <label for="qc-filter-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">QC TYPE</label>
-                <select id="qc-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="Documentation" selected>Documentation</option>
                   <option value="QC Orders">QC Orders</option>
                 </select>
               </div>
               <div>
                 <label for="qc-filter-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT YEAR</label>
-                <select id="qc-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Years</option>
                   <option value="2026" selected>2026</option>
                   <option value="2025">2025</option>
@@ -1233,7 +1233,7 @@ export const QCView = {
               </div>
               <div>
                 <label for="qc-filter-exporter" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT EXPORTER</label>
-                <select id="qc-filter-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-exporter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Exporters</option>
                   <option value="Devi Fisheries Limited">Devi Fisheries Limited</option>
                   <option value="Devi Sea Foods Ltd">Devi Sea Foods Ltd</option>
@@ -1242,7 +1242,7 @@ export const QCView = {
               </div>
               <div>
                 <label for="qc-filter-consignee" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT CONSIGNEE</label>
-                <select id="qc-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Consignees</option>
                   <option value="Pacific Seafood Inc">Pacific Seafood Inc</option>
                   <option value="Maruha Nichiro Corp">Maruha Nichiro Corp</option>
@@ -1253,7 +1253,7 @@ export const QCView = {
               </div>
               <div>
                 <label for="qc-filter-country" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT COUNTRY</label>
-                <select id="qc-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Countries</option>
                   <option value="USA">USA</option>
                   <option value="EU">EU</option>
@@ -1266,7 +1266,7 @@ export const QCView = {
               </div>
               <div>
                 <label for="qc-filter-bills-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILLS TYPE</label>
-                <select id="qc-filter-bills-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="qc-filter-bills-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="ALL">All Bills Type</option>
                   <option value="Commercial Bill">Commercial Bill</option>
                   <option value="Export Bill">Export Bill</option>
@@ -1283,20 +1283,20 @@ export const QCView = {
               <div>
                 <label for="qc-filter-from" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">Select From Date:</label>
                 <div class="erp-date-wrapper">
-                  <input id="qc-filter-from" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input id="qc-filter-from" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
               <div>
                 <label for="qc-filter-to" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">Select To Date:</label>
                 <div class="erp-date-wrapper">
-                  <input id="qc-filter-to" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input id="qc-filter-to" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
             ` : `
-              <div><label for="qc-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label><select id="qc-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]"><option value="ALL">All Statuses</option>${statuses.map(value => `<option>${this.escape(value)}</option>`).join('')}</select></div>
-              <div><label for="qc-filter-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOT</label><select id="qc-filter-lot" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]"><option value="ALL">All Lots</option>${lotOptions.map(value => `<option>${this.escape(value)}</option>`).join('')}</select></div>
-              <div><label for="qc-filter-from" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label><div class="erp-date-wrapper"><input id="qc-filter-from" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" /></div></div>
-              <div><label for="qc-filter-to" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label><div class="erp-date-wrapper"><input id="qc-filter-to" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" /></div></div>
+              <div><label for="qc-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label><select id="qc-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]"><option value="ALL">All Statuses</option>${statuses.map(value => `<option>${this.escape(value)}</option>`).join('')}</select></div>
+              <div><label for="qc-filter-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOT</label><select id="qc-filter-lot" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]"><option value="ALL">All Lots</option>${lotOptions.map(value => `<option>${this.escape(value)}</option>`).join('')}</select></div>
+              <div><label for="qc-filter-from" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label><div class="erp-date-wrapper"><input id="qc-filter-from" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" /></div></div>
+              <div><label for="qc-filter-to" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label><div class="erp-date-wrapper"><input id="qc-filter-to" type="date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" /></div></div>
             `}
             <div class="flex items-end">
               <button type="submit" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer bg-[#00A4B7] hover:bg-[#008F9F] text-white">${this.icon('Search')}<span>${key === 'lab-report' ? 'Reports' : 'Search'}</span></button>
@@ -2105,13 +2105,17 @@ export const QCView = {
           </div>
 
           <!-- 12 Input Fields in 4-Column Responsive Grid -->
-          <form id="form-rm-inspection-modal" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs" onsubmit="return false;">
+          <form id="form-rm-inspection-modal" class="space-y-4 text-xs" onsubmit="return false;">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Raw Material Inspection Parameters</h4>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
             <!-- 1. CHECKED COUNT/KG -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 CHECKED COUNT/KG <span class="text-[#DE350B]">*</span>
               </label>
-              <input type="number" step="any" min="0" id="rmi-checked-count" name="checkedCount" value="${this.escape(checkedCountVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 42" required />
+              <input type="number" step="any" min="0" id="rmi-checked-count" name="checkedCount" value="${this.escape(checkedCountVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 42" required />
             </div>
 
             <!-- 2. RED/BLACK GILL -->
@@ -2119,7 +2123,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 RED/BLACK GILL
               </label>
-              <input type="text" id="rmi-red-black-gill" name="redBlackGill" value="${this.escape(redBlackGillVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-red-black-gill" name="redBlackGill" value="${this.escape(redBlackGillVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 3. SOFT/SEMI SOFT/PAPER SOFT -->
@@ -2127,7 +2131,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 SOFT/SEMI SOFT/PAPER SOFT
               </label>
-              <input type="text" id="rmi-soft-shell" name="softShell" value="${this.escape(softShellVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-soft-shell" name="softShell" value="${this.escape(softShellVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 4. DROPPING HEAD IN % -->
@@ -2135,7 +2139,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 DROPPING HEAD IN %
               </label>
-              <input type="number" step="0.01" min="0" max="100" id="rmi-dropping-head" name="droppingHead" value="${this.escape(droppingHeadVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="0.00 %" />
+              <input type="number" step="0.01" min="0" max="100" id="rmi-dropping-head" name="droppingHead" value="${this.escape(droppingHeadVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="0.00 %" />
             </div>
 
             <!-- 5. BLACK SPOT/BLACK DOT -->
@@ -2143,7 +2147,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 BLACK SPOT/BLACK DOT
               </label>
-              <input type="text" id="rmi-black-spot" name="blackSpot" value="${this.escape(blackSpotVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-black-spot" name="blackSpot" value="${this.escape(blackSpotVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 6. BROKEN/DAMAGES -->
@@ -2151,7 +2155,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 BROKEN/DAMAGES
               </label>
-              <input type="text" id="rmi-broken" name="broken" value="${this.escape(brokenVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-broken" name="broken" value="${this.escape(brokenVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 7. IMPROPER LEGS/DECOMPOSITION/DISCOLORATION -->
@@ -2159,7 +2163,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 IMPROPER LEGS/DECOMPOSITION/DISCOLORATION
               </label>
-              <input type="text" id="rmi-improper-legs" name="improperLegs" value="${this.escape(improperLegsVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-improper-legs" name="improperLegs" value="${this.escape(improperLegsVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 8. BENDS -->
@@ -2167,7 +2171,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 BENDS
               </label>
-              <input type="text" id="rmi-bends" name="bends" value="${this.escape(bendsVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0 % or Count" />
+              <input type="text" id="rmi-bends" name="bends" value="${this.escape(bendsVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0 % or Count" />
             </div>
 
             <!-- 9. MATERIAL IS FIT FOR HEAD ON PACKING OR NOT -->
@@ -2175,7 +2179,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 MATERIAL IS FIT FOR HEAD ON PACKING OR NOT <span class="text-[#DE350B]">*</span>
               </label>
-              <select id="rmi-fit-head-on" name="fitForHeadOn" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="rmi-fit-head-on" name="fitForHeadOn" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="YES" ${fitForHeadOnVal !== 'NO' ? 'selected' : ''}>YES</option>
                 <option value="NO" ${fitForHeadOnVal === 'NO' ? 'selected' : ''}>NO</option>
               </select>
@@ -2186,7 +2190,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 BIG PIECES
               </label>
-              <input type="text" id="rmi-big-pieces" name="bigPieces" value="${this.escape(bigPiecesVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0" />
+              <input type="text" id="rmi-big-pieces" name="bigPieces" value="${this.escape(bigPiecesVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0" />
             </div>
 
             <!-- 11. SMALL PIECES -->
@@ -2194,7 +2198,7 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 SMALL PIECES
               </label>
-              <input type="text" id="rmi-small-pieces" name="smallPieces" value="${this.escape(smallPiecesVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0" />
+              <input type="text" id="rmi-small-pieces" name="smallPieces" value="${this.escape(smallPiecesVal)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. 0" />
             </div>
 
             <!-- 12. REMARKS (spans full row / 4 cols) -->
@@ -2202,9 +2206,9 @@ export const QCView = {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">
                 REMARKS
               </label>
-              <textarea id="rmi-remarks" name="remarks" rows="2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="Enter inspection remarks, sensory observations, or notes...">${this.escape(remarksVal)}</textarea>
+              <textarea id="rmi-remarks" name="remarks" rows="2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="Enter inspection remarks, sensory observations, or notes...">${this.escape(remarksVal)}</textarea>
             </div>
-          </form>
+        </form>
         </div>
       `,
       footerButtons: [
@@ -2295,44 +2299,49 @@ export const QCView = {
     Modal.open({
       title: `${row ? 'Edit' : 'Add'} ${schema.title}`,
       size: 'xl',
-      content: `<form id="qc-record-form" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
-        ${schema.fields.map(field => {
-          const value = row?.[field.key] ?? (field.key === 'exporter' ? this.exporterName(row || {}) : field.type === 'date' ? today : '');
-          const options = field.type === 'lot' ? this.state['lots-list'].map(lot => lot.lot) : field.options;
-          const numeric = ['number', 'temperature', 'percent', 'score'].includes(field.type);
-          const inputType = numeric ? 'number' : ['date', 'time', 'datetime-local'].includes(field.type) ? field.type : 'text';
-          const optional = ['certHealth', 'certCoa', 'certOrigin', 'bapNumber'].includes(field.key);
-          const fieldId = `qc-field-${field.key.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
-          return `<div>
-            <label for="${fieldId}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">${this.escape(field.label)}${optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
-            ${options
-              ? `<select id="${fieldId}" name="${this.escape(field.key)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required><option value="">Select</option>${options.map(option => `<option value="${this.escape(option)}" ${option === value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
-              : field.type === 'date'
-                ? `<div class="erp-date-wrapper"><input id="${fieldId}" name="${this.escape(field.key)}" type="date" value="${this.escape(value)}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" ${optional ? '' : 'required'} onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
-                : `<input id="${fieldId}" name="${this.escape(field.key)}" type="${inputType}" value="${this.escape(value)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" ${optional ? '' : 'required'} ${numeric ? `step="any" min="${field.type === 'temperature' ? '-50' : field.type === 'score' ? '1' : '0'}" ${field.type === 'score' ? 'max="5"' : field.type === 'percent' ? 'max="100"' : ''}` : ''} />`}
-          </div>`;
-        }).join('')}
-        ${key === 'external-lab-report' ? `<div class="sm:col-span-2 lg:col-span-4 min-w-0 space-y-2">
-          <label for="qc-coa-file" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COA Attachment</label>
-          <div class="flex flex-col sm:flex-row sm:items-center gap-3 border border-[#DFE1E6] rounded-lg bg-[#F8FAFC] p-3">
-            <div class="flex items-start gap-3 flex-1 min-w-0">
-              <span class="text-[#0284C7] shrink-0 mt-0.5" aria-hidden="true">${this.icon('FileText')}</span>
-              <div class="min-w-0 flex-1">
-                <p id="qc-coa-filename" class="font-semibold text-xs text-[#172B4D] break-all">${this.escape(row?.coaFileName || 'No file selected')}</p>
-                <p id="qc-coa-metadata" class="text-[11px] text-[#5E6C84] mt-1">PDF / PNG / JPEG, up to 2 MB</p>
-                <p id="qc-coa-feedback" class="text-[11px] text-[#5E6C84] mt-1 break-words" role="status" aria-live="polite"></p>
+      content: `<form id="qc-record-form" class="space-y-4 text-xs">
+        <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+          <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">${schema.title} Information</h4>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+            ${schema.fields.map(field => {
+              const value = row?.[field.key] ?? (field.key === 'exporter' ? this.exporterName(row || {}) : field.type === 'date' ? today : '');
+              const options = field.type === 'lot' ? this.state['lots-list'].map(lot => lot.lot) : field.options;
+              const numeric = ['number', 'temperature', 'percent', 'score'].includes(field.type);
+              const inputType = numeric ? 'number' : ['date', 'time', 'datetime-local'].includes(field.type) ? field.type : 'text';
+              const optional = ['certHealth', 'certCoa', 'certOrigin', 'bapNumber'].includes(field.key);
+              const fieldId = `qc-field-${field.key.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
+              return `<div>
+                <label for="${fieldId}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">${this.escape(field.label)}${optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
+                ${options
+                  ? `<select id="${fieldId}" name="${this.escape(field.key)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required><option value="">Select</option>${options.map(option => `<option value="${this.escape(option)}" ${option === value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
+                  : field.type === 'date'
+                    ? `<div class="erp-date-wrapper"><input id="${fieldId}" name="${this.escape(field.key)}" type="date" value="${this.escape(value)}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" ${optional ? '' : 'required'} onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
+                    : `<input id="${fieldId}" name="${this.escape(field.key)}" type="${inputType}" value="${this.escape(value)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" ${optional ? '' : 'required'} ${numeric ? `step="any" min="${field.type === 'temperature' ? '-50' : field.type === 'score' ? '1' : '0'}" ${field.type === 'score' ? 'max="5"' : field.type === 'percent' ? 'max="100"' : ''}` : ''} />`}
+              </div>`;
+            }).join('')}
+            ${key === 'external-lab-report' ? `<div class="sm:col-span-2 lg:col-span-4 min-w-0 space-y-2">
+              <label for="qc-coa-file" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">COA Attachment</label>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-3 border border-[#DFE1E6] rounded-lg bg-white p-3">
+                <div class="flex items-start gap-3 flex-1 min-w-0">
+                  <span class="text-[#00A4B7] shrink-0 mt-0.5" aria-hidden="true">${this.icon('FileText')}</span>
+                  <div class="min-w-0 flex-1">
+                    <p id="qc-coa-filename" class="font-semibold text-xs text-[#172B4D] break-all">${this.escape(row?.coaFileName || 'No file selected')}</p>
+                    <p id="qc-coa-metadata" class="text-[11px] text-[#5E6C84] mt-1">PDF / PNG / JPEG, up to 2 MB</p>
+                    <p id="qc-coa-feedback" class="text-[11px] text-[#5E6C84] mt-1 break-words" role="status" aria-live="polite"></p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  <input id="qc-coa-file" type="file" accept="application/pdf,image/png,image/jpeg" class="sr-only peer" aria-describedby="qc-coa-metadata qc-coa-feedback" />
+                  <label for="qc-coa-file" class="btn-secondary inline-flex items-center gap-2 px-3 py-2 rounded-full text-xs font-semibold cursor-pointer peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-[#00A4B7]">
+                    <span aria-hidden="true">${this.icon('Upload')}</span><span id="qc-coa-browse-label">${row?.coaFileName ? 'Replace File' : 'Choose File'}</span>
+                  </label>
+                  <button type="button" id="qc-coa-clear" class="dt-action-btn inline-flex items-center justify-center bg-white border border-[#CBD5E1] text-[#334155] rounded-full cursor-pointer" title="Remove attachment" aria-label="Remove attachment" style="${row?.coaFileName ? '' : 'display: none !important;'}">${this.icon('X')}</button>
+                  <input id="qc-coa-remove" type="checkbox" class="sr-only" tabindex="-1" aria-hidden="true" />
+                </div>
               </div>
-            </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <input id="qc-coa-file" type="file" accept="application/pdf,image/png,image/jpeg" class="sr-only peer" aria-describedby="qc-coa-metadata qc-coa-feedback" />
-              <label for="qc-coa-file" class="btn-secondary inline-flex items-center gap-2 px-3 py-2 rounded-full text-xs font-semibold cursor-pointer peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-[#0284C7]">
-                <span aria-hidden="true">${this.icon('Upload')}</span><span id="qc-coa-browse-label">${row?.coaFileName ? 'Replace File' : 'Choose File'}</span>
-              </label>
-              <button type="button" id="qc-coa-clear" class="dt-action-btn inline-flex items-center justify-center bg-white border border-[#CBD5E1] text-[#334155] rounded-full cursor-pointer" title="Remove attachment" aria-label="Remove attachment" style="${row?.coaFileName ? '' : 'display: none !important;'}">${this.icon('X')}</button>
-              <input id="qc-coa-remove" type="checkbox" class="sr-only" tabindex="-1" aria-hidden="true" />
-            </div>
+            </div>` : ''}
           </div>
-        </div>` : ''}
       </form>`,
       footerButtons: [
         { label: 'Cancel', type: 'secondary', onClick: modal => modal.close() },
@@ -2418,76 +2427,79 @@ export const QCView = {
         <form id="form-lab-report" class="space-y-4 text-xs text-[#172B4D]" onsubmit="return false;">
           <!-- Section 1: General Information Fields (4-Column Responsive Grid) -->
           <div class="space-y-2">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">General Information Fields</h4>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">General Information Fields</h4>
+            </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 1. SAMPLE COLLECTION TIME -->
-              <div>
-                <label for="qclab-sample-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SAMPLE COLLECTION TIME <span class="text-[#DE350B]">*</span></label>
-                <input type="time" id="qclab-sample-time" name="sampleCollectionTime" value="${this.escape(val('sampleCollectionTime', '09:30'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
+                <!-- 1. SAMPLE COLLECTION TIME -->
+                <div>
+                  <label for="qclab-sample-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SAMPLE COLLECTION TIME <span class="text-[#DE350B]">*</span></label>
+                  <input type="time" id="qclab-sample-time" name="sampleCollectionTime" value="${this.escape(val('sampleCollectionTime', '09:30'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
 
-              <!-- 2. DATE OF SAMPLING -->
-              <div>
-                <label for="qclab-sample-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DATE OF SAMPLING <span class="text-[#DE350B]">*</span></label>
-                <div class="erp-date-wrapper">
-                  <input type="date" id="qclab-sample-date" name="dateOfSampling" value="${this.escape(val('dateOfSampling') || val('reportDate') || today)}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <!-- 2. DATE OF SAMPLING -->
+                <div>
+                  <label for="qclab-sample-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">DATE OF SAMPLING <span class="text-[#DE350B]">*</span></label>
+                  <div class="erp-date-wrapper">
+                    <input type="date" id="qclab-sample-date" name="dateOfSampling" value="${this.escape(val('dateOfSampling') || val('reportDate') || today)}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  </div>
+                </div>
+
+                <!-- 3. VERIFIED BY -->
+                <div>
+                  <label for="qclab-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qclab-verified-by" name="verifiedBy" value="${this.escape(val('verifiedBy', 'Dr. S. Rao'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required placeholder="Verifier name" />
+                </div>
+
+                <!-- 4. TESTED BY -->
+                <div>
+                  <label for="qclab-tested-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">TESTED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qclab-tested-by" name="testedBy" value="${this.escape(val('testedBy', 'R. K. Patnaik'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required placeholder="Tester / Analyst name" />
                 </div>
               </div>
-
-              <!-- 3. VERIFIED BY -->
-              <div>
-                <label for="qclab-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qclab-verified-by" name="verifiedBy" value="${this.escape(val('verifiedBy', 'Dr. S. Rao'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required placeholder="Verifier name" />
-              </div>
-
-              <!-- 4. TESTED BY -->
-              <div>
-                <label for="qclab-tested-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TESTED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qclab-tested-by" name="testedBy" value="${this.escape(val('testedBy', 'R. K. Patnaik'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required placeholder="Tester / Analyst name" />
-              </div>
-            </div>
           </div>
-
           <!-- Section 2: Parameter Values (4-Column Responsive Grid) -->
-          <div class="border-t border-[#DFE1E6] pt-3 space-y-2">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Parameter Values</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 5. PH VALUE -->
-              <div>
-                <label for="qclab-ph" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">5. PH VALUE <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="0.01" min="0" max="14" id="qclab-ph" name="phValue" value="${this.escape(val('phValue', '7.40'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 7.4" required />
-              </div>
-
-              <!-- 6. TEMPERATURE -->
-              <div>
-                <label for="qclab-temperature" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">6. TEMPERATURE (°C) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="0.1" id="qclab-temperature" name="temperature" value="${this.escape(val('temperature', '24.5'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 24.5" required />
-              </div>
-
-              <!-- 7. SALINITY -->
-              <div>
-                <label for="qclab-salinity" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">7. SALINITY (PPT) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="any" min="0" id="qclab-salinity" name="salinity" value="${this.escape(val('salinity', '15.0'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 15.0" required />
-              </div>
-
-              <!-- 8. HARDNESS -->
-              <div>
-                <label for="qclab-hardness" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">8. HARDNESS (PPM) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="any" min="0" id="qclab-hardness" name="hardness" value="${this.escape(val('hardness', '120'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 120" required />
-              </div>
-
-              <!-- 9. CHLORINE -->
-              <div>
-                <label for="qclab-chlorine" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">9. CHLORINE (PPM) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="any" min="0" id="qclab-chlorine" name="chlorine" value="${this.escape(val('chlorine', '0.5'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 0.5" required />
-              </div>
-
-              <!-- 10. TOTAL DISSOLVED SOLIDS -->
-              <div>
-                <label for="qclab-tds" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">10. TOTAL DISSOLVED SOLIDS <span class="text-[#DE350B]">*</span></label>
-                <input type="number" step="any" min="0" id="qclab-tds" name="totalDissolvedSolids" value="${this.escape(val('totalDissolvedSolids', '850'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. 850" required />
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Parameter Values</h4>
             </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 5. PH VALUE -->
+                <div>
+                  <label for="qclab-ph" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">5. PH VALUE <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="0.01" min="0" max="14" id="qclab-ph" name="phValue" value="${this.escape(val('phValue', '7.40'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 7.4" required />
+                </div>
+
+                <!-- 6. TEMPERATURE -->
+                <div>
+                  <label for="qclab-temperature" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">6. TEMPERATURE (°C) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="0.1" id="qclab-temperature" name="temperature" value="${this.escape(val('temperature', '24.5'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 24.5" required />
+                </div>
+
+                <!-- 7. SALINITY -->
+                <div>
+                  <label for="qclab-salinity" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">7. SALINITY (PPT) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="any" min="0" id="qclab-salinity" name="salinity" value="${this.escape(val('salinity', '15.0'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 15.0" required />
+                </div>
+
+                <!-- 8. HARDNESS -->
+                <div>
+                  <label for="qclab-hardness" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">8. HARDNESS (PPM) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="any" min="0" id="qclab-hardness" name="hardness" value="${this.escape(val('hardness', '120'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 120" required />
+                </div>
+
+                <!-- 9. CHLORINE -->
+                <div>
+                  <label for="qclab-chlorine" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">9. CHLORINE (PPM) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="any" min="0" id="qclab-chlorine" name="chlorine" value="${this.escape(val('chlorine', '0.5'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 0.5" required />
+                </div>
+
+                <!-- 10. TOTAL DISSOLVED SOLIDS -->
+                <div>
+                  <label for="qclab-tds" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">10. TOTAL DISSOLVED SOLIDS <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" step="any" min="0" id="qclab-tds" name="totalDissolvedSolids" value="${this.escape(val('totalDissolvedSolids', '850'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. 850" required />
+                </div>
+              </div>
           </div>
         </form>
       `,
@@ -2572,33 +2584,34 @@ export const QCView = {
         <div class="space-y-4 text-xs text-[#172B4D]">
           <!-- Section 1: Facility & Inspector Information (Strict 4-Column Responsive Grid) -->
           <div class="space-y-2">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Facility &amp; Inspector Information</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 1. Unit Name -->
-              <div class="sm:col-span-2">
-                <label for="qcmb-unit-name" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">UNIT NAME <span class="text-[#DE350B]">*</span></label>
-                <select id="qcmb-unit-name" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
-                  ${plants.map(p => `<option value="${p}" ${val('unitName', 'DFL UNIT-5 (JPT)') === p ? 'selected' : ''}>${p}</option>`).join('')}
-                </select>
-              </div>
-
-              <!-- 2. Analysed By -->
-              <div>
-                <label for="qcmb-analysed-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ANALYSED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcmb-analysed-by" value="${this.escape(val('analysedBy', 'R. K. Patnaik'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required placeholder="Inspector name" />
-              </div>
-
-              <!-- 3. Verified By -->
-              <div>
-                <label for="qcmb-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcmb-verified-by" value="${this.escape(val('verifiedBy', 'Dr. S. Rao'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required placeholder="Verifier name" />
-              </div>
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Facility &amp; Inspector Information</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 1. Unit Name -->
+                <div class="sm:col-span-2">
+                  <label for="qcmb-unit-name" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">UNIT NAME <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcmb-unit-name" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    ${plants.map(p => `<option value="${p}" ${val('unitName', 'DFL UNIT-5 (JPT)') === p ? 'selected' : ''}>${p}</option>`).join('')}
+                  </select>
+                </div>
 
+                <!-- 2. Analysed By -->
+                <div>
+                  <label for="qcmb-analysed-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">ANALYSED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcmb-analysed-by" value="${this.escape(val('analysedBy', 'R. K. Patnaik'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required placeholder="Inspector name" />
+                </div>
+
+                <!-- 3. Verified By -->
+                <div>
+                  <label for="qcmb-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcmb-verified-by" value="${this.escape(val('verifiedBy', 'Dr. S. Rao'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required placeholder="Verifier name" />
+                </div>
+              </div>
+          </div>
           <!-- Section 2: Input Fields & Save Button for Inner Table (Strict 4-Column Responsive Grid) -->
-          <div class="border-t border-[#DFE1E6] pt-3 space-y-2">
-            <div class="flex items-center justify-between">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Add Microbiology Test Entry</h4>
               <button type="button" id="btn-save-mb-row" class="btn-primary rounded-full px-5 py-1.5 text-xs font-bold shadow-2xs hover:shadow-xs transition-all cursor-pointer inline-flex items-center gap-1.5 border-0">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -2607,58 +2620,57 @@ export const QCView = {
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
-              <!-- PO No -->
-              <div>
-                <label for="qcmb-input-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcmb-input-po" value="${this.escape(val('poNo', 'PO-2026-001'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. PO-2026-001" />
-              </div>
+                <!-- PO No -->
+                <div>
+                  <label for="qcmb-input-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PO NO <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcmb-input-po" value="${this.escape(val('poNo', 'PO-2026-001'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. PO-2026-001" />
+                </div>
 
-              <!-- Buyer Name -->
-              <div>
-                <label for="qcmb-input-buyer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BUYER NAME <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcmb-input-buyer" value="${this.escape(val('buyer', 'Pacific Seafood Inc'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. Pacific Seafood Inc" />
-              </div>
+                <!-- Buyer Name -->
+                <div>
+                  <label for="qcmb-input-buyer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">BUYER NAME <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcmb-input-buyer" value="${this.escape(val('buyer', 'Pacific Seafood Inc'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" placeholder="e.g. Pacific Seafood Inc" />
+                </div>
 
-              <!-- Parameter -->
-              <div>
-                <label for="qcmb-input-param" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PARAMETER <span class="text-[#DE350B]">*</span></label>
-                <select id="qcmb-input-param" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
-                  <option value="TPC (CFU/g)">TPC (CFU/g)</option>
-                  <option value="E. coli (MPN/g)">E. coli (MPN/g)</option>
-                  <option value="Coliforms (MPN/g)">Coliforms (MPN/g)</option>
-                  <option value="Salmonella (25g)">Salmonella (25g)</option>
-                  <option value="Vibrio cholerae (25g)">Vibrio cholerae (25g)</option>
-                  <option value="Vibrio parahaemolyticus (25g)">Vibrio parahaemolyticus (25g)</option>
-                  <option value="S. aureus (CFU/g)">S. aureus (CFU/g)</option>
-                  <option value="L. monocytogenes (25g)">L. monocytogenes (25g)</option>
-                  <option value="Faecal Streptococci">Faecal Streptococci</option>
-                  <option value="Total Yeast &amp; Mould">Total Yeast &amp; Mould</option>
-                </select>
-              </div>
+                <!-- Parameter -->
+                <div>
+                  <label for="qcmb-input-param" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PARAMETER <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcmb-input-param" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                    <option value="TPC (CFU/g)">TPC (CFU/g)</option>
+                    <option value="E. coli (MPN/g)">E. coli (MPN/g)</option>
+                    <option value="Coliforms (MPN/g)">Coliforms (MPN/g)</option>
+                    <option value="Salmonella (25g)">Salmonella (25g)</option>
+                    <option value="Vibrio cholerae (25g)">Vibrio cholerae (25g)</option>
+                    <option value="Vibrio parahaemolyticus (25g)">Vibrio parahaemolyticus (25g)</option>
+                    <option value="S. aureus (CFU/g)">S. aureus (CFU/g)</option>
+                    <option value="L. monocytogenes (25g)">L. monocytogenes (25g)</option>
+                    <option value="Faecal Streptococci">Faecal Streptococci</option>
+                    <option value="Total Yeast &amp; Mould">Total Yeast &amp; Mould</option>
+                  </select>
+                </div>
 
-              <!-- Analysis Date -->
-              <div>
-                <label for="qcmb-input-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ANALYSIS DATE <span class="text-[#DE350B]">*</span></label>
-                <div class="erp-date-wrapper">
-                  <input type="date" id="qcmb-input-date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <!-- Analysis Date -->
+                <div>
+                  <label for="qcmb-input-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">ANALYSIS DATE <span class="text-[#DE350B]">*</span></label>
+                  <div class="erp-date-wrapper">
+                    <input type="date" id="qcmb-input-date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] shadow-2xs" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  </div>
+                </div>
+
+                <!-- Result -->
+                <div>
+                  <label for="qcmb-input-result" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">RESULT <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcmb-input-result" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                    <option value="Pass">Pass</option>
+                    <option value="Fail">Fail</option>
+                    <option value="Absent">Absent</option>
+                    <option value="Present">Present</option>
+                    <option value="Negative">Negative</option>
+                    <option value="Positive">Positive</option>
+                  </select>
                 </div>
               </div>
-
-              <!-- Result -->
-              <div>
-                <label for="qcmb-input-result" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RESULT <span class="text-[#DE350B]">*</span></label>
-                <select id="qcmb-input-result" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]">
-                  <option value="Pass">Pass</option>
-                  <option value="Fail">Fail</option>
-                  <option value="Absent">Absent</option>
-                  <option value="Present">Present</option>
-                  <option value="Negative">Negative</option>
-                  <option value="Positive">Positive</option>
-                </select>
-              </div>
-            </div>
           </div>
-
           <!-- Section 3: The Table (S.No, PO No, Buyer Name, Parameter, Analysis Date, Result, Remove) -->
           <div class="border-t border-[#DFE1E6] pt-3 space-y-2">
             <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Microbiology Test Breakdown Table</h4>
@@ -2859,199 +2871,205 @@ export const QCView = {
       content: `
         <form id="qc-record-form" class="space-y-4" onsubmit="return false;">
           <!-- Section 1: Facility & Inspection Meta -->
-          <div class="space-y-3 pb-4">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Inspection &amp; Facility Information</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 1. LOT NO -->
-              <div>
-                <label for="qcf-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOT NO <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-lot" name="lot" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" required>
-                  ${lotOptions.map(l => `<option value="${this.escape(l)}" ${val('lot', 'BLS/2627/0143') === l ? 'selected' : ''}>${this.escape(l)}</option>`).join('')}
-                </select>
-              </div>
-
-              <!-- 2. PLANT -->
-              <div>
-                <label for="qcf-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-plant" name="plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
-                  ${plants.map(p => `<option value="${p}" ${val('plant', 'DFL UNIT-5 (JPT)') === p ? 'selected' : ''}>${p}</option>`).join('')}
-                </select>
-              </div>
-
-              <!-- 3. ANALYSIS DATE -->
-              <div>
-                <label for="qcf-analysis-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ANALYSIS DATE <span class="text-[#DE350B]">*</span></label>
-                <div class="erp-date-wrapper">
-                  <input type="date" id="qcf-analysis-date" name="analysisDate" value="${val('analysisDate') || val('date') || today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
-                </div>
-              </div>
-
-              <!-- 4. REPORT DATE -->
-              <div>
-                <label for="qcf-report-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REPORT DATE <span class="text-[#DE350B]">*</span></label>
-                <div class="erp-date-wrapper">
-                  <input type="date" id="qcf-report-date" name="reportDate" value="${val('reportDate') || today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
-                </div>
-              </div>
-
-              <!-- 5. SHIFT -->
-              <div>
-                <label for="qcf-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
-                  <option value="Shift 1 (06:00 - 14:00)" ${val('shift', 'Shift 1 (06:00 - 14:00)') === 'Shift 1 (06:00 - 14:00)' ? 'selected' : ''}>Shift 1 (06:00 - 14:00)</option>
-                  <option value="Shift 2 (14:00 - 22:00)" ${val('shift') === 'Shift 2 (14:00 - 22:00)' ? 'selected' : ''}>Shift 2 (14:00 - 22:00)</option>
-                  <option value="Shift 3 (22:00 - 06:00)" ${val('shift') === 'Shift 3 (22:00 - 06:00)' ? 'selected' : ''}>Shift 3 (22:00 - 06:00)</option>
-                  <option value="General Shift (09:00 - 18:00)" ${val('shift') === 'General Shift (09:00 - 18:00)' ? 'selected' : ''}>General Shift (09:00 - 18:00)</option>
-                </select>
-              </div>
-
-              <!-- 6. TESTED BY -->
-              <div>
-                <label for="qcf-tested-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TESTED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcf-tested-by" name="testedBy" value="${this.escape(val('testedBy', val('collectedBy', 'R. K. Patnaik')))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 7. VERIFIED BY -->
-              <div class="sm:col-span-2">
-                <label for="qcf-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcf-verified-by" name="verifiedBy" value="${this.escape(val('verifiedBy', val('inspector', 'Dr. S. Rao')))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Inspection &amp; Facility Information</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 1. LOT NO -->
+                <div>
+                  <label for="qcf-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">LOT NO <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-lot" name="lot" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    ${lotOptions.map(l => `<option value="${this.escape(l)}" ${val('lot', 'BLS/2627/0143') === l ? 'selected' : ''}>${this.escape(l)}</option>`).join('')}
+                  </select>
+                </div>
 
+                <!-- 2. PLANT -->
+                <div>
+                  <label for="qcf-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PLANT <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-plant" name="plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    ${plants.map(p => `<option value="${p}" ${val('plant', 'DFL UNIT-5 (JPT)') === p ? 'selected' : ''}>${p}</option>`).join('')}
+                  </select>
+                </div>
+
+                <!-- 3. ANALYSIS DATE -->
+                <div>
+                  <label for="qcf-analysis-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">ANALYSIS DATE <span class="text-[#DE350B]">*</span></label>
+                  <div class="erp-date-wrapper">
+                    <input type="date" id="qcf-analysis-date" name="analysisDate" value="${val('analysisDate') || val('date') || today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] shadow-2xs" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  </div>
+                </div>
+
+                <!-- 4. REPORT DATE -->
+                <div>
+                  <label for="qcf-report-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">REPORT DATE <span class="text-[#DE350B]">*</span></label>
+                  <div class="erp-date-wrapper">
+                    <input type="date" id="qcf-report-date" name="reportDate" value="${val('reportDate') || today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] shadow-2xs" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  </div>
+                </div>
+
+                <!-- 5. SHIFT -->
+                <div>
+                  <label for="qcf-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SHIFT <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    <option value="Shift 1 (06:00 - 14:00)" ${val('shift', 'Shift 1 (06:00 - 14:00)') === 'Shift 1 (06:00 - 14:00)' ? 'selected' : ''}>Shift 1 (06:00 - 14:00)</option>
+                    <option value="Shift 2 (14:00 - 22:00)" ${val('shift') === 'Shift 2 (14:00 - 22:00)' ? 'selected' : ''}>Shift 2 (14:00 - 22:00)</option>
+                    <option value="Shift 3 (22:00 - 06:00)" ${val('shift') === 'Shift 3 (22:00 - 06:00)' ? 'selected' : ''}>Shift 3 (22:00 - 06:00)</option>
+                    <option value="General Shift (09:00 - 18:00)" ${val('shift') === 'General Shift (09:00 - 18:00)' ? 'selected' : ''}>General Shift (09:00 - 18:00)</option>
+                  </select>
+                </div>
+
+                <!-- 6. TESTED BY -->
+                <div>
+                  <label for="qcf-tested-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">TESTED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcf-tested-by" name="testedBy" value="${this.escape(val('testedBy', val('collectedBy', 'R. K. Patnaik')))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 7. VERIFIED BY -->
+                <div class="sm:col-span-2">
+                  <label for="qcf-verified-by" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">VERIFIED BY <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcf-verified-by" name="verifiedBy" value="${this.escape(val('verifiedBy', val('inspector', 'Dr. S. Rao')))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+              </div>
+          </div>
           <!-- Section 2: Sample Specifications -->
-          <div class="space-y-3 pb-4">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Sample Specifications &amp; Loading Logistics</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 8. SAMPLE TYPE -->
-              <div>
-                <label for="qcf-sample-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SAMPLE TYPE <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-sample-type" name="sampleType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
-                  <option value="Raw Material (Head-On)" ${val('sampleType', 'Raw Material (Head-On)') === 'Raw Material (Head-On)' ? 'selected' : ''}>Raw Material (Head-On)</option>
-                  <option value="Headless (HL)" ${val('sampleType') === 'Headless (HL)' ? 'selected' : ''}>Headless (HL)</option>
-                  <option value="Peeling (PD / PUD)" ${val('sampleType') === 'Peeling (PD / PUD)' ? 'selected' : ''}>Peeling (PD / PUD)</option>
-                  <option value="Finished Goods (IQF / Block)" ${val('sampleType') === 'Finished Goods (IQF / Block)' ? 'selected' : ''}>Finished Goods (IQF / Block)</option>
-                  <option value="Pond Pre-Harvest Sample" ${val('sampleType') === 'Pond Pre-Harvest Sample' ? 'selected' : ''}>Pond Pre-Harvest Sample</option>
-                  <option value="Water / Ice Sample" ${val('sampleType') === 'Water / Ice Sample' ? 'selected' : ''}>Water / Ice Sample</option>
-                </select>
-              </div>
-
-              <!-- 9. SAMPLE DETAILS -->
-              <div>
-                <label for="qcf-sample-details" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SAMPLE DETAILS <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcf-sample-details" name="sampleDetails" value="${this.escape(val('sampleDetails', 'Litopenaeus Vannamei (Fresh Harvest)'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 10. COUNT -->
-              <div>
-                <label for="qcf-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcf-count" name="count" value="${this.escape(val('count', '31/40 Count'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 11. QUANTITY -->
-              <div>
-                <label for="qcf-quantity" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">QUANTITY (KG) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-quantity" name="quantity" value="${val('quantity', val('weight', 2500))}" min="1" step="any" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 12. LOADING STATUS -->
-              <div>
-                <label for="qcf-loading-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOADING STATUS <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-loading-status" name="loadingStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required>
-                  <option value="Approved for Loading" ${val('loadingStatus', 'Approved for Loading') === 'Approved for Loading' ? 'selected' : ''}>Approved for Loading</option>
-                  <option value="Passed & Cleared" ${val('loadingStatus') === 'Passed & Cleared' ? 'selected' : ''}>Passed &amp; Cleared</option>
-                  <option value="In Progress" ${val('loadingStatus') === 'In Progress' ? 'selected' : ''}>In Progress</option>
-                  <option value="Pending Inspection" ${val('loadingStatus') === 'Pending Inspection' ? 'selected' : ''}>Pending Inspection</option>
-                  <option value="On Hold" ${val('loadingStatus') === 'On Hold' ? 'selected' : ''}>On Hold</option>
-                  <option value="Rejected" ${val('loadingStatus') === 'Rejected' ? 'selected' : ''}>Rejected</option>
-                </select>
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Sample Specifications &amp; Loading Logistics</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 8. SAMPLE TYPE -->
+                <div>
+                  <label for="qcf-sample-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SAMPLE TYPE <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-sample-type" name="sampleType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    <option value="Raw Material (Head-On)" ${val('sampleType', 'Raw Material (Head-On)') === 'Raw Material (Head-On)' ? 'selected' : ''}>Raw Material (Head-On)</option>
+                    <option value="Headless (HL)" ${val('sampleType') === 'Headless (HL)' ? 'selected' : ''}>Headless (HL)</option>
+                    <option value="Peeling (PD / PUD)" ${val('sampleType') === 'Peeling (PD / PUD)' ? 'selected' : ''}>Peeling (PD / PUD)</option>
+                    <option value="Finished Goods (IQF / Block)" ${val('sampleType') === 'Finished Goods (IQF / Block)' ? 'selected' : ''}>Finished Goods (IQF / Block)</option>
+                    <option value="Pond Pre-Harvest Sample" ${val('sampleType') === 'Pond Pre-Harvest Sample' ? 'selected' : ''}>Pond Pre-Harvest Sample</option>
+                    <option value="Water / Ice Sample" ${val('sampleType') === 'Water / Ice Sample' ? 'selected' : ''}>Water / Ice Sample</option>
+                  </select>
+                </div>
 
+                <!-- 9. SAMPLE DETAILS -->
+                <div>
+                  <label for="qcf-sample-details" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SAMPLE DETAILS <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcf-sample-details" name="sampleDetails" value="${this.escape(val('sampleDetails', 'Litopenaeus Vannamei (Fresh Harvest)'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 10. COUNT -->
+                <div>
+                  <label for="qcf-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">COUNT <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcf-count" name="count" value="${this.escape(val('count', '31/40 Count'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 11. QUANTITY -->
+                <div>
+                  <label for="qcf-quantity" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">QUANTITY (KG) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-quantity" name="quantity" value="${val('quantity', val('weight', 2500))}" min="1" step="any" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 12. LOADING STATUS -->
+                <div>
+                  <label for="qcf-loading-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">LOADING STATUS <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-loading-status" name="loadingStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    <option value="Approved for Loading" ${val('loadingStatus', 'Approved for Loading') === 'Approved for Loading' ? 'selected' : ''}>Approved for Loading</option>
+                    <option value="Passed & Cleared" ${val('loadingStatus') === 'Passed & Cleared' ? 'selected' : ''}>Passed &amp; Cleared</option>
+                    <option value="In Progress" ${val('loadingStatus') === 'In Progress' ? 'selected' : ''}>In Progress</option>
+                    <option value="Pending Inspection" ${val('loadingStatus') === 'Pending Inspection' ? 'selected' : ''}>Pending Inspection</option>
+                    <option value="On Hold" ${val('loadingStatus') === 'On Hold' ? 'selected' : ''}>On Hold</option>
+                    <option value="Rejected" ${val('loadingStatus') === 'Rejected' ? 'selected' : ''}>Rejected</option>
+                  </select>
+                </div>
+              </div>
+          </div>
           <!-- Section 3: Testing Parameters & Chemical / Sulphite Residue -->
-          <div class="space-y-3 pb-4">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Testing Protocol &amp; Sulphite Screening</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 13. PARAMETER -->
-              <div>
-                <label for="qcf-parameter" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PARAMETER <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-parameter" name="parameter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
-                  <option value="ELISA 5-Antibiotic Panel + Sulphite" ${val('parameter', 'ELISA 5-Antibiotic Panel + Sulphite') === 'ELISA 5-Antibiotic Panel + Sulphite' ? 'selected' : ''}>ELISA 5-Antibiotic Panel + Sulphite</option>
-                  <option value="Full Chemical & Antibiotic Residue" ${val('parameter') === 'Full Chemical & Antibiotic Residue' ? 'selected' : ''}>Full Chemical &amp; Antibiotic Residue</option>
-                  <option value="Pre-Harvest Screening (ELISA)" ${val('parameter') === 'Pre-Harvest Screening (ELISA)' ? 'selected' : ''}>Pre-Harvest Screening (ELISA)</option>
-                  <option value="Chloramphenicol & Nitrofurans (CAP/AOZ)" ${val('parameter') === 'Chloramphenicol & Nitrofurans (CAP/AOZ)' ? 'selected' : ''}>Chloramphenicol &amp; Nitrofurans (CAP/AOZ)</option>
-                </select>
-              </div>
-
-              <!-- 14. SULPHITE -->
-              <div>
-                <label for="qcf-sulphite" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SULPHITE <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="qcf-sulphite" name="sulphite" value="${this.escape(val('sulphite', 'Negative (< 10 ppm)'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required placeholder="e.g. Negative (< 10 ppm) or 8 ppm" />
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Testing Protocol &amp; Sulphite Screening</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 13. PARAMETER -->
+                <div>
+                  <label for="qcf-parameter" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PARAMETER <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-parameter" name="parameter" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    <option value="ELISA 5-Antibiotic Panel + Sulphite" ${val('parameter', 'ELISA 5-Antibiotic Panel + Sulphite') === 'ELISA 5-Antibiotic Panel + Sulphite' ? 'selected' : ''}>ELISA 5-Antibiotic Panel + Sulphite</option>
+                    <option value="Full Chemical & Antibiotic Residue" ${val('parameter') === 'Full Chemical & Antibiotic Residue' ? 'selected' : ''}>Full Chemical &amp; Antibiotic Residue</option>
+                    <option value="Pre-Harvest Screening (ELISA)" ${val('parameter') === 'Pre-Harvest Screening (ELISA)' ? 'selected' : ''}>Pre-Harvest Screening (ELISA)</option>
+                    <option value="Chloramphenicol & Nitrofurans (CAP/AOZ)" ${val('parameter') === 'Chloramphenicol & Nitrofurans (CAP/AOZ)' ? 'selected' : ''}>Chloramphenicol &amp; Nitrofurans (CAP/AOZ)</option>
+                  </select>
+                </div>
 
+                <!-- 14. SULPHITE -->
+                <div>
+                  <label for="qcf-sulphite" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SULPHITE <span class="text-[#DE350B]">*</span></label>
+                  <input type="text" id="qcf-sulphite" name="sulphite" value="${this.escape(val('sulphite', 'Negative (< 10 ppm)'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required placeholder="e.g. Negative (< 10 ppm) or 8 ppm" />
+                </div>
+              </div>
+          </div>
           <!-- Section 4: Antibiotic Residue Panel (ppb) -->
-          <div class="space-y-3 pb-4">
-            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Antibiotic Residues (ppb / Limit: &lt; 0.10 ppb)</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 15. AOZ -->
-              <div>
-                <label for="qcf-aoz" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AOZ (PPB) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-aoz" name="AOZ" value="${val('AOZ', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 16. SEM -->
-              <div>
-                <label for="qcf-sem" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEM (PPB) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-sem" name="SEM" value="${val('SEM', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 17. CAP -->
-              <div>
-                <label for="qcf-cap" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CAP (PPB) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-cap" name="CAP" value="${val('CAP', 0.01)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 18. AHD -->
-              <div>
-                <label for="qcf-ahd" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AHD (PPB) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-ahd" name="AHD" value="${val('AHD', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
-
-              <!-- 19. AMOZ -->
-              <div>
-                <label for="qcf-amoz" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AMOZ (PPB) <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="qcf-amoz" name="AMOZ" value="${val('AMOZ', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Antibiotic Residues (ppb / Limit: &lt; 0.10 ppb)</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 15. AOZ -->
+                <div>
+                  <label for="qcf-aoz" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">AOZ (PPB) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-aoz" name="AOZ" value="${val('AOZ', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
 
+                <!-- 16. SEM -->
+                <div>
+                  <label for="qcf-sem" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SEM (PPB) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-sem" name="SEM" value="${val('SEM', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 17. CAP -->
+                <div>
+                  <label for="qcf-cap" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">CAP (PPB) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-cap" name="CAP" value="${val('CAP', 0.01)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 18. AHD -->
+                <div>
+                  <label for="qcf-ahd" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">AHD (PPB) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-ahd" name="AHD" value="${val('AHD', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+
+                <!-- 19. AMOZ -->
+                <div>
+                  <label for="qcf-amoz" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">AMOZ (PPB) <span class="text-[#DE350B]">*</span></label>
+                  <input type="number" id="qcf-amoz" name="AMOZ" value="${val('AMOZ', 0.02)}" step="any" min="0" class="qc-ab-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required />
+                </div>
+              </div>
+          </div>
           <!-- Section 5: Evaluation & Remarks -->
-          <div class="space-y-3 pb-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-              <!-- 20. RESULT -->
-              <div>
-                <label for="qcf-result" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RESULT <span class="text-[#DE350B]">*</span></label>
-                <select id="qcf-result" name="result" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required>
-                  <option value="Pass" ${val('result', val('status', 'Pass')) === 'Pass' ? 'selected' : ''}>Pass</option>
-                  <option value="Fail" ${val('result', val('status')) === 'Fail' ? 'selected' : ''}>Fail</option>
-                  <option value="NEGATIVE" ${val('result', val('status')) === 'NEGATIVE' ? 'selected' : ''}>NEGATIVE</option>
-                  <option value="POSITIVE" ${val('result', val('status')) === 'POSITIVE' ? 'selected' : ''}>POSITIVE</option>
-                  <option value="Pending" ${val('result', val('status')) === 'Pending' ? 'selected' : ''}>Pending</option>
-                  <option value="Hold" ${val('result', val('status')) === 'Hold' ? 'selected' : ''}>Hold</option>
-                </select>
-              </div>
-
-              <!-- 21. REMARKS -->
-              <div class="sm:col-span-2 lg:col-span-3">
-                <label for="qcf-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-                <input type="text" id="qcf-remarks" name="remarks" value="${this.escape(val('remarks', 'Compliant with USFDA & EU MRL standards. Cleared for processing.'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
-              </div>
+          <div class="space-y-2">
+            <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+              <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Evaluation &amp; Remarks</h4>
             </div>
-          </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <!-- 20. RESULT -->
+                <div>
+                  <label for="qcf-result" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">RESULT <span class="text-[#DE350B]">*</span></label>
+                  <select id="qcf-result" name="result" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7] shadow-2xs" required>
+                    <option value="Pass" ${val('result', val('status', 'Pass')) === 'Pass' ? 'selected' : ''}>Pass</option>
+                    <option value="Fail" ${val('result', val('status')) === 'Fail' ? 'selected' : ''}>Fail</option>
+                    <option value="NEGATIVE" ${val('result', val('status')) === 'NEGATIVE' ? 'selected' : ''}>NEGATIVE</option>
+                    <option value="POSITIVE" ${val('result', val('status')) === 'POSITIVE' ? 'selected' : ''}>POSITIVE</option>
+                    <option value="Pending" ${val('result', val('status')) === 'Pending' ? 'selected' : ''}>Pending</option>
+                    <option value="Hold" ${val('result', val('status')) === 'Hold' ? 'selected' : ''}>Hold</option>
+                  </select>
+                </div>
 
+                <!-- 21. REMARKS -->
+                <div class="sm:col-span-2 lg:col-span-3">
+                  <label for="qcf-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">REMARKS</label>
+                  <input type="text" id="qcf-remarks" name="remarks" value="${this.escape(val('remarks', 'Compliant with USFDA & EU MRL standards. Cleared for processing.'))}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs" />
+                </div>
+              </div>
+          </div>
           <!-- Section 6: Inner Breakdown Table Header & Save Button -->
           <div class="space-y-2 mt-4">
             <div class="mb-2">
@@ -3707,7 +3725,7 @@ export const QCView = {
             <!-- 1. Financial Year -->
             <div>
               <label for="qc-filter-fy" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FINANCIAL YEAR</label>
-              <select id="qc-filter-fy" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-fy" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="2026-27" selected>2026-27</option>
                 <option value="2025-26">2025-26</option>
                 <option value="2024-25">2024-25</option>
@@ -3717,7 +3735,7 @@ export const QCView = {
             <!-- 2. Production Plant -->
             <div>
               <label for="qc-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="qc-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Plant</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -3730,7 +3748,7 @@ export const QCView = {
             <!-- 3. PO -->
             <div>
               <label for="qc-filter-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO</label>
-              <select id="qc-filter-po" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-po" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select PO</option>
                 <option value="PO1006705">PO1006705</option>
                 <option value="DF/DF-5739">DF/DF-5739</option>
@@ -3744,7 +3762,7 @@ export const QCView = {
             <!-- 4. Buyer -->
             <div>
               <label for="qc-filter-buyer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BUYER</label>
-              <select id="qc-filter-buyer" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-buyer" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Buyer</option>
                 <option value="DEVI INC">DEVI INC</option>
                 <option value="STANLEY">STANLEY</option>
@@ -3760,7 +3778,7 @@ export const QCView = {
             <!-- 5. Destination Country -->
             <div>
               <label for="qc-filter-country" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DESTINATION COUNTRY</label>
-              <select id="qc-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Destination Country</option>
                 <option value="U.S.A.">U.S.A.</option>
                 <option value="RUSSIA">RUSSIA</option>
@@ -3777,7 +3795,7 @@ export const QCView = {
             <!-- 6. Lab -->
             <div>
               <label for="qc-filter-lab" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LAB</label>
-              <select id="qc-filter-lab" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-lab" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Lab</option>
                 <option value="In-House Lab">In-House Lab</option>
                 <option value="External Lab">External Lab</option>
@@ -3790,7 +3808,7 @@ export const QCView = {
             <!-- 7. Status -->
             <div>
               <label for="qc-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label>
-              <select id="qc-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="qc-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Status</option>
                 <option value="Completed">Completed</option>
                 <option value="Pending">Pending</option>
@@ -3939,7 +3957,7 @@ export const QCView = {
               <div>
                 <label for="qc-lots-input" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0.5">LOTS</label>
                 <div class="flex items-center gap-2">
-                  <input type="text" id="qc-lots-input" placeholder="Select or enter lot number..." class="w-64 text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono text-[#172B4D]" />
+                  <input type="text" id="qc-lots-input" placeholder="Select or enter lot number..." class="w-64 text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono text-[#172B4D]" />
                   <button type="button" id="qc-lots-search-btn" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                     <span>Search Lots</span>

@@ -2277,7 +2277,6 @@ export const SettingsView = {
                 <span id="dept-modal-status-label" class="text-xs font-semibold text-[#172B4D]">${!dept || dept.status === 'Active' ? 'Active' : 'Inactive'}</span>
               </label>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -2712,7 +2711,6 @@ openRoleModal(role = null, onSaved) {
                 </tbody>
               </table>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -3389,7 +3387,6 @@ openRoleModal(role = null, onSaved) {
                 </label>
               </div>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -6089,7 +6086,7 @@ openRoleModal(role = null, onSaved) {
                 <div class="text-[9px] font-bold text-[#64748B] uppercase tracking-wider">Net Weight</div>
                 <div class="text-xs font-extrabold text-[#172B4D] font-mono">${record.qty}</div>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Commercial & Buyer Details -->
@@ -6114,7 +6111,7 @@ openRoleModal(role = null, onSaved) {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Realization Term</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">${record.payment}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Cargo & Specifications -->
@@ -6139,7 +6136,7 @@ openRoleModal(role = null, onSaved) {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Packing Type</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">Master Carton (6x2 KG)</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Logistics & Customs -->
@@ -6211,7 +6208,6 @@ openRoleModal(role = null, onSaved) {
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Database Model Key <span class="text-[#DE350B]">*</span></label>
               <input type="text" id="add-form-model" required placeholder="e.g. dfl_inspection_records" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs font-mono" />
             </div>
-          </div>
         </form>
       `,
       buttons: [
@@ -7020,9 +7016,6 @@ openRoleModal(role = null, onSaved) {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -7685,7 +7678,6 @@ openRoleModal(role = null, onSaved) {
                 <span class="text-xs font-bold text-[#172B4D]">Enable in Search &amp; Filter Card</span>
               </label>
             </div>
-          </div>
         </form>
       `,
       buttons: [
@@ -8568,7 +8560,11 @@ openRoleModal(role = null, onSaved) {
       title: `Add ${selectedMaster.label} Record`,
       size: 'xl',
       content: `
-        <form id="form-add-master-rec" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <form id="form-add-master-rec" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Master Record Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
           <div>
             <label for="mrec-code" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Code / Identifier <span class="text-[#DE350B]">*</span></label>
             <input type="text" id="mrec-code" name="code" value="${defaultCode}" required class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7] shadow-2xs" />
@@ -8589,6 +8585,7 @@ openRoleModal(role = null, onSaved) {
           <div>
             <label for="mrec-details" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Configuration &amp; Details</label>
             <textarea id="mrec-details" name="details" rows="2" placeholder="Enter configuration metadata, address, or specifications..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-medium text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs"></textarea>
+          </div>
           </div>
         </form>
       `,
@@ -8639,7 +8636,11 @@ openRoleModal(role = null, onSaved) {
       title: `Edit ${selectedMaster.label} - ${record.code}`,
       size: 'xl',
       content: `
-        <form id="form-edit-master-rec" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+        <form id="form-edit-master-rec" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Master Record</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
           <div>
             <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Code / Identifier</label>
             <input type="text" value="${this.escape(record.code)}" disabled class="w-full text-xs px-2.5 py-1.5 bg-[#F4F5F7] border border-[#DFE1E6] rounded font-mono font-bold text-[#5E6C84] cursor-not-allowed shadow-2xs" />
@@ -8660,6 +8661,7 @@ openRoleModal(role = null, onSaved) {
           <div>
             <label for="emrec-details" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Configuration &amp; Details</label>
             <textarea id="emrec-details" name="details" rows="2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-medium text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">${this.escape(record.details || '')}</textarea>
+          </div>
           </div>
         </form>
       `,

@@ -1671,7 +1671,7 @@ export const PreprocessingView = {
             <!-- 1. ARRIVAL/LOT CODE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL / LOT CODE</label>
-              <select id="dh-filter-lot-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dh-filter-lot-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Arrival / Lot Codes</option>
                 <option value="LOT-2026-00125">LOT-2026-00125</option>
                 <option value="LOT-2026-00126">LOT-2026-00126</option>
@@ -1685,7 +1685,7 @@ export const PreprocessingView = {
             <!-- 2. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="dh-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dh-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -1699,7 +1699,7 @@ export const PreprocessingView = {
             <!-- 3. DE HEADING STATION -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DE HEADING STATION</label>
-              <select id="dh-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="dh-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Stations</option>
                 <option value="Table #1 & #2">Table #1 & #2</option>
                 <option value="Table #3">Table #3</option>
@@ -1714,14 +1714,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DE HEADING DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="dh-filter-dehead-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="dh-filter-dehead-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 5. SELECT SHIFT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT SHIFT</label>
-              <select id="dh-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="dh-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -1732,7 +1732,7 @@ export const PreprocessingView = {
             <!-- 6. SUPERVISOR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR</label>
-              <select id="dh-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="dh-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Supervisors</option>
                 <option value="Laxmi Narayana">Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
@@ -1747,7 +1747,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="dh-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="dh-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -2000,16 +2000,21 @@ export const PreprocessingView = {
       content: `
         <div class="space-y-3.5">
           <!-- Form Section -->
-          <form id="form-add-deheading" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+          <form id="form-add-deheading" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Deheading Process Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
             ${fields.map(field => `<div>
               <label for="ndh-${field.name}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">${field.label}${field.optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
               ${field.options
-                ? `<select id="ndh-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>${field.options.map(option => `<option></option>`).join('')}</select>`
+                ? `<select id="ndh-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>${field.options.map(option => `<option></option>`).join('')}</select>`
                 : field.type === 'date'
-                  ? `<div class="erp-date-wrapper"><input id="ndh-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
-                  : `<input id="ndh-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value || ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />`}
+                  ? `<div class="erp-date-wrapper"><input id="ndh-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
+                  : `<input id="ndh-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value || ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />`}
             </div>`).join('')}
-          </form>
+            </div>
+        </form>
 
           <!-- Save Button directly below form -->
           <div class="flex items-center justify-end pt-1 pb-1">
@@ -2053,8 +2058,14 @@ export const PreprocessingView = {
                   </thead>
                   <tbody id="ndh-modal-tbody" class="divide-y divide-[#E2E8F0] text-[#1E293B]">
                     <tr>
-                      <td colspan="17" class="py-8 text-center text-xs text-[#8993A4] bg-[#FAFBFC]">
-                        No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.
+                      <td colspan="17" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
+                        <div class="flex flex-col items-center justify-center gap-2.5">
+                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
+                          </div>
+                          <span class="font-bold text-sm text-[#334155]">No Data Available</span>
+                          <span class="text-xs text-[#64748B]">No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
+                        </div>
                       </td>
                     </tr>
                   </tbody>
@@ -2107,9 +2118,15 @@ export const PreprocessingView = {
       if (batchEntries.length === 0) {
         tbody.innerHTML = `
           <tr>
-            <td colspan="17" class="py-8 text-center text-xs text-[#8993A4] bg-[#FAFBFC]">
-              No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.
-            </td>
+            <td colspan="17" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
+                        <div class="flex flex-col items-center justify-center gap-2.5">
+                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
+                          </div>
+                          <span class="font-bold text-sm text-[#334155]">No Data Available</span>
+                          <span class="text-xs text-[#64748B]">No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
+                        </div>
+                      </td>
           </tr>
         `;
         return;
@@ -2423,16 +2440,21 @@ export const PreprocessingView = {
     Modal.open({
       title: `Edit Deheading: ${row.id}`,
       size: 'xl',
-      content: `<form id="form-edit-deheading" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+      content: `<form id="form-edit-deheading" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Deheading Record</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
         ${fields.map(field => `<div>
           <label for="edh-${field.name}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">${field.label}${field.optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
           ${field.options
-            ? `<select id="edh-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>${field.options.map(option => `<option value="${this.escape(option)}" ${option === field.value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
+            ? `<select id="edh-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>${field.options.map(option => `<option value="${this.escape(option)}" ${option === field.value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
             : field.type === 'date'
-              ? `<div class="erp-date-wrapper"><input id="edh-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
-              : `<input id="edh-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />`}
+              ? `<div class="erp-date-wrapper"><input id="edh-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
+              : `<input id="edh-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />`}
         </div>`).join('')}
-      </form>`,
+        </div>
+        </form>`,
       footerButtons: [
         { label: 'Cancel', type: 'secondary', onClick: modal => modal.close() },
         {
@@ -2511,16 +2533,21 @@ export const PreprocessingView = {
       content: `
         <div class="space-y-3.5">
           <!-- Form Section -->
-          <form id="form-add-grading" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+          <form id="form-add-grading" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Grading Process Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
             ${fields.map(field => `<div>
               <label for="ngr-${field.name}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">${field.label}${field.optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
               ${field.options
-                ? `<select id="ngr-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>${field.options.map(option => `<option value="${this.escape(option)}">${this.escape(option)}</option>`).join('')}</select>`
+                ? `<select id="ngr-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>${field.options.map(option => `<option value="${this.escape(option)}">${this.escape(option)}</option>`).join('')}</select>`
                 : field.type === 'date'
-                  ? `<div class="erp-date-wrapper"><input id="ngr-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
-                  : `<input id="ngr-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />`}
+                  ? `<div class="erp-date-wrapper"><input id="ngr-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
+                  : `<input id="ngr-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />`}
             </div>`).join('')}
-          </form>
+            </div>
+        </form>
 
           <!-- Save Button directly below form -->
           <div class="flex items-center justify-end pt-1 pb-1">
@@ -2562,8 +2589,14 @@ export const PreprocessingView = {
                   </thead>
                   <tbody id="ngr-modal-tbody" class="divide-y divide-[#E2E8F0] text-[#1E293B]">
                     <tr>
-                      <td colspan="15" class="py-8 text-center text-xs text-[#8993A4] bg-[#FAFBFC]">
-                        No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.
+                      <td colspan="15" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
+                        <div class="flex flex-col items-center justify-center gap-2.5">
+                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
+                          </div>
+                          <span class="font-bold text-sm text-[#334155]">No Data Available</span>
+                          <span class="text-xs text-[#64748B]">No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
+                        </div>
                       </td>
                     </tr>
                   </tbody>
@@ -2611,9 +2644,15 @@ export const PreprocessingView = {
       if (batchEntries.length === 0) {
         tbody.innerHTML = `
           <tr>
-            <td colspan="15" class="py-8 text-center text-xs text-[#8993A4] bg-[#FAFBFC]">
-              No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.
-            </td>
+            <td colspan="15" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
+                        <div class="flex flex-col items-center justify-center gap-2.5">
+                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
+                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
+                          </div>
+                          <span class="font-bold text-sm text-[#334155]">No Data Available</span>
+                          <span class="text-xs text-[#64748B]">No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
+                        </div>
+                      </td>
           </tr>
         `;
         return;
@@ -2866,16 +2905,21 @@ export const PreprocessingView = {
     Modal.open({
       title: `Edit Grading Run: ${row.id}`,
       size: 'xl',
-      content: `<form id="form-edit-grading" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+      content: `<form id="form-edit-grading" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Grading Record</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
         ${fields.map(field => `<div>
           <label for="egr-${field.name}" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">${field.label}${field.optional ? '' : ' <span class="text-[#DE350B]">*</span>'}</label>
           ${field.options
-            ? `<select id="egr-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>${field.options.map(option => `<option value="${this.escape(option)}" ${option === field.value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
+            ? `<select id="egr-${field.name}" name="${field.name}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>${field.options.map(option => `<option value="${this.escape(option)}" ${option === field.value ? 'selected' : ''}>${this.escape(option)}</option>`).join('')}</select>`
             : field.type === 'date'
-              ? `<div class="erp-date-wrapper"><input id="egr-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
-              : `<input id="egr-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />`}
+              ? `<div class="erp-date-wrapper"><input id="egr-${field.name}" name="${field.name}" type="date" value="${field.value || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" /></div>`
+              : `<input id="egr-${field.name}" name="${field.name}" type="${field.type || 'text'}" value="${field.value ?? ''}" ${field.type === 'number' ? `min="${field.min || '0'}" step="any"` : ''} ${field.optional ? '' : 'required'} class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />`}
         </div>`).join('')}
-      </form>`,
+        </div>
+        </form>`,
       footerButtons: [
         { label: 'Cancel', type: 'secondary', onClick: modal => modal.close() },
         {
@@ -2949,7 +2993,7 @@ export const PreprocessingView = {
             <!-- 1. ARRIVAL/LOT CODE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL / LOT CODE</label>
-              <select id="gr-filter-lot-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="gr-filter-lot-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Arrival / Lot Codes</option>
                 <option value="LOT-2026-00125">LOT-2026-00125</option>
                 <option value="LOT-2026-00126">LOT-2026-00126</option>
@@ -2962,7 +3006,7 @@ export const PreprocessingView = {
             <!-- 2. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="gr-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="gr-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-1 (VSP)">DFL UNIT-1 (VSP)</option>
@@ -2975,7 +3019,7 @@ export const PreprocessingView = {
             <!-- 3. GRADING STATION -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING STATION</label>
-              <select id="gr-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="gr-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Stations</option>
                 <option value="Grading Line #1">Grading Line #1</option>
                 <option value="Grading Line #2">Grading Line #2</option>
@@ -2988,14 +3032,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="gr-filter-grading-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="gr-filter-grading-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 5. GRADING MACHINE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING MACHINE</label>
-              <select id="gr-filter-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="gr-filter-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Machines</option>
                 <option value="Auto Grader #1">Auto Grader #1</option>
                 <option value="Auto Grader #2">Auto Grader #2</option>
@@ -3007,7 +3051,7 @@ export const PreprocessingView = {
             <!-- 6. SELECT VARIETY -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT VARIETY</label>
-              <select id="gr-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="gr-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Varieties</option>
                 <option value="Vannamei (VM)">Vannamei (VM)</option>
                 <option value="Black Tiger (BT)">Black Tiger (BT)</option>
@@ -3019,7 +3063,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="gr-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="gr-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -3274,11 +3318,10 @@ export const PreprocessingView = {
               </div>
               <div class="bg-white px-3 py-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs text-center min-w-[85px]">
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">HL Output</span>
-                <span class="font-mono font-bold text-xs text-[#00875A]">${hlQty.toLocaleString()} Kg</span>
+                <span class="font-mono font-bold text-xs text-[#006644]">${hlQty.toLocaleString()} Kg</span>
               </div>
             </div>
           </div>
-
           <!-- Section 1: Facility & Station Allocation -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
@@ -3304,7 +3347,6 @@ export const PreprocessingView = {
               </div>
             </div>
           </div>
-
           <!-- Section 2: Operation & Shift Details -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
@@ -3330,7 +3372,6 @@ export const PreprocessingView = {
               </div>
             </div>
           </div>
-
           <!-- Section 3: Count & Quantity Analysis -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
@@ -3370,7 +3411,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Recovery Yield (%)</span>
                 <span class="font-mono font-extrabold text-xs block mt-0.5 ${yieldPct >= 65 ? 'text-[#00875A]' : 'text-[#FF8B00]'}">${yieldPct}%</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 4: Auxiliary & Processing Remarks -->
@@ -3394,7 +3435,6 @@ export const PreprocessingView = {
               </div>
             </div>
           </div>
-
           <!-- Section 5: Deheading Records & Batch Output Itemized Summary Table -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs space-y-2">
             <div class="flex items-center justify-between border-b border-[#F1F5F9] pb-2 mb-1">
@@ -3535,7 +3575,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Avg Crate Wt</span>
                 <span class="font-mono font-bold text-[#00A4B7] text-xs">${avgCrateWt} Kg</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Facility & Station Allocation -->
@@ -3561,7 +3601,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Grading Station</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">${this.escape(row.gradingStation || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Operation & Machine Details -->
@@ -3587,7 +3627,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Break / Downtime</span>
                 <span class="font-semibold text-[#5E6C84] text-xs block mt-0.5">${row.breakTimeMinutes ?? 30} Minutes</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Grading & Sizing Analysis -->
@@ -3613,7 +3653,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Total Crates Sized</span>
                 <span class="font-mono font-bold text-[#172B4D] text-xs block mt-0.5">${noOfCrates} Crates</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 4: Auxiliary & Quality Remarks -->
@@ -3639,7 +3679,6 @@ export const PreprocessingView = {
               </div>
             </div>
           </div>
-
           <!-- Section 5: Grading Records & Batch Output Itemized Summary Table -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs space-y-2">
             <div class="flex items-center justify-between border-b border-[#F1F5F9] pb-2 mb-1">
@@ -3763,7 +3802,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="rmt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="rmt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -3778,20 +3817,20 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="rmt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="rmt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 3. VEHICLE NUMBER -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VEHICLE NUMBER</label>
-              <input type="text" id="rmt-filter-vehicle" placeholder="e.g. AP 16 TZ" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="rmt-filter-vehicle" placeholder="e.g. AP 16 TZ" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 4. SUPERVISOR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR</label>
-              <select id="rmt-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="rmt-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Supervisors</option>
                 <option value="Laxmi Narayana">Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
@@ -3805,7 +3844,7 @@ export const PreprocessingView = {
             <!-- 5. TRACK CODE FORMAT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE FORMAT</label>
-              <select id="rmt-filter-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="rmt-filter-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Formats</option>
                 <option value="TRK-RM-[YYYY]-[SEQ]">TRK-RM-[YYYY]-[SEQ]</option>
                 <option value="TRK-PLANT-[CODE]-[SEQ]">TRK-PLANT-[CODE]-[SEQ]</option>
@@ -3816,13 +3855,13 @@ export const PreprocessingView = {
             <!-- 6. SEAL NUMBER -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEAL NUMBER</label>
-              <input type="text" id="rmt-filter-seal" placeholder="e.g. SL-8849" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="rmt-filter-seal" placeholder="e.g. SL-8849" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 7. TRACK ID SEARCH -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID</label>
-              <input type="text" id="rmt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="rmt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 8. Search Button Slot (Compact, Natural Width) -->
@@ -4140,7 +4179,7 @@ export const PreprocessingView = {
 
             <!-- 12. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-lot-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-lot-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -4221,7 +4260,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="nrm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="nrm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -4235,20 +4274,20 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="nrm-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="nrm-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 3. VEHICLE NUMBER * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VEHICLE NUMBER <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="nrm-vehicle" value="AP 16 TZ 5580" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. AP 16 TZ 5580" />
+                <input type="text" id="nrm-vehicle" value="AP 16 TZ 5580" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. AP 16 TZ 5580" />
               </div>
 
               <!-- 4. TRACK CODE FORMAT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE FORMAT <span class="text-[#DE350B]">*</span></label>
-                <select id="nrm-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="nrm-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="TRK-RM-[YYYY]-[SEQ]" selected>TRK-RM-[YYYY]-[SEQ] (Standard)</option>
                   <option value="TRK-PLANT-[CODE]-[SEQ]">TRK-PLANT-[CODE]-[SEQ] (Plant Unique)</option>
                   <option value="RFID-INTAKE-[BATCH]">RFID-INTAKE-[BATCH] (RFID Tagging)</option>
@@ -4258,13 +4297,13 @@ export const PreprocessingView = {
               <!-- 5. SEAL NUMBER * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEAL NUMBER <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="nrm-seal" value="SL-884940" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#00875A] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. SL-884940" />
+                <input type="text" id="nrm-seal" value="SL-884940" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. SL-884940" />
               </div>
 
               <!-- 6. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="nrm-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="nrm-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" selected>Laxmi Narayana</option>
                   <option value="K. Subba Rao">K. Subba Rao</option>
                   <option value="Ch. Prasad">Ch. Prasad</option>
@@ -4277,7 +4316,7 @@ export const PreprocessingView = {
               <!-- 7. REMARKS -->
               <div class="sm:col-span-2">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-                <input type="text" id="nrm-remarks" value="Direct gate intake verified, seals intact and dock temperature compliant." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" placeholder="Gate security inspection & temperature checks passed..." />
+                <input type="text" id="nrm-remarks" value="Direct gate intake verified, seals intact and dock temperature compliant." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" placeholder="Gate security inspection & temperature checks passed..." />
               </div>
             </div>
           </div>
@@ -4300,7 +4339,6 @@ export const PreprocessingView = {
             <div id="rm-lots-table-wrapper">
               ${buildLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -4727,7 +4765,7 @@ export const PreprocessingView = {
 
             <!-- 12. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-erm-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-erm-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -4808,7 +4846,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="erm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="erm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" ${row.productionPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)" ${row.productionPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)" ${row.productionPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -4822,20 +4860,20 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="erm-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="erm-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 3. VEHICLE NUMBER * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VEHICLE NUMBER <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="erm-vehicle" value="${row.vehicleNumber || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="erm-vehicle" value="${row.vehicleNumber || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 4. TRACK CODE FORMAT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE FORMAT <span class="text-[#DE350B]">*</span></label>
-                <select id="erm-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="erm-format" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="TRK-RM-[YYYY]-[SEQ]" ${row.trackCodeFormat === 'TRK-RM-[YYYY]-[SEQ]' ? 'selected' : ''}>TRK-RM-[YYYY]-[SEQ] (Standard)</option>
                   <option value="TRK-PLANT-[CODE]-[SEQ]" ${row.trackCodeFormat === 'TRK-PLANT-[CODE]-[SEQ]' ? 'selected' : ''}>TRK-PLANT-[CODE]-[SEQ] (Plant Unique)</option>
                   <option value="RFID-INTAKE-[BATCH]" ${row.trackCodeFormat === 'RFID-INTAKE-[BATCH]' ? 'selected' : ''}>RFID-INTAKE-[BATCH] (RFID Tagging)</option>
@@ -4845,13 +4883,13 @@ export const PreprocessingView = {
               <!-- 5. SEAL NUMBER * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEAL NUMBER <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="erm-seal" value="${row.sealNumber || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="erm-seal" value="${row.sealNumber || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 6. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="erm-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="erm-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" ${row.supervisor === 'Laxmi Narayana' ? 'selected' : ''}>Laxmi Narayana</option>
                   <option value="K. Subba Rao" ${row.supervisor === 'K. Subba Rao' ? 'selected' : ''}>K. Subba Rao</option>
                   <option value="Ch. Prasad" ${row.supervisor === 'Ch. Prasad' ? 'selected' : ''}>Ch. Prasad</option>
@@ -4864,7 +4902,7 @@ export const PreprocessingView = {
               <!-- 7. REMARKS -->
               <div class="sm:col-span-2">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-                <input type="text" id="erm-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" placeholder="Gate security inspection & temperature checks passed..." />
+                <input type="text" id="erm-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" placeholder="Gate security inspection & temperature checks passed..." />
               </div>
             </div>
           </div>
@@ -4887,7 +4925,6 @@ export const PreprocessingView = {
             <div id="erm-lots-table-wrapper">
               ${buildEditRmLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -5335,7 +5372,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="dht-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dht-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -5350,7 +5387,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="dht-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="dht-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -5358,14 +5395,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DE HEADING DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="dht-filter-dehead-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="dht-filter-dehead-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 4. SHIFT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="dht-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="dht-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -5376,7 +5413,7 @@ export const PreprocessingView = {
             <!-- 5. SUPERVISOR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR</label>
-              <select id="dht-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="dht-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Supervisors</option>
                 <option value="Laxmi Narayana">Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
@@ -5390,13 +5427,13 @@ export const PreprocessingView = {
             <!-- 6. TRACK ID SEARCH -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID</label>
-              <input type="text" id="dht-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="dht-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 7. REMARKS SEARCH -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-              <input type="text" id="dht-filter-remarks" placeholder="Filter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="dht-filter-remarks" placeholder="Filter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. Search Button Slot (Compact, Natural Width) -->
@@ -5694,7 +5731,7 @@ export const PreprocessingView = {
 
             <!-- 10. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-dh-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-dh-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -5760,7 +5797,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="ndht-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="ndht-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -5774,28 +5811,28 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="ndht-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="ndht-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 3. TRACK ID * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="ndht-trackid" value="TRK-DH-2026-${Math.floor(920 + Math.random() * 70)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. TRK-DH-2026-920" />
+                <input type="text" id="ndht-trackid" value="TRK-DH-2026-${Math.floor(920 + Math.random() * 70)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. TRK-DH-2026-920" />
               </div>
 
               <!-- 4. DE HEADING DATE * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DE HEADING DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="ndht-dehead-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="ndht-dehead-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 5. SHIFT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-                <select id="ndht-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="ndht-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Shift A (Day)" selected>Shift A (Day)</option>
                   <option value="Shift B (Evening)">Shift B (Evening)</option>
                   <option value="Shift C (Night)">Shift C (Night)</option>
@@ -5805,7 +5842,7 @@ export const PreprocessingView = {
               <!-- 6. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="ndht-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="ndht-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" selected>Laxmi Narayana</option>
                   <option value="K. Subba Rao">K. Subba Rao</option>
                   <option value="Ch. Prasad">Ch. Prasad</option>
@@ -5818,7 +5855,7 @@ export const PreprocessingView = {
               <!-- 7. REMARKS -->
               <div class="sm:col-span-2">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-                <input type="text" id="ndht-remarks" value="Standard cutting table yield verified, continuous chilled washline running." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" placeholder="Deheading yield verification & cutting line pass..." />
+                <input type="text" id="ndht-remarks" value="Standard cutting table yield verified, continuous chilled washline running." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" placeholder="Deheading yield verification & cutting line pass..." />
               </div>
             </div>
           </div>
@@ -5841,7 +5878,6 @@ export const PreprocessingView = {
             <div id="dh-lots-table-wrapper">
               ${buildDhLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -6225,7 +6261,7 @@ export const PreprocessingView = {
 
             <!-- 10. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-edh-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-edh-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -6291,7 +6327,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="edht-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="edht-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" ${row.productionPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)" ${row.productionPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)" ${row.productionPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -6305,28 +6341,28 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="edht-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="edht-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 3. TRACK ID * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="edht-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="edht-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 4. DE HEADING DATE * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DE HEADING DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="edht-dehead-date" value="${row.deheadingDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="edht-dehead-date" value="${row.deheadingDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 5. SHIFT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-                <select id="edht-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="edht-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Shift A (Day)" ${row.shift === 'Shift A (Day)' ? 'selected' : ''}>Shift A (Day)</option>
                   <option value="Shift B (Evening)" ${row.shift === 'Shift B (Evening)' ? 'selected' : ''}>Shift B (Evening)</option>
                   <option value="Shift C (Night)" ${row.shift === 'Shift C (Night)' ? 'selected' : ''}>Shift C (Night)</option>
@@ -6336,7 +6372,7 @@ export const PreprocessingView = {
               <!-- 6. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="edht-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="edht-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" ${row.supervisor === 'Laxmi Narayana' ? 'selected' : ''}>Laxmi Narayana</option>
                   <option value="K. Subba Rao" ${row.supervisor === 'K. Subba Rao' ? 'selected' : ''}>K. Subba Rao</option>
                   <option value="Ch. Prasad" ${row.supervisor === 'Ch. Prasad' ? 'selected' : ''}>Ch. Prasad</option>
@@ -6349,7 +6385,7 @@ export const PreprocessingView = {
               <!-- 7. REMARKS -->
               <div class="sm:col-span-2">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-                <input type="text" id="edht-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" placeholder="Deheading yield verification & cutting line pass..." />
+                <input type="text" id="edht-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" placeholder="Deheading yield verification & cutting line pass..." />
               </div>
             </div>
           </div>
@@ -6372,7 +6408,6 @@ export const PreprocessingView = {
             <div id="edh-lots-table-wrapper">
               ${buildEditDhLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -6701,7 +6736,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Sample HL</span>
                 <span class="font-mono font-bold text-xs text-[#00875A]">${totSampleHl.toFixed(2)} Kg</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Facility & Station Allocation -->
@@ -6727,7 +6762,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Center</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">${this.escape(row.center || 'Bhimavaram Center #1')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Operation & Shift Details -->
@@ -6753,7 +6788,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Supervisor</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">${this.escape(row.supervisor || 'Laxmi Narayana')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Count & Quality Metrics -->
@@ -6795,7 +6830,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Recovery Yield (%)</span>
                 <span class="font-mono font-extrabold text-xs block mt-0.5 ${overallYield >= 65 ? 'text-[#00875A]' : 'text-[#FF8B00]'}">${overallYield}%</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 4: Auxiliary & Remarks -->
@@ -6817,7 +6852,7 @@ export const PreprocessingView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Remarks</span>
                 <span class="font-medium text-[#172B4D] text-xs block mt-0.5 break-words">${this.escape(row.remarks || 'None')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 5: Itemized De-Heading Lots Table -->
@@ -6924,7 +6959,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="grt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="grt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -6939,7 +6974,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="grt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="grt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -6947,14 +6982,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="grt-filter-grading-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="grt-filter-grading-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 4. GRADING MACHINE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING MACHINE</label>
-              <select id="grt-filter-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="grt-filter-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Machines</option>
                 <option value="Auto Grader #1">Auto Grader #1</option>
                 <option value="Auto Grader #2">Auto Grader #2</option>
@@ -6966,13 +7001,13 @@ export const PreprocessingView = {
             <!-- 5. TRACK ID -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID</label>
-              <input type="text" id="grt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="grt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 6. VARIETY -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="grt-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="grt-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Varieties</option>
                 <option value="Vannamei (VM)">Vannamei (VM)</option>
                 <option value="Black Tiger (BT)">Black Tiger (BT)</option>
@@ -6983,7 +7018,7 @@ export const PreprocessingView = {
             <!-- 7. GRADE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="grt-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="grt-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Grades</option>
                 <option value="21/25">21/25</option>
                 <option value="16/20">16/20</option>
@@ -7250,7 +7285,7 @@ export const PreprocessingView = {
             <input type="number" step="0.1" data-idx="${idx}" data-field="hlTubWeight" value="${item.hlTubWeight}" class="mcr-input w-16 text-xs px-2 py-1 bg-white border border-[#DFE1E6] rounded text-right" />
           </td>
           <td class="px-2.5 py-2 text-center">
-            <button type="button" data-idx="${idx}" class="btn-del-modal-crate-row p-1 text-[#FF5630] hover:bg-[#FFEBE6] rounded transition-colors" title="Remove Row">
+            <button type="button" data-idx="${idx}" class="btn-del-modal-crate-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Remove Row">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
@@ -7289,7 +7324,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="ngrt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ngrt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -7303,34 +7338,34 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ngrt-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ngrt-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 3. TRACK ID * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ngrt-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ngrt-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 4. RECEIVING COUNT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVING COUNT <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ngrt-receiving-count" value="42 Count" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ngrt-receiving-count" value="42 Count" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. GRADING DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ngrt-grading-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ngrt-grading-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 6. GRADING MACHINE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING MACHINE <span class="text-[#DE350B]">*</span></label>
-              <select id="ngrt-grading-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="ngrt-grading-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="Auto Grader #1" selected>Auto Grader #1</option>
                 <option value="Auto Grader #2">Auto Grader #2</option>
                 <option value="Auto Grader #3">Auto Grader #3</option>
@@ -7341,25 +7376,25 @@ export const PreprocessingView = {
             <!-- 7. START TIME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME</label>
-              <input type="time" id="ngrt-start-time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="time" id="ngrt-start-time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. END TIME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">END TIME</label>
-              <input type="time" id="ngrt-end-time" value="12:00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="time" id="ngrt-end-time" value="12:00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 9. BREAK TIME(MINUTES) -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BREAK TIME(MINUTES)</label>
-              <input type="number" id="ngrt-break-time" value="30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ngrt-break-time" value="30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 10. SUPERVISOR * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-              <select id="ngrt-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="ngrt-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="Laxmi Narayana" selected>Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
                 <option value="Ch. Prasad">Ch. Prasad</option>
@@ -7372,7 +7407,7 @@ export const PreprocessingView = {
             <!-- 11. REMARKS -->
             <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-              <input type="text" id="ngrt-remarks" value="Standard sizing calibration verified" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ngrt-remarks" value="Standard sizing calibration verified" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
           </div>
 
@@ -7406,7 +7441,6 @@ export const PreprocessingView = {
                 </tbody>
               </table>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -7604,7 +7638,7 @@ export const PreprocessingView = {
             <input type="number" step="0.1" data-idx="${idx}" data-field="hlTubWeight" value="${item.hlTubWeight}" class="emcr-input w-16 text-xs px-2 py-1 bg-white border border-[#DFE1E6] rounded text-right" />
           </td>
           <td class="px-2.5 py-2 text-center">
-            <button type="button" data-idx="${idx}" class="btn-del-edit-modal-crate-row p-1 text-[#FF5630] hover:bg-[#FFEBE6] rounded transition-colors" title="Remove Row">
+            <button type="button" data-idx="${idx}" class="btn-del-edit-modal-crate-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Remove Row">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
             </button>
           </td>
@@ -7645,7 +7679,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="egrt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="egrt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-5 (JPT)" ${row.productionPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)" ${row.productionPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)" ${row.productionPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -7659,34 +7693,34 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="egrt-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="egrt-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 3. TRACK ID * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="egrt-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="egrt-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 4. RECEIVING COUNT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVING COUNT <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="egrt-receiving-count" value="${row.receivingCount || '42 Count'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="egrt-receiving-count" value="${row.receivingCount || '42 Count'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. GRADING DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="egrt-grading-date" value="${row.gradingDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="egrt-grading-date" value="${row.gradingDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 6. GRADING MACHINE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADING MACHINE <span class="text-[#DE350B]">*</span></label>
-              <select id="egrt-grading-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="egrt-grading-machine" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="Auto Grader #1" ${row.gradingMachine === 'Auto Grader #1' ? 'selected' : ''}>Auto Grader #1</option>
                 <option value="Auto Grader #2" ${row.gradingMachine === 'Auto Grader #2' ? 'selected' : ''}>Auto Grader #2</option>
                 <option value="Auto Grader #3" ${row.gradingMachine === 'Auto Grader #3' ? 'selected' : ''}>Auto Grader #3</option>
@@ -7697,25 +7731,25 @@ export const PreprocessingView = {
             <!-- 7. START TIME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME</label>
-              <input type="time" id="egrt-start-time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="time" id="egrt-start-time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. END TIME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">END TIME</label>
-              <input type="time" id="egrt-end-time" value="${row.endTime || '12:00'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="time" id="egrt-end-time" value="${row.endTime || '12:00'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 9. BREAK TIME(MINUTES) -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BREAK TIME(MINUTES)</label>
-              <input type="number" id="egrt-break-time" value="${row.breakTimeMinutes || 30}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="egrt-break-time" value="${row.breakTimeMinutes || 30}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 10. SUPERVISOR * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-              <select id="egrt-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="egrt-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="Laxmi Narayana" ${row.supervisor === 'Laxmi Narayana' ? 'selected' : ''}>Laxmi Narayana</option>
                 <option value="K. Subba Rao" ${row.supervisor === 'K. Subba Rao' ? 'selected' : ''}>K. Subba Rao</option>
                 <option value="Ch. Prasad" ${row.supervisor === 'Ch. Prasad' ? 'selected' : ''}>Ch. Prasad</option>
@@ -7728,7 +7762,7 @@ export const PreprocessingView = {
             <!-- 11. REMARKS -->
             <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-              <input type="text" id="egrt-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="egrt-remarks" value="${row.remarks || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
           </div>
 
@@ -7762,7 +7796,6 @@ export const PreprocessingView = {
                 </tbody>
               </table>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -8077,7 +8110,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="vat-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vat-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -8092,7 +8125,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="vat-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="vat-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -8100,14 +8133,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VALUE ADDITION DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="vat-filter-va-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="vat-filter-va-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 4. SHIFT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="vat-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="vat-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -8118,13 +8151,13 @@ export const PreprocessingView = {
             <!-- 5. TRACK ID -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID</label>
-              <input type="text" id="vat-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="vat-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 6. VARIETY -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="vat-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="vat-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Varieties</option>
                 <option value="Vannamei (VM)">Vannamei (VM)</option>
                 <option value="Black Tiger (BT)">Black Tiger (BT)</option>
@@ -8135,7 +8168,7 @@ export const PreprocessingView = {
             <!-- 7. SUPERVISOR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR</label>
-              <select id="vat-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="vat-filter-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Supervisors</option>
                 <option value="Laxmi Narayana">Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
@@ -8535,7 +8568,7 @@ export const PreprocessingView = {
 
             <!-- 14. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-va-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-va-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -8606,7 +8639,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="nvat-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="nvat-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -8619,21 +8652,21 @@ export const PreprocessingView = {
               <!-- 2. TRACK ID * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="nvat-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="nvat-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 3. VALUE ADDITION DATE * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VALUE ADDITION DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="nvat-va-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="nvat-va-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 4. SHIFT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-                <select id="nvat-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="nvat-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Shift A (Day)" selected>Shift A (Day)</option>
                   <option value="Shift B (Evening)">Shift B (Evening)</option>
                   <option value="Shift C (Night)">Shift C (Night)</option>
@@ -8643,7 +8676,7 @@ export const PreprocessingView = {
               <!-- 5. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="nvat-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="nvat-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" selected>Laxmi Narayana</option>
                   <option value="K. Subba Rao">K. Subba Rao</option>
                   <option value="Ch. Prasad">Ch. Prasad</option>
@@ -8656,7 +8689,7 @@ export const PreprocessingView = {
               <!-- 6. REMARKS -->
               <div class="sm:col-span-2 lg:col-span-3">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS / PROCESSING NOTES</label>
-                <input type="text" id="nvat-remarks" value="Standard Value Addition line processing. Antibiotic clear." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" placeholder="Optional remarks..." />
+                <input type="text" id="nvat-remarks" value="Standard Value Addition line processing. Antibiotic clear." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" placeholder="Optional remarks..." />
               </div>
             </div>
           </div>
@@ -8682,7 +8715,6 @@ export const PreprocessingView = {
             <div id="va-lots-table-container">
               ${buildVaLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -9130,7 +9162,7 @@ export const PreprocessingView = {
 
             <!-- 14. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-va-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-va-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -9201,7 +9233,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="evat-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="evat-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   ${plantsList.map(p => `<option value="${p}" ${row.productionPlant === p ? 'selected' : ''}>${p}</option>`).join('')}
                 </select>
               </div>
@@ -9216,14 +9248,14 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VALUE ADDITION DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="evat-va-date" value="${row.valueAdditionDate || '2026-10-07'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="evat-va-date" value="${row.valueAdditionDate || '2026-10-07'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 4. SHIFT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-                <select id="evat-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="evat-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   ${shiftsList.map(s => `<option value="${s}" ${row.shift === s ? 'selected' : ''}>${s}</option>`).join('')}
                 </select>
               </div>
@@ -9231,7 +9263,7 @@ export const PreprocessingView = {
               <!-- 5. SUPERVISOR * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-                <select id="evat-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+                <select id="evat-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                   <option value="Laxmi Narayana" ${row.supervisor === 'Laxmi Narayana' ? 'selected' : ''}>Laxmi Narayana</option>
                   <option value="K. Subba Rao" ${row.supervisor === 'K. Subba Rao' ? 'selected' : ''}>K. Subba Rao</option>
                   <option value="Ch. Prasad" ${row.supervisor === 'Ch. Prasad' ? 'selected' : ''}>Ch. Prasad</option>
@@ -9244,7 +9276,7 @@ export const PreprocessingView = {
               <!-- 6. REMARKS -->
               <div class="sm:col-span-2 lg:col-span-3">
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS / PROCESSING NOTES</label>
-                <input type="text" id="evat-remarks" value="${row.remarks || 'Audited VA lot recovery'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="evat-remarks" value="${row.remarks || 'Audited VA lot recovery'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
               </div>
             </div>
           </div>
@@ -9270,7 +9302,6 @@ export const PreprocessingView = {
             <div id="va-edit-lots-table-container">
               ${buildVaLotsTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -9643,7 +9674,7 @@ export const PreprocessingView = {
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="tf-source-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="tf-source-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -9654,7 +9685,7 @@ export const PreprocessingView = {
             </div>
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DESTINATION PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="tf-dest-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#00A4B7]">
+              <select id="tf-dest-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#00A4B7]">
                 <option value="DFL UNIT-3 (PSP)" selected>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -9665,32 +9696,31 @@ export const PreprocessingView = {
             </div>
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="tf-track-id" value="${defaultTrackId || 'TRK-VA-2026-601'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="tf-track-id" value="${defaultTrackId || 'TRK-VA-2026-601'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER QTY (KGS) <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="tf-qty" value="${defaultQty || 850}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="tf-qty" value="${defaultQty || 850}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VEHICLE NUMBER <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="tf-vehicle" value="AP-39-TX-8842" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="tf-vehicle" value="AP-39-TX-8842" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DISPATCH DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="tf-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="tf-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DISPATCH SUPERVISOR <span class="text-[#DE350B]">*</span></label>
-              <select id="tf-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="tf-supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="Laxmi Narayana" selected>Laxmi Narayana</option>
                 <option value="K. Subba Rao">K. Subba Rao</option>
                 <option value="Ch. Prasad">Ch. Prasad</option>
                 <option value="Mallesh">Mallesh</option>
               </select>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -9765,7 +9795,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="hnt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="hnt-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -9779,7 +9809,7 @@ export const PreprocessingView = {
             <!-- 2. TRANSFER PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER PLANT</label>
-              <select id="hnt-filter-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#00A4B7]">
+              <select id="hnt-filter-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#00A4B7]">
                 <option value="ALL">All Transfer Plants</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
@@ -9794,7 +9824,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="hnt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="hnt-filter-arrival-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -9802,20 +9832,20 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="hnt-filter-transfer-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="hnt-filter-transfer-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 5. TRACK ID -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID</label>
-              <input type="text" id="hnt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="hnt-filter-trackid" placeholder="Filter Track ID..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 6. ARRIVAL CODE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL CODE</label>
-              <select id="hnt-filter-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="hnt-filter-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Arrival Codes</option>
                 <option value="LOT-2026-00125">LOT-2026-00125</option>
                 <option value="LOT-2026-00126">LOT-2026-00126</option>
@@ -9829,7 +9859,7 @@ export const PreprocessingView = {
             <!-- 7. HON COUNT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HON COUNT</label>
-              <input type="text" id="hnt-filter-hon-count" placeholder="Filter HON Count..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="hnt-filter-hon-count" placeholder="Filter HON Count..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. Search Button Slot (Compact, Natural Width) -->
@@ -10147,7 +10177,7 @@ export const PreprocessingView = {
 
             <!-- 11. Actions -->
             <td class="py-2.5 px-2 text-center">
-              <button type="button" class="btn-del-htrf-row w-7 h-7 rounded-full inline-flex items-center justify-center text-[#FF5630] hover:bg-[#FFEBE6] transition-colors cursor-pointer" title="Delete Row" data-index="${idx}">
+              <button type="button" class="btn-del-htrf-row dt-action-btn dt-delete-action w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#FFEBE6] border border-[#CBD5E1] hover:border-[#DE350B] text-[#DE350B] rounded-full transition-colors cursor-pointer select-none p-0" title="Delete Row" data-index="${idx}">
                 <svg class="w-4 h-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
               </button>
             </td>
@@ -10209,7 +10239,7 @@ export const PreprocessingView = {
               <!-- 1. PRODUCTION PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="nhnt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="nhnt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -10222,7 +10252,7 @@ export const PreprocessingView = {
               <!-- 2. TRANSFER PLANT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER PLANT <span class="text-[#DE350B]">*</span></label>
-                <select id="nhnt-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]">
+                <select id="nhnt-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]">
                   <option value="DFL UNIT-3 (PSP)" selected>DFL UNIT-3 (PSP)</option>
                   <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                   <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -10235,14 +10265,14 @@ export const PreprocessingView = {
               <!-- 3. TRACK ID * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="nhnt-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="nhnt-trackid" value="${nextTrackId}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 4. ARRIVAL DATE * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="nhnt-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="nhnt-arrival-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
@@ -10250,14 +10280,14 @@ export const PreprocessingView = {
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER DATE <span class="text-[#DE350B]">*</span></label>
                 <div class="erp-date-wrapper">
-                  <input type="date" id="nhnt-transfer-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                  <input type="date" id="nhnt-transfer-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
                 </div>
               </div>
 
               <!-- 6. ARRIVAL CODE * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL CODE <span class="text-[#DE350B]">*</span></label>
-                <select id="nhnt-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+                <select id="nhnt-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                   <option value="LOT-2026-00125" selected>LOT-2026-00125</option>
                   <option value="LOT-2026-00126">LOT-2026-00126</option>
                   <option value="LOT-2026-00127">LOT-2026-00127</option>
@@ -10270,19 +10300,19 @@ export const PreprocessingView = {
               <!-- 7. HON COUNT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HON COUNT <span class="text-[#DE350B]">*</span></label>
-                <input type="text" id="nhnt-hon-count" value="42 Count" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold focus:outline-none focus:border-[#0284C7]" />
+                <input type="text" id="nhnt-hon-count" value="42 Count" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 8. HON WEIGHT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HON WEIGHT <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="nhnt-hon-weight" value="1200" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+                <input type="number" id="nhnt-hon-weight" value="1200" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
               </div>
 
               <!-- 9. WEIGHT * -->
               <div>
                 <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">WEIGHT <span class="text-[#DE350B]">*</span></label>
-                <input type="number" id="nhnt-weight" value="1180" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+                <input type="number" id="nhnt-weight" value="1180" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
               </div>
             </div>
           </div>
@@ -10304,7 +10334,6 @@ export const PreprocessingView = {
             <div id="hon-transfer-lots-table-container">
               ${buildHonTransferTableHtml()}
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -10503,7 +10532,7 @@ export const PreprocessingView = {
             <!-- 1. PRODUCTION PLANT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="ehnt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ehnt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-5 (JPT)" ${row.productionPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)" ${row.productionPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)" ${row.productionPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -10516,7 +10545,7 @@ export const PreprocessingView = {
             <!-- 2. TRANSFER PLANT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="ehnt-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]">
+              <select id="ehnt-transfer-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-3 (PSP)" ${row.transferPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-5 (JPT)" ${row.transferPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-4 (PND)" ${row.transferPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -10529,14 +10558,14 @@ export const PreprocessingView = {
             <!-- 3. TRACK ID * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK ID <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ehnt-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ehnt-trackid" value="${row.trackId || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 4. ARRIVAL DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ehnt-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ehnt-arrival-date" value="${row.arrivalDate || '2026-10-06'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -10544,14 +10573,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSFER DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ehnt-transfer-date" value="${row.transferDate || '2026-10-07'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ehnt-transfer-date" value="${row.transferDate || '2026-10-07'}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 6. ARRIVAL CODE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL CODE <span class="text-[#DE350B]">*</span></label>
-              <select id="ehnt-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ehnt-arrival-code" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="LOT-2026-00125" ${row.arrivalCode === 'LOT-2026-00125' ? 'selected' : ''}>LOT-2026-00125</option>
                 <option value="LOT-2026-00126" ${row.arrivalCode === 'LOT-2026-00126' ? 'selected' : ''}>LOT-2026-00126</option>
                 <option value="LOT-2026-00127" ${row.arrivalCode === 'LOT-2026-00127' ? 'selected' : ''}>LOT-2026-00127</option>
@@ -10564,21 +10593,20 @@ export const PreprocessingView = {
             <!-- 7. HON COUNT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HON COUNT <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ehnt-hon-count" value="${row.honCount || '42 Count'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ehnt-hon-count" value="${row.honCount || '42 Count'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. HON WEIGHT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HON WEIGHT <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ehnt-hon-weight" value="${row.honWeight || 1200}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ehnt-hon-weight" value="${row.honWeight || 1200}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 9. WEIGHT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">WEIGHT <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ehnt-weight" value="${row.weight || 1180}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ehnt-weight" value="${row.weight || 1180}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -10799,7 +10827,7 @@ export const PreprocessingView = {
             <!-- 1. SUPPLIER -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPPLIER</label>
-              <select id="cpo-filter-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cpo-filter-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Suppliers</option>
                 <option value="Penta Chemicals Corp">Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies">Godavari BioTech Supplies</option>
@@ -10812,13 +10840,13 @@ export const PreprocessingView = {
             <!-- 2. PO NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO</label>
-              <input type="text" id="cpo-filter-po-no" placeholder="Filter PO number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="cpo-filter-po-no" placeholder="Filter PO number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 3. CHEMICAL -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL</label>
-              <select id="cpo-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cpo-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Chemicals</option>
                 <option value="Sodium Tripolyphosphate (STPP)">Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -10831,7 +10859,7 @@ export const PreprocessingView = {
             <!-- 4. PORT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PORT</label>
-              <select id="cpo-filter-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cpo-filter-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Ports</option>
                 <option value="Visakhapatnam Port (VPT)">Visakhapatnam Port (VPT)</option>
                 <option value="Kakinada Deepwater Port">Kakinada Deepwater Port</option>
@@ -10843,7 +10871,7 @@ export const PreprocessingView = {
             <!-- 5. YEAR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="cpo-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cpo-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2026" selected>2026</option>
                 <option value="2025">2025</option>
@@ -11061,7 +11089,7 @@ export const PreprocessingView = {
             <!-- 1. SUPPLIER * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPPLIER <span class="text-[#DE350B]">*</span></label>
-              <select id="ncpo-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncpo-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Supplier --</option>
                 <option value="Penta Chemicals Corp" selected>Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies">Godavari BioTech Supplies</option>
@@ -11074,7 +11102,7 @@ export const PreprocessingView = {
             <!-- 2. PORT NAME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PORT NAME</label>
-              <select id="ncpo-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncpo-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="">-- Select Port --</option>
                 <option value="Visakhapatnam Port (VPT)" selected>Visakhapatnam Port (VPT)</option>
                 <option value="Kakinada Deepwater Port">Kakinada Deepwater Port</option>
@@ -11086,7 +11114,7 @@ export const PreprocessingView = {
             <!-- 3. MODE OF IMPORT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MODE OF IMPORT <span class="text-[#DE350B]">*</span></label>
-              <select id="ncpo-mode" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncpo-mode" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Sea Freight (20FT FCL)" selected>Sea Freight (20FT FCL)</option>
                 <option value="Sea Freight (LCL)">Sea Freight (LCL)</option>
                 <option value="Coastal Shipping">Coastal Shipping</option>
@@ -11097,14 +11125,14 @@ export const PreprocessingView = {
             <!-- 4. PO NO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ncpo-po-no" value="${nextPo}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" placeholder="e.g. PO-CHM-2026-086" />
+              <input type="text" id="ncpo-po-no" value="${nextPo}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" placeholder="e.g. PO-CHM-2026-086" />
             </div>
 
             <!-- 5. PO DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ncpo-po-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ncpo-po-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11112,7 +11140,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ETA DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ncpo-eta" value="2026-10-16" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ncpo-eta" value="2026-10-16" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11120,16 +11148,15 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ETD DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ncpo-etd" value="2026-10-09" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ncpo-etd" value="2026-10-09" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 8. REMARKS -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-              <input type="text" id="ncpo-remarks" placeholder="Enter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ncpo-remarks" placeholder="Enter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -11214,7 +11241,7 @@ export const PreprocessingView = {
             <!-- 1. SUPPLIER * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPPLIER <span class="text-[#DE350B]">*</span></label>
-              <select id="ecpo-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecpo-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Penta Chemicals Corp" ${row.supplierName === 'Penta Chemicals Corp' ? 'selected' : ''}>Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies" ${row.supplierName === 'Godavari BioTech Supplies' ? 'selected' : ''}>Godavari BioTech Supplies</option>
                 <option value="Delta Water Technologies" ${row.supplierName === 'Delta Water Technologies' ? 'selected' : ''}>Delta Water Technologies</option>
@@ -11226,7 +11253,7 @@ export const PreprocessingView = {
             <!-- 2. PORT NAME -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PORT NAME</label>
-              <select id="ecpo-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecpo-port" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="">-- Select Port --</option>
                 <option value="Visakhapatnam Port (VPT)" ${row.portName === 'Visakhapatnam Port (VPT)' ? 'selected' : ''}>Visakhapatnam Port (VPT)</option>
                 <option value="Kakinada Deepwater Port" ${row.portName === 'Kakinada Deepwater Port' ? 'selected' : ''}>Kakinada Deepwater Port</option>
@@ -11238,7 +11265,7 @@ export const PreprocessingView = {
             <!-- 3. MODE OF IMPORT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MODE OF IMPORT <span class="text-[#DE350B]">*</span></label>
-              <select id="ecpo-mode" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecpo-mode" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Sea Freight (20FT FCL)" ${row.modeOfImport === 'Sea Freight (20FT FCL)' ? 'selected' : ''}>Sea Freight (20FT FCL)</option>
                 <option value="Sea Freight (LCL)" ${row.modeOfImport === 'Sea Freight (LCL)' ? 'selected' : ''}>Sea Freight (LCL)</option>
                 <option value="Coastal Shipping" ${row.modeOfImport === 'Coastal Shipping' ? 'selected' : ''}>Coastal Shipping</option>
@@ -11249,14 +11276,14 @@ export const PreprocessingView = {
             <!-- 4. PO NO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ecpo-po-no" value="${row.poNo || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ecpo-po-no" value="${row.poNo || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. PO DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ecpo-po-date" value="${row.poDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ecpo-po-date" value="${row.poDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11264,7 +11291,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ETA DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ecpo-eta" value="${row.etaDate && row.etaDate !== '-' ? row.etaDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ecpo-eta" value="${row.etaDate && row.etaDate !== '-' ? row.etaDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11272,16 +11299,15 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ETD DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ecpo-etd" value="${row.etdDate && row.etdDate !== '-' ? row.etdDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ecpo-etd" value="${row.etdDate && row.etdDate !== '-' ? row.etdDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 8. REMARKS -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-              <input type="text" id="ecpo-remarks" value="${row.remarks && row.remarks !== '-' ? row.remarks : ''}" placeholder="Enter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ecpo-remarks" value="${row.remarks && row.remarks !== '-' ? row.remarks : ''}" placeholder="Enter remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -11511,7 +11537,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select id="rch-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="rch-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -11523,7 +11549,7 @@ export const PreprocessingView = {
             <!-- 2. STATUS -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label>
-              <select id="rch-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="rch-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Statuses</option>
                 <option value="CLEARED">CLEARED</option>
                 <option value="RECEIVED">RECEIVED</option>
@@ -11534,7 +11560,7 @@ export const PreprocessingView = {
             <!-- 3. YEAR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="rch-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="rch-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2026" selected>2026</option>
                 <option value="2025">2025</option>
@@ -11755,7 +11781,7 @@ export const PreprocessingView = {
             <!-- 1. PROCESSING PLANT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PROCESSING PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="nrcv-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="nrcv-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Processing Plant --</option>
                 <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -11767,7 +11793,7 @@ export const PreprocessingView = {
             <!-- 2. PONO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PONO <span class="text-[#DE350B]">*</span></label>
-              <select id="nrcv-po-no" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]">
+              <select id="nrcv-po-no" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select PO NO --</option>
                 <option value="PO-CHM-2026-081" selected>PO-CHM-2026-081</option>
                 <option value="PO-CHM-2026-082">PO-CHM-2026-082</option>
@@ -11780,7 +11806,7 @@ export const PreprocessingView = {
             <!-- 3. CHEMICAL * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL <span class="text-[#DE350B]">*</span></label>
-              <select id="nrcv-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="nrcv-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Chemical --</option>
                 <option value="Sodium Tripolyphosphate (STPP)" selected>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -11793,38 +11819,38 @@ export const PreprocessingView = {
             <!-- 4. BL NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BL NO</label>
-              <input type="text" id="nrcv-bl-no" placeholder="e.g. MSCU-BL-981244" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="nrcv-bl-no" placeholder="e.g. MSCU-BL-981244" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. CONTAINER NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CONTAINER NO</label>
-              <input type="text" id="nrcv-container-no" placeholder="e.g. MSCU-7489201" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#0284C7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="nrcv-container-no" placeholder="e.g. MSCU-7489201" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#0284C7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. RECEIVED BAGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVED BAGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="nrcv-rcv-bags" value="200" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="nrcv-rcv-bags" value="200" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 7. RECEIVED QTY IN KGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVED QTY IN KGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="nrcv-rcv-qty" value="5000" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="nrcv-rcv-qty" value="5000" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. BILL OF ENTRY NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL OF ENTRY NO</label>
-              <input type="text" id="nrcv-boe-no" placeholder="e.g. BOE-VPT-2026-8819" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="nrcv-boe-no" placeholder="e.g. BOE-VPT-2026-8819" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 9. BILL OF ENTRY DATE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL OF ENTRY DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="nrcv-boe-date" value="2026-10-04" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="nrcv-boe-date" value="2026-10-04" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11832,10 +11858,9 @@ export const PreprocessingView = {
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CLEARED DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="nrcv-cleared-date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="nrcv-cleared-date" value="2026-10-06" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -11928,7 +11953,7 @@ export const PreprocessingView = {
             <!-- 1. PROCESSING PLANT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PROCESSING PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="ercv-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ercv-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-5 (JPT)" ${row.processingPlant === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)" ${row.processingPlant === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)" ${row.processingPlant === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -11939,13 +11964,13 @@ export const PreprocessingView = {
             <!-- 2. PONO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PONO <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ercv-po-no" value="${row.poNo || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ercv-po-no" value="${row.poNo || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 3. CHEMICAL * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL <span class="text-[#DE350B]">*</span></label>
-              <select id="ercv-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ercv-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Sodium Tripolyphosphate (STPP)" ${row.chemical === 'Sodium Tripolyphosphate (STPP)' ? 'selected' : ''}>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)" ${row.chemical === 'Sodium Metabisulphite (SMS)' ? 'selected' : ''}>Sodium Metabisulphite (SMS)</option>
                 <option value="Food-Grade Chlorine Powder" ${row.chemical === 'Food-Grade Chlorine Powder' ? 'selected' : ''}>Food-Grade Chlorine Powder</option>
@@ -11957,38 +11982,38 @@ export const PreprocessingView = {
             <!-- 4. BL NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BL NO</label>
-              <input type="text" id="ercv-bl-no" value="${row.blNo && row.blNo !== '—' ? row.blNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ercv-bl-no" value="${row.blNo && row.blNo !== '—' ? row.blNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. CONTAINER NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CONTAINER NO</label>
-              <input type="text" id="ercv-container-no" value="${row.containerNo && row.containerNo !== '—' ? row.containerNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#0284C7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ercv-container-no" value="${row.containerNo && row.containerNo !== '—' ? row.containerNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#0284C7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. RECEIVED BAGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVED BAGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ercv-rcv-bags" value="${row.receivedBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ercv-rcv-bags" value="${row.receivedBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 7. RECEIVED QTY IN KGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RECEIVED QTY IN KGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ercv-rcv-qty" value="${row.receivedQuantity || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ercv-rcv-qty" value="${row.receivedQuantity || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 8. BILL OF ENTRY NO -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL OF ENTRY NO</label>
-              <input type="text" id="ercv-boe-no" value="${row.billOfEntryNo && row.billOfEntryNo !== '—' ? row.billOfEntryNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ercv-boe-no" value="${row.billOfEntryNo && row.billOfEntryNo !== '—' ? row.billOfEntryNo : ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 9. BILL OF ENTRY DATE -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL OF ENTRY DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ercv-boe-date" value="${row.billOfEntryDate && row.billOfEntryDate !== '—' ? row.billOfEntryDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ercv-boe-date" value="${row.billOfEntryDate && row.billOfEntryDate !== '—' ? row.billOfEntryDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -11996,10 +12021,9 @@ export const PreprocessingView = {
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CLEARED DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ercv-cleared-date" value="${row.clearedDate && row.clearedDate !== '—' ? row.clearedDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ercv-cleared-date" value="${row.clearedDate && row.clearedDate !== '—' ? row.clearedDate : ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -12216,7 +12240,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select id="csm-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="csm-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -12228,7 +12252,7 @@ export const PreprocessingView = {
             <!-- 2. CHEMICAL -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL</label>
-              <select id="csm-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="csm-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Chemicals</option>
                 <option value="Sodium Tripolyphosphate (STPP)">Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -12242,7 +12266,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="csm-filter-from-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="csm-filter-from-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -12250,7 +12274,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="csm-filter-to-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="csm-filter-to-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -12429,7 +12453,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT NAME <span class="text-[#DE350B]">*</span></label>
-              <select id="ncsm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncsm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Plant --</option>
                 <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -12441,7 +12465,7 @@ export const PreprocessingView = {
             <!-- 2. USAGE TYPE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">USAGE TYPE <span class="text-[#DE350B]">*</span></label>
-              <select id="ncsm-usage-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncsm-usage-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Moisture Retention Soaking" selected>Moisture Retention Soaking</option>
                 <option value="Freshness Dip Treatment">Freshness Dip Treatment</option>
                 <option value="Sanitation & Disinfection">Sanitation & Disinfection</option>
@@ -12454,7 +12478,7 @@ export const PreprocessingView = {
             <!-- 3. CHEMICAL NAME * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL NAME <span class="text-[#DE350B]">*</span></label>
-              <select id="ncsm-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncsm-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Chemical --</option>
                 <option value="Sodium Tripolyphosphate (STPP)" selected>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -12467,29 +12491,28 @@ export const PreprocessingView = {
             <!-- 4. BAGS QUANTITY * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BAGS QUANTITY <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ncsm-bags" value="2" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ncsm-bags" value="2" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. QUANTITY IN KGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">QUANTITY IN KGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ncsm-qty" value="50" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ncsm-qty" value="50" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ncsm-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ncsm-date" value="2026-10-07" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 7. SEND TO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEND TO <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ncsm-send-to" value="Soaking Tank Bay #2" placeholder="Destination / Line / Station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ncsm-send-to" value="Soaking Tank Bay #2" placeholder="Destination / Line / Station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -12582,7 +12605,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT NAME <span class="text-[#DE350B]">*</span></label>
-              <select id="ecsm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecsm-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="DFL UNIT-5 (JPT)" ${row.plantName === 'DFL UNIT-5 (JPT)' ? 'selected' : ''}>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)" ${row.plantName === 'DFL UNIT-3 (PSP)' ? 'selected' : ''}>DFL UNIT-3 (PSP)</option>
                 <option value="DFL UNIT-4 (PND)" ${row.plantName === 'DFL UNIT-4 (PND)' ? 'selected' : ''}>DFL UNIT-4 (PND)</option>
@@ -12593,7 +12616,7 @@ export const PreprocessingView = {
             <!-- 2. USAGE TYPE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">USAGE TYPE <span class="text-[#DE350B]">*</span></label>
-              <select id="ecsm-usage-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecsm-usage-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Moisture Retention Soaking" ${row.usageType === 'Moisture Retention Soaking' ? 'selected' : ''}>Moisture Retention Soaking</option>
                 <option value="Freshness Dip Treatment" ${row.usageType === 'Freshness Dip Treatment' ? 'selected' : ''}>Freshness Dip Treatment</option>
                 <option value="Sanitation & Disinfection" ${row.usageType === 'Sanitation & Disinfection' ? 'selected' : ''}>Sanitation & Disinfection</option>
@@ -12606,7 +12629,7 @@ export const PreprocessingView = {
             <!-- 3. CHEMICAL NAME * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL NAME <span class="text-[#DE350B]">*</span></label>
-              <select id="ecsm-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ecsm-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="Sodium Tripolyphosphate (STPP)" ${row.chemicalName === 'Sodium Tripolyphosphate (STPP)' ? 'selected' : ''}>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)" ${row.chemicalName === 'Sodium Metabisulphite (SMS)' ? 'selected' : ''}>Sodium Metabisulphite (SMS)</option>
                 <option value="Food-Grade Chlorine Powder" ${row.chemicalName === 'Food-Grade Chlorine Powder' ? 'selected' : ''}>Food-Grade Chlorine Powder</option>
@@ -12618,29 +12641,28 @@ export const PreprocessingView = {
             <!-- 4. BAGS QUANTITY * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BAGS QUANTITY <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ecsm-bags" value="${row.consumedBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ecsm-bags" value="${row.consumedBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. QUANTITY IN KGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">QUANTITY IN KGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ecsm-qty" value="${row.consumedQuantity || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ecsm-qty" value="${row.consumedQuantity || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ecsm-date" value="${row.entryDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ecsm-date" value="${row.entryDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 7. SEND TO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SEND TO <span class="text-[#DE350B]">*</span></label>
-              <input type="text" id="ecsm-send-to" value="${row.transferName || ''}" placeholder="Destination / Line / Station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ecsm-send-to" value="${row.transferName || ''}" placeholder="Destination / Line / Station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#00A4B7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -12818,7 +12840,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select id="crr-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="crr-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -12830,7 +12852,7 @@ export const PreprocessingView = {
             <!-- 2. YEAR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="crr-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="crr-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2026" selected>2026</option>
                 <option value="2025">2025</option>
@@ -13005,7 +13027,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select id="cob-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cob-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -13017,7 +13039,7 @@ export const PreprocessingView = {
             <!-- 2. CHEMICAL -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL</label>
-              <select id="cob-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cob-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Chemicals</option>
                 <option value="Sodium Tripolyphosphate (STPP)">Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -13031,7 +13053,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="cob-filter-bill-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="cob-filter-bill-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -13161,7 +13183,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT <span class="text-[#DE350B]">*</span></label>
-              <select id="ncob-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncob-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Plant --</option>
                 <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -13174,14 +13196,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BILL DATE <span class="text-[#DE350B]">*</span></label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ncob-bill-date" value="2026-04-01" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="ncob-bill-date" value="2026-04-01" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 3. CHEMICAL * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL <span class="text-[#DE350B]">*</span></label>
-              <select id="ncob-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="ncob-chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="" disabled>-- Select Chemical --</option>
                 <option value="Sodium Tripolyphosphate (STPP)" selected>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -13194,21 +13216,20 @@ export const PreprocessingView = {
             <!-- 4. KGS PER BAG * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">KGS PER BAG <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ncob-kgs-per-bag" value="25" placeholder="25" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ncob-kgs-per-bag" value="25" placeholder="25" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. TOTAL BAGS * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TOTAL BAGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ncob-total-bags" value="50" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#0284C7] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ncob-total-bags" value="50" placeholder="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-bold text-[#0284C7] focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. TOTAL KGS * -->
             <div class="sm:col-span-2">
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TOTAL KGS <span class="text-[#DE350B]">*</span></label>
-              <input type="number" id="ncob-total-kgs" value="1250" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ncob-total-kgs" value="1250" placeholder="0.00" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-extrabold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -13327,7 +13348,7 @@ export const PreprocessingView = {
             <!-- 1. PLANT -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PLANT</label>
-              <select id="cbl-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cbl-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -13339,7 +13360,7 @@ export const PreprocessingView = {
             <!-- 2. CHEMICAL -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL</label>
-              <select id="cbl-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cbl-filter-chem" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Chemicals</option>
                 <option value="Sodium Tripolyphosphate (STPP)">Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
@@ -13353,7 +13374,7 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FROM DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="cbl-filter-from-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="cbl-filter-from-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
@@ -13361,14 +13382,14 @@ export const PreprocessingView = {
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TO DATE</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="cbl-filter-to-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+                <input type="date" id="cbl-filter-to-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
               </div>
             </div>
 
             <!-- 5. YEAR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="cbl-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cbl-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2026" selected>2026</option>
                 <option value="2025">2025</option>
@@ -13379,7 +13400,7 @@ export const PreprocessingView = {
             <!-- 6. SELECT MONTH -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT MONTH</label>
-              <select id="cbl-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cbl-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL" selected>All Months</option>
                 <option value="01">January</option>
                 <option value="02">February</option>
@@ -13630,7 +13651,7 @@ export const PreprocessingView = {
             <!-- 1. SUPPLIER -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SUPPLIER</label>
-              <select id="cpay-filter-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cpay-filter-supplier" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Suppliers</option>
                 <option value="Penta Chemicals Corp">Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies">Godavari BioTech Supplies</option>
@@ -13643,7 +13664,7 @@ export const PreprocessingView = {
             <!-- 2. YEAR -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="cpay-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="cpay-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2026" selected>2026</option>
                 <option value="2025">2025</option>
@@ -13856,13 +13877,13 @@ export const PreprocessingView = {
             <!-- 1. PONO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PONO *</label>
-              <input type="text" id="rcp-po-no" placeholder="e.g. PO-CHM-2026-006" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="rcp-po-no" placeholder="e.g. PO-CHM-2026-006" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 2. CHEMICAL NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">CHEMICAL NAME *</label>
-              <select id="rcp-chemical-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-medium text-[#172B4D]">
+              <select id="rcp-chemical-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-medium text-[#172B4D]">
                 <option value="Sodium Tripolyphosphate (STPP)">Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)">Sodium Metabisulphite (SMS)</option>
                 <option value="Food-Grade Chlorine Powder">Food-Grade Chlorine Powder</option>
@@ -13874,7 +13895,7 @@ export const PreprocessingView = {
             <!-- 3. PARTY NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PARTY NAME *</label>
-              <select id="rcp-party-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-medium text-[#172B4D]">
+              <select id="rcp-party-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-medium text-[#172B4D]">
                 <option value="Penta Chemicals Corp">Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies">Godavari BioTech Supplies</option>
                 <option value="Delta Water Technologies">Delta Water Technologies</option>
@@ -13886,33 +13907,33 @@ export const PreprocessingView = {
             <!-- 4. RECIEVED QUANTITY * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">RECIEVED QUANTITY *</label>
-              <input type="number" id="rcp-qty-kg" placeholder="e.g. 2500" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="rcp-qty-kg" placeholder="e.g. 2500" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. AMOUNT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">AMOUNT *</label>
-              <input type="number" id="rcp-amount" placeholder="e.g. 250000" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="rcp-amount" placeholder="e.g. 250000" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. BANK REFERENCE NO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">BANK REFERENCE NO *</label>
-              <input type="text" id="rcp-bank-ref" placeholder="e.g. UTR-HDFC-261026019" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="rcp-bank-ref" placeholder="e.g. UTR-HDFC-261026019" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 7. PAYMENT DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PAYMENT DATE *</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="rcp-payment-date" required value="${new Date().toISOString().split('T')[0]}" class="erp-date-input w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+                <input type="date" id="rcp-payment-date" required value="${new Date().toISOString().split('T')[0]}" class="erp-date-input w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
               </div>
             </div>
 
             <!-- 8. REMARKS -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">REMARKS</label>
-              <input type="text" id="rcp-remarks" placeholder="Optional payment remarks..." class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="rcp-remarks" placeholder="Optional payment remarks..." class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
           </div>
 
@@ -14000,13 +14021,13 @@ export const PreprocessingView = {
             <!-- 1. PONO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PONO *</label>
-              <input type="text" id="ecp-po-no" value="${row.poNo || ''}" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="ecp-po-no" value="${row.poNo || ''}" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 2. CHEMICAL NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">CHEMICAL NAME *</label>
-              <select id="ecp-chemical-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-medium text-[#172B4D]">
+              <select id="ecp-chemical-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-medium text-[#172B4D]">
                 <option value="Sodium Tripolyphosphate (STPP)" ${row.chemicalName === 'Sodium Tripolyphosphate (STPP)' ? 'selected' : ''}>Sodium Tripolyphosphate (STPP)</option>
                 <option value="Sodium Metabisulphite (SMS)" ${row.chemicalName === 'Sodium Metabisulphite (SMS)' ? 'selected' : ''}>Sodium Metabisulphite (SMS)</option>
                 <option value="Food-Grade Chlorine Powder" ${row.chemicalName === 'Food-Grade Chlorine Powder' ? 'selected' : ''}>Food-Grade Chlorine Powder</option>
@@ -14018,7 +14039,7 @@ export const PreprocessingView = {
             <!-- 3. PARTY NAME * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PARTY NAME *</label>
-              <select id="ecp-party-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-medium text-[#172B4D]">
+              <select id="ecp-party-name" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-medium text-[#172B4D]">
                 <option value="Penta Chemicals Corp" ${(row.partyName === 'Penta Chemicals Corp' || row.supplier === 'Penta Chemicals Corp') ? 'selected' : ''}>Penta Chemicals Corp</option>
                 <option value="Godavari BioTech Supplies" ${(row.partyName === 'Godavari BioTech Supplies' || row.supplier === 'Godavari BioTech Supplies') ? 'selected' : ''}>Godavari BioTech Supplies</option>
                 <option value="Delta Water Technologies" ${(row.partyName === 'Delta Water Technologies' || row.supplier === 'Delta Water Technologies') ? 'selected' : ''}>Delta Water Technologies</option>
@@ -14030,33 +14051,33 @@ export const PreprocessingView = {
             <!-- 4. RECIEVED QUANTITY * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">RECIEVED QUANTITY *</label>
-              <input type="number" id="ecp-qty-kg" value="${row.receivedQtyKg || 0}" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ecp-qty-kg" value="${row.receivedQtyKg || 0}" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 5. AMOUNT * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">AMOUNT *</label>
-              <input type="number" id="ecp-amount" value="${row.amount || 0}" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="number" id="ecp-amount" value="${row.amount || 0}" min="0" step="any" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- 6. BANK REFERENCE NO * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">BANK REFERENCE NO *</label>
-              <input type="text" id="ecp-bank-ref" value="${row.bankRefNo || row.transactionRef || ''}" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="ecp-bank-ref" value="${row.bankRefNo || row.transactionRef || ''}" required class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- 7. PAYMENT DATE * -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PAYMENT DATE *</label>
               <div class="erp-date-wrapper">
-                <input type="date" id="ecp-payment-date" required value="${row.paymentDate || ''}" class="erp-date-input w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+                <input type="date" id="ecp-payment-date" required value="${row.paymentDate || ''}" class="erp-date-input w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
               </div>
             </div>
 
             <!-- 8. REMARKS -->
             <div>
               <label class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">REMARKS</label>
-              <input type="text" id="ecp-remarks" value="${row.remarks !== '—' ? (row.remarks || '') : ''}" class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="ecp-remarks" value="${row.remarks !== '—' ? (row.remarks || '') : ''}" class="w-full text-xs px-3 py-2 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
           </div>
 

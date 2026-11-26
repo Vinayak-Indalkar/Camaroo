@@ -3951,3 +3951,47 @@ table.erp-table td span,
   color: #FFFFFF !important;
   border: none !important;
 }
+
+/* 10. Universal Modal Form Elements & Labels Standard */
+#erp-modal-root form label,
+#erp-modal-root .space-y-4 label,
+#erp-modal-root [role="dialog"] form label {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #5E6C84 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  margin-bottom: 4px !important;
+  display: block !important;
+}
+
+#erp-modal-root input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+#erp-modal-root select,
+#erp-modal-root textarea {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: #172B4D !important;
+  border-color: #DFE1E6 !important;
+}
+
+#erp-modal-root input:focus,
+#erp-modal-root select:focus,
+#erp-modal-root textarea:focus,
+#erp-modal-root input:focus-visible,
+#erp-modal-root select:focus-visible,
+#erp-modal-root textarea:focus-visible {
+  border-color: #00A4B7 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px #00A4B7 !important;
+}
+
+/* 11. Universal Modal Section Headers */
+#erp-modal-root .border-b.border-\[\#DFE1E6\] h4,
+#erp-modal-root .border-b.border-\[\#F1F5F9\] h4,
+#erp-modal-root h4.uppercase {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #172B4D !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}

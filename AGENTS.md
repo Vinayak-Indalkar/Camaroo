@@ -168,4 +168,10 @@ All screens, views, components, and user workflows MUST strictly conform to the 
 - **Admin Scope by Default**: All user requests, prompts, UI refinements, layout adjustments, menu alterations, and settings modifications apply strictly to the **Admin user (Devi Fisheries portal)**.
 - **Strict Super Admin Isolation**: DO NOT alter, override, or regress any Super Admin navigation, submenus, Customizer views (Forms, Fields Customizer, Query Editor), or Super Admin features (`SUPER_ADMIN_NAV_HIERARCHY`) unless the user explicitly and specifically instructs to modify "Super Admin". Super Admin must remain fully isolated and intact.
 
+---
+
+## 9. Deployment & Git Policy (Strict Local Dev Only)
+- **STRICT LOCAL DEV ONLY**: Under NO circumstances run `git commit`, `git push`, or deploy to Vercel unless the user explicitly and specifically asks to push or deploy.
+- Never proactively push code or trigger Vercel updates. All changes must remain strictly in the local environment until explicitly instructed otherwise.
+
 

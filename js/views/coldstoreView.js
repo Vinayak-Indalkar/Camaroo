@@ -2097,14 +2097,14 @@ export const ColdstoreView = {
           <div>
             <label for="dp-filter-start-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START DATE <span class="text-[#DE350B]">*</span></label>
             <div class="erp-date-wrapper">
-              <input type="date" id="dp-filter-start-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" value="2026-10-26" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="dp-filter-start-date" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" value="2026-10-26" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
           </div>
 
           <!-- 2. STOCK BELONGS TO -->
           <div>
             <label for="dp-filter-stock-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-            <select id="dp-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="dp-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Stock Belongs To</option>
               <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
               <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
@@ -2118,7 +2118,7 @@ export const ColdstoreView = {
           <!-- 3. PACKING TYPE -->
           <div>
             <label for="dp-filter-packing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-            <select id="dp-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="dp-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Packing Types</option>
               <option value="Master Cartons">Master Cartons</option>
               <option value="Dummy Cartons">Dummy Cartons</option>
@@ -2132,7 +2132,7 @@ export const ColdstoreView = {
           <!-- 4. GROUP -->
           <div>
             <label for="dp-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-            <select id="dp-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="dp-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Groups</option>
               <option value="Group A">Group A</option>
               <option value="Group B">Group B</option>
@@ -2144,7 +2144,7 @@ export const ColdstoreView = {
           <!-- 5. STATUS -->
           <div>
             <label for="dp-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label>
-            <select id="dp-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="dp-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Statuses</option>
               <option value="Stored in Coldstore">Stored in Coldstore</option>
               <option value="Under QC Hold">Under QC Hold</option>
@@ -2156,7 +2156,7 @@ export const ColdstoreView = {
           <!-- 6. DATE TYPE -->
           <div>
             <label for="dp-filter-date-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DATE TYPE</label>
-            <select id="dp-filter-date-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="dp-filter-date-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="Production Date" selected>Production Date</option>
               <option value="Coldstore Inward Date">Coldstore Inward Date</option>
               <option value="Freezing Date">Freezing Date</option>
@@ -2482,13 +2482,13 @@ export const ColdstoreView = {
             <!-- 1. STOCK OUT DATE * -->
             <div>
               <label for="dso-filter-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK OUT DATE <span class="text-red-500 font-black">*</span></label>
-              <input type="date" id="dso-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="date" id="dso-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 2. STOCK BELONGS TO -->
             <div>
               <label for="dso-filter-stock-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="dso-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dso-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Stock Belongs To</option>
                 <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
                 <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
@@ -2502,7 +2502,7 @@ export const ColdstoreView = {
             <!-- 3. PACKING TYPE -->
             <div>
               <label for="dso-filter-packing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-              <select id="dso-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dso-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Packing Types</option>
                 <option value="Master Cartons">Master Cartons</option>
                 <option value="Dummy Cartons">Dummy Cartons</option>
@@ -2516,7 +2516,7 @@ export const ColdstoreView = {
             <!-- 4. GROUP -->
             <div>
               <label for="dso-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="dso-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dso-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Groups</option>
                 <option value="Group A">Group A</option>
                 <option value="Group B">Group B</option>
@@ -2835,13 +2835,13 @@ export const ColdstoreView = {
             <!-- 1. PRODUCTION DATE -->
             <div>
               <label for="fz-filter-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-              <input type="date" id="fz-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="date" id="fz-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 2. PRODUCTION PLANT -->
             <div>
               <label for="fz-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="fz-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -2854,7 +2854,7 @@ export const ColdstoreView = {
             <!-- 3. STOCK BELONGS TO -->
             <div>
               <label for="fz-filter-stock-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="fz-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Stock Belongs To</option>
                 <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
                 <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
@@ -2868,7 +2868,7 @@ export const ColdstoreView = {
             <!-- 4. GROUP -->
             <div>
               <label for="fz-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="fz-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Groups</option>
                 <option value="Group A">Group A</option>
                 <option value="Group B">Group B</option>
@@ -2880,7 +2880,7 @@ export const ColdstoreView = {
             <!-- 5. FREEZING TYPE -->
             <div>
               <label for="fz-filter-freezing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="fz-filter-freezing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-freezing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Freezing Types</option>
                 <option value="IQF Tunnel">IQF Tunnel</option>
                 <option value="Contact Plate Freezer">Contact Plate Freezer</option>
@@ -2892,7 +2892,7 @@ export const ColdstoreView = {
             <!-- 6. PACKING TYPE -->
             <div>
               <label for="fz-filter-packing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-              <select id="fz-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Packing Types</option>
                 <option value="Master Cartons">Master Cartons</option>
                 <option value="Dummy Cartons">Dummy Cartons</option>
@@ -2906,7 +2906,7 @@ export const ColdstoreView = {
             <!-- 7. SHIFT -->
             <div>
               <label for="fz-filter-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="fz-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="fz-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -3276,13 +3276,13 @@ export const ColdstoreView = {
             <!-- 1. PRODUCTION DATE -->
             <div>
               <label for="cs-inward-filter-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-              <input type="date" id="cs-inward-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="date" id="cs-inward-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 2. PRODUCTION PLANT -->
             <div>
               <label for="cs-inward-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="cs-inward-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cs-inward-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -3294,13 +3294,13 @@ export const ColdstoreView = {
             <!-- 3. BATCH CODES / PO NO -->
             <div>
               <label for="cs-inward-filter-batch" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BATCH CODE / PO NO</label>
-              <input type="text" id="cs-inward-filter-batch" placeholder="e.g. BCH-2026-901 or PO" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="text" id="cs-inward-filter-batch" placeholder="e.g. BCH-2026-901 or PO" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 4. COLD STORES -->
             <div>
               <label for="cs-inward-filter-chamber" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="cs-inward-filter-chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cs-inward-filter-chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Cold Stores</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -3311,7 +3311,7 @@ export const ColdstoreView = {
             <!-- 5. GROUP -->
             <div>
               <label for="cs-inward-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="cs-inward-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cs-inward-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Groups</option>
                 <option value="Group A">Group A</option>
                 <option value="Group B">Group B</option>
@@ -3323,7 +3323,7 @@ export const ColdstoreView = {
             <!-- 6. STOCK BELONGS TO -->
             <div>
               <label for="cs-inward-filter-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="cs-inward-filter-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cs-inward-filter-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Stock Belongs To</option>
                 <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
                 <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
@@ -3337,7 +3337,7 @@ export const ColdstoreView = {
             <!-- 7. VARIETY -->
             <div>
               <label for="cs-inward-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="cs-inward-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="cs-inward-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">All Varieties</option>
                 <option value="Vannamei (White Shrimp)">Vannamei (White Shrimp)</option>
                 <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
@@ -3706,7 +3706,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="so-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="so-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Cold Store</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -3718,7 +3718,7 @@ export const ColdstoreView = {
             <!-- 2. BLOCKS -->
             <div>
               <label for="so-filter-blocks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BLOCKS</label>
-              <select id="so-filter-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Block</option>
                 <option value="Block A">Block A</option>
                 <option value="Block B">Block B</option>
@@ -3730,13 +3730,13 @@ export const ColdstoreView = {
             <!-- 3. PO NUMBER -->
             <div>
               <label for="so-filter-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER</label>
-              <input type="text" id="so-filter-pono" placeholder="Search PO Number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono text-[#172B4D]">
+              <input type="text" id="so-filter-pono" placeholder="Search PO Number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono text-[#172B4D]">
             </div>
 
             <!-- 4. PRODUCT * -->
             <div>
               <label for="so-filter-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="so-filter-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Product</option>
                 <option value="Vannamei PD IQF">Vannamei PD IQF</option>
                 <option value="Black Tiger Block Frozen">Black Tiger Block Frozen</option>
@@ -3752,7 +3752,7 @@ export const ColdstoreView = {
             <!-- 5. GRADE -->
             <div>
               <label for="so-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="so-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Grade</option>
                 <option value="16/20">16/20</option>
                 <option value="21/25">21/25</option>
@@ -3766,7 +3766,7 @@ export const ColdstoreView = {
             <!-- 6. VARIETY -->
             <div>
               <label for="so-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="so-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Variety</option>
                 <option value="Vannamei (White Shrimp)">Vannamei (White Shrimp)</option>
                 <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
@@ -3778,7 +3778,7 @@ export const ColdstoreView = {
             <!-- 7. PACKING STYLE -->
             <div>
               <label for="so-filter-packingstyle" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-              <select id="so-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Packing Style</option>
                 <option value="10x1kg Net">10x1kg Net</option>
                 <option value="6x2kg Block">6x2kg Block</option>
@@ -3790,7 +3790,7 @@ export const ColdstoreView = {
             <!-- 8. PACKING TYPE -->
             <div>
               <label for="so-filter-packingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-              <select id="so-filter-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Packing Type</option>
                 <option value="Master Cartons">Master Cartons</option>
                 <option value="6x2kg Block">6x2kg Block</option>
@@ -3803,7 +3803,7 @@ export const ColdstoreView = {
             <!-- 9. SPECIES -->
             <div>
               <label for="so-filter-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select id="so-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Species</option>
                 <option value="Litopenaeus Vannamei">Litopenaeus Vannamei</option>
                 <option value="Penaeus Monodon">Penaeus Monodon</option>
@@ -3814,7 +3814,7 @@ export const ColdstoreView = {
             <!-- 10. SOAKING -->
             <div>
               <label for="so-filter-soaking" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING</label>
-              <select id="so-filter-soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Soaking</option>
                 <option value="Yes (Non-Phosphate)">Yes (Non-Phosphate)</option>
                 <option value="No (Unsoaked)">No (Unsoaked)</option>
@@ -3825,7 +3825,7 @@ export const ColdstoreView = {
             <!-- 11. FREEZING TYPE -->
             <div>
               <label for="so-filter-freezingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="so-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Freezing Type</option>
                 <option value="IQF Tunnel">IQF Tunnel</option>
                 <option value="Contact Plate Freezer">Contact Plate Freezer</option>
@@ -3837,7 +3837,7 @@ export const ColdstoreView = {
             <!-- 12. TYPE OF PRODUCT -->
             <div>
               <label for="so-filter-typeofproduct" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF PRODUCT</label>
-              <select id="so-filter-typeofproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-typeofproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Type</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -3849,7 +3849,7 @@ export const ColdstoreView = {
             <!-- 13. ABSTATUS -->
             <div>
               <label for="so-filter-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ABSTATUS</label>
-              <select id="so-filter-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select AB Status</option>
                 <option value="PASSED (AB Negative)">PASSED (AB Negative)</option>
                 <option value="UNDER TEST">UNDER TEST</option>
@@ -3860,7 +3860,7 @@ export const ColdstoreView = {
             <!-- 14. PRODUCT CATEGORY -->
             <div>
               <label for="so-filter-productcategory" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="so-filter-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="so-filter-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Category</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -4146,19 +4146,19 @@ export const ColdstoreView = {
           <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 bg-[#F8FAFC] p-3 rounded-lg border border-[#DFE1E6]">
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">DISPATCH DATE <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="date" name="dispatchDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+              <input type="date" name="dispatchDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">OUT STOCK MCS <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="number" name="outMcs" value="${Math.min(50, row.mcs)}" min="1" max="${row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#DE350B]" required>
+              <input type="number" name="outMcs" value="${Math.min(50, row.mcs)}" min="1" max="${row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#DE350B]" required>
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">LOOSE BAGS</label>
-              <input type="number" name="outLooseBags" value="${Math.min(0, row.looseBags)}" min="0" max="${row.looseBags}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+              <input type="number" name="outLooseBags" value="${Math.min(0, row.looseBags)}" min="0" max="${row.looseBags}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">DISPATCH REASON <span class="text-[#DE350B] font-bold">*</span></label>
-              <select name="reason" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select name="reason" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="Export Dispatch" selected>Export Dispatch</option>
                 <option value="Factory Processing">Factory Processing</option>
                 <option value="Internal Transfer (IBT)">Internal Transfer (IBT)</option>
@@ -4171,21 +4171,21 @@ export const ColdstoreView = {
           <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 bg-white p-3 rounded-lg border border-[#DFE1E6]">
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">VEHICLE / CONTAINER NO</label>
-              <input type="text" name="vehicleNo" value="AP-39-TX-8821" placeholder="e.g. AP-39-TX-8821" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+              <input type="text" name="vehicleNo" value="AP-39-TX-8821" placeholder="e.g. AP-39-TX-8821" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">DESTINATION / CONSIGNEE</label>
-              <input type="text" name="destination" value="Visakhapatnam Port Container Terminal" placeholder="Destination point" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] text-[#172B4D]">
+              <input type="text" name="destination" value="Visakhapatnam Port Container Terminal" placeholder="Destination point" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] text-[#172B4D]">
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">AUTHORIZED BY</label>
-              <input type="text" name="authorizedBy" value="Anita P. Rao" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="text" name="authorizedBy" value="Anita P. Rao" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
           </div>
 
           <div>
             <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">REMARKS</label>
-            <input type="text" name="remarks" placeholder="Enter dispatch notes, seal numbers or shipment tracking..." value="Out stock dispatch verified with warehouse supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] text-[#172B4D]">
+            <input type="text" name="remarks" placeholder="Enter dispatch notes, seal numbers or shipment tracking..." value="Out stock dispatch verified with warehouse supervisor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] text-[#172B4D]">
           </div>
         </form>
       `,
@@ -4243,7 +4243,7 @@ export const ColdstoreView = {
               <div>
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.abStatus && row.abStatus.includes('PASS') ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#FFF0B3] text-[#172B4D]'}">${row.abStatus}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Product Specifications -->
@@ -4358,7 +4358,7 @@ export const ColdstoreView = {
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">PALLET TYPE <span class="text-red-500 font-black">*</span></label>
-              <select name="palletType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold" required>
+              <select name="palletType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold" required>
                 <option value="Standard Wooden Euro (1200x800)" selected>Standard Wooden Euro (1200x800)</option>
                 <option value="Heavy-Duty Plastic Food Grade">Heavy-Duty Plastic Food Grade</option>
                 <option value="Aluminum Blast Vault Skid">Aluminum Blast Vault Skid</option>
@@ -4366,18 +4366,18 @@ export const ColdstoreView = {
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">MCS TO LOAD <span class="text-red-500 font-black">*</span></label>
-              <input type="number" name="palletMcs" value="${Math.min(48, row.balanceMcs || row.mcs)}" min="1" max="${row.balanceMcs || row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold" required>
+              <input type="number" name="palletMcs" value="${Math.min(48, row.balanceMcs || row.mcs)}" min="1" max="${row.balanceMcs || row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold" required>
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">LOOSE BAGS</label>
-              <input type="number" name="palletLooseBags" value="${row.looseBags || 0}" min="0" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold">
+              <input type="number" name="palletLooseBags" value="${row.looseBags || 0}" min="0" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold">
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-white p-3 rounded-lg border border-[#DFE1E6]">
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">TARGET COLD STORE <span class="text-red-500 font-black">*</span></label>
-              <select name="coldStore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold" required>
+              <select name="coldStore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold" required>
                 <option value="Chamber #1 (IQF)" ${row.coldStores === 'Chamber #1 (IQF)' ? 'selected' : ''}>Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)" ${row.coldStores === 'Chamber #2 (Block)' ? 'selected' : ''}>Chamber #2 (Block)</option>
                 <option value="Vault #3 Staging" ${row.coldStores === 'Vault #3 Staging' ? 'selected' : ''}>Vault #3 Staging</option>
@@ -4385,9 +4385,8 @@ export const ColdstoreView = {
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">OPERATOR NOTES</label>
-              <input type="text" name="notes" placeholder="e.g. Shrink-wrapped, corner protectors added" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <input type="text" name="notes" placeholder="e.g. Shrink-wrapped, corner protectors added" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -4444,7 +4443,7 @@ export const ColdstoreView = {
           <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 bg-[#F8FAFC] p-3 rounded-lg border border-[#DFE1E6]">
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">COLD STORE CHAMBER <span class="text-[#DE350B] font-bold">*</span></label>
-              <select name="chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold" required>
+              <select name="chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold" required>
                 <option value="Chamber #1 (IQF)" ${row.coldStores === 'Chamber #1 (IQF)' ? 'selected' : ''}>Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)" ${row.coldStores === 'Chamber #2 (Block)' ? 'selected' : ''}>Chamber #2 (Block)</option>
                 <option value="Vault #3 Staging" ${row.coldStores === 'Vault #3 Staging' ? 'selected' : ''}>Vault #3 Staging</option>
@@ -4452,21 +4451,20 @@ export const ColdstoreView = {
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">RACK AISLE &amp; BAY <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="text" name="rack" value="${row.rack || 'RACK-A1-T1'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold" required>
+              <input type="text" name="rack" value="${row.rack || 'RACK-A1-T1'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold" required>
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">FORKLIFT OPERATOR</label>
-              <input type="text" name="operator" value="V. Satish" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold">
+              <input type="text" name="operator" value="V. Satish" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold">
             </div>
             <div>
               <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">PLACEMENT STATUS</label>
-              <select name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold">
+              <select name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold">
                 <option value="Placed in Store" selected>Placed in Store</option>
                 <option value="Staged for Stuffing">Staged for Stuffing</option>
                 <option value="Quarantine Hold">Quarantine Hold</option>
               </select>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -4581,11 +4579,15 @@ export const ColdstoreView = {
       title: 'Add Stock (Coldstore Inward)',
       size: 'xl',
       content: `
-        <form id="form-add-stock" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-add-stock" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Coldstore Inward Stock Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <!-- 1. PRODUCTION PLANT * -->
           <div>
             <label for="cs-add-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
               <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
               <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -4597,25 +4599,25 @@ export const ColdstoreView = {
           <!-- 2. PRODUCTION DATE * -->
           <div>
             <label for="cs-add-pdate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B] font-bold">*</span></label>
-            <input type="date" id="cs-add-pdate" name="productionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+            <input type="date" id="cs-add-pdate" name="productionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
           </div>
 
           <!-- 3. BATCH CODES * -->
           <div>
             <label for="cs-add-batch" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BATCH CODES <span class="text-[#DE350B] font-bold">*</span></label>
-            <input type="text" id="cs-add-batch" name="batchCodes" value="${generatedBatchCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#0284C7]" required>
+            <input type="text" id="cs-add-batch" name="batchCodes" value="${generatedBatchCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#0284C7]" required>
           </div>
 
           <!-- 4. TRANSACTION DATE * -->
           <div>
             <label for="cs-add-tdate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSACTION DATE <span class="text-[#DE350B] font-bold">*</span></label>
-            <input type="date" id="cs-add-tdate" name="transactionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+            <input type="date" id="cs-add-tdate" name="transactionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
           </div>
 
           <!-- 5. GROUP * -->
           <div>
             <label for="cs-add-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Group A" selected>Group A</option>
               <option value="Group B">Group B</option>
               <option value="Group C">Group C</option>
@@ -4626,7 +4628,7 @@ export const ColdstoreView = {
           <!-- 6. STOCK BELONGS TO * -->
           <div>
             <label for="cs-add-stockbelongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-stockbelongs" name="stockBelongsTo" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-stockbelongs" name="stockBelongsTo" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Devi Fisheries Ltd (DFL)" selected>Devi Fisheries Ltd (DFL)</option>
               <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
               <option value="DFL Unit-4 (PND)">DFL Unit-4 (PND)</option>
@@ -4639,7 +4641,7 @@ export const ColdstoreView = {
           <!-- 7. SHIFT -->
           <div>
             <label for="cs-add-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-            <select id="cs-add-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-add-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -4649,13 +4651,13 @@ export const ColdstoreView = {
           <!-- 8. PO NO -->
           <div>
             <label for="cs-add-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO</label>
-            <input type="text" id="cs-add-pono" name="poNo" value="PO-2026-4445" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+            <input type="text" id="cs-add-pono" name="poNo" value="PO-2026-4445" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
           </div>
 
           <!-- 9. VARIETY * -->
           <div>
             <label for="cs-add-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Vannamei (White Shrimp)" selected>Vannamei (White Shrimp)</option>
               <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
               <option value="Scampi (Macrobrachium)">Scampi (Macrobrachium)</option>
@@ -4666,13 +4668,13 @@ export const ColdstoreView = {
           <!-- 10. PACKING STYLE -->
           <div>
             <label for="cs-add-pstyle" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-            <input type="text" id="cs-add-pstyle" name="packingStyle" value="10x1kg Net" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <input type="text" id="cs-add-pstyle" name="packingStyle" value="10x1kg Net" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
           </div>
 
           <!-- 11. GRADE -->
           <div>
             <label for="cs-add-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <select id="cs-add-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-add-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="16/20">16/20</option>
               <option value="21/25">21/25</option>
               <option value="26/30">26/30</option>
@@ -4686,7 +4688,7 @@ export const ColdstoreView = {
           <!-- 12. PACKING TYPE -->
           <div>
             <label for="cs-add-ptype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-            <select id="cs-add-ptype" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-add-ptype" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="Master Cartons" selected>Master Cartons</option>
               <option value="6x2kg Block">6x2kg Block</option>
               <option value="Dummy Cartons">Dummy Cartons</option>
@@ -4698,7 +4700,7 @@ export const ColdstoreView = {
           <!-- 13. FREEZING TYPE -->
           <div>
             <label for="cs-add-ftype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-            <select id="cs-add-ftype" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-add-ftype" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="IQF Tunnel" selected>IQF Tunnel</option>
               <option value="Contact Plate Freezer">Contact Plate Freezer</option>
               <option value="Blast Freezer">Blast Freezer</option>
@@ -4709,7 +4711,7 @@ export const ColdstoreView = {
           <!-- 14. SOAKING -->
           <div>
             <label for="cs-add-soaking" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING</label>
-            <select id="cs-add-soaking" name="soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-add-soaking" name="soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="Yes (Non-Phosphate)" selected>Yes (Non-Phosphate)</option>
               <option value="No (Unsoaked)">No (Unsoaked)</option>
               <option value="Yes (STPP Treated)">Yes (STPP Treated)</option>
@@ -4719,7 +4721,7 @@ export const ColdstoreView = {
           <!-- 15. PRODUCT CATEGORY * -->
           <div>
             <label for="cs-add-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Raw Frozen" selected>Raw Frozen</option>
               <option value="Cooked Frozen">Cooked Frozen</option>
               <option value="Blanched Frozen">Blanched Frozen</option>
@@ -4730,7 +4732,7 @@ export const ColdstoreView = {
           <!-- 16. ABSTATUS -->
           <div>
             <label for="cs-add-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ABSTATUS</label>
-            <select id="cs-add-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-bold text-[#006644]">
+            <select id="cs-add-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-bold text-[#006644]">
               <option value="PASSED (AB Negative)" selected>PASSED (AB Negative)</option>
               <option value="UNDER TEST">UNDER TEST</option>
               <option value="AWAITING LAB">AWAITING LAB</option>
@@ -4740,7 +4742,7 @@ export const ColdstoreView = {
           <!-- 17. COLD STORES * -->
           <div>
             <label for="cs-add-coldstores" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES <span class="text-[#DE350B] font-bold">*</span></label>
-            <select id="cs-add-coldstores" name="coldStores" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="cs-add-coldstores" name="coldStores" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Chamber #1 (IQF)" selected>Chamber #1 (IQF)</option>
               <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
               <option value="Vault #3 Staging">Vault #3 Staging</option>
@@ -4751,31 +4753,32 @@ export const ColdstoreView = {
           <!-- 18. MCS * -->
           <div>
             <label for="cs-add-mcs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MCS <span class="text-[#DE350B] font-bold">*</span></label>
-            <input type="number" id="cs-add-mcs" name="mcs" value="150" min="1" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#00875A]" required>
+            <input type="number" id="cs-add-mcs" name="mcs" value="150" min="1" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#00875A]" required>
           </div>
 
           <!-- 19. LOOSE BAGS * -->
           <div>
             <label for="cs-add-loosebags" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOOSE BAGS <span class="text-[#DE350B] font-bold">*</span></label>
-            <input type="number" id="cs-add-loosebags" name="looseBags" value="10" min="0" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#172B4D]" required>
+            <input type="number" id="cs-add-loosebags" name="looseBags" value="10" min="0" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#172B4D]" required>
           </div>
 
           <!-- 20. TOTAL WEIGHT (MCS :) -->
           <div>
             <label for="cs-add-totalwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TOTAL WEIGHT (MCS :)</label>
-            <input type="number" step="0.1" id="cs-add-totalwt" name="totalWeight" value="1500.0" min="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#172B4D]">
+            <input type="number" step="0.1" id="cs-add-totalwt" name="totalWeight" value="1500.0" min="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#172B4D]">
           </div>
 
           <!-- 21. BALANCE WEIGHT (MCS :, LOOSEBAGS :) -->
           <div>
             <label for="cs-add-balwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BALANCE WEIGHT (MCS :, LOOSEBAGS :)</label>
-            <input type="number" step="0.1" id="cs-add-balwt" name="balanceWeight" value="1500.0" min="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#0284C7]">
+            <input type="number" step="0.1" id="cs-add-balwt" name="balanceWeight" value="1500.0" min="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#0284C7]">
           </div>
 
           <!-- 22. REMARKS (Spans full width across cols) -->
           <div class="sm:col-span-2 md:col-span-3 lg:col-span-3">
             <label for="cs-add-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input type="text" id="cs-add-remarks" name="remarks" placeholder="Enter remarks or storage notes..." value="Coldstore intake verified, core temperature compliant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] text-[#172B4D]">
+            <input type="text" id="cs-add-remarks" name="remarks" placeholder="Enter remarks or storage notes..." value="Coldstore intake verified, core temperature compliant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] text-[#172B4D]">
+          </div>
           </div>
         </form>
       `,
@@ -4870,7 +4873,7 @@ export const ColdstoreView = {
               <div>
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.abStatus && row.abStatus.includes('PASS') ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#FFF0B3] text-[#172B4D]'}">${row.abStatus}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Production Identifiers -->
@@ -5018,7 +5021,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="ro-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="ro-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ro-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Cold Store</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -5030,7 +5033,7 @@ export const ColdstoreView = {
             <!-- 2. CONSIGNEE -->
             <div>
               <label for="ro-filter-consignee" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CONSIGNEE</label>
-              <select id="ro-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ro-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Consignee</option>
                 <option value="Pacific Imports LLC">Pacific Imports LLC</option>
                 <option value="Nippon Coldchain Corp">Nippon Coldchain Corp</option>
@@ -5045,7 +5048,7 @@ export const ColdstoreView = {
             <!-- 3. EXPORTERS -->
             <div>
               <label for="ro-filter-exporters" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">EXPORTERS</label>
-              <select id="ro-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ro-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Exporter</option>
                 <option value="Devi Fisheries Ltd">Devi Fisheries Ltd</option>
                 <option value="Devi Aqua Feeds">Devi Aqua Feeds</option>
@@ -5056,7 +5059,7 @@ export const ColdstoreView = {
             <!-- 4. PROCESSOR -->
             <div>
               <label for="ro-filter-processor" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PROCESSOR</label>
-              <select id="ro-filter-processor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ro-filter-processor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Processor</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -5068,7 +5071,7 @@ export const ColdstoreView = {
             <!-- 5. PRODUCT CATEGORY -->
             <div>
               <label for="ro-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="ro-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ro-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Product Category</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -5287,7 +5290,7 @@ export const ColdstoreView = {
               <div class="mt-0.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.masterStatus === 'Ready for Stuffing' ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#DEEBFF] text-[#0747A6]'}">${row.masterStatus}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Order & Invoice Identifiers (Data Table Columns) -->
@@ -5414,7 +5417,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="os-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="os-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Cold Store</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -5426,13 +5429,13 @@ export const ColdstoreView = {
             <!-- 2. PO NO -->
             <div>
               <label for="os-filter-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO</label>
-              <input type="text" id="os-filter-pono" placeholder="Filter by PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+              <input type="text" id="os-filter-pono" placeholder="Filter by PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
             </div>
 
             <!-- 3. CONSIGNEE -->
             <div>
               <label for="os-filter-consignee" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CONSIGNEE</label>
-              <select id="os-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Consignee</option>
                 <option value="Pacific Imports LLC">Pacific Imports LLC</option>
                 <option value="Nippon Coldchain Corp">Nippon Coldchain Corp</option>
@@ -5447,7 +5450,7 @@ export const ColdstoreView = {
             <!-- 4. FREEZING TYPE -->
             <div>
               <label for="os-filter-freezingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="os-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Freezing Type</option>
                 <option value="IQF Tunnel">IQF Tunnel</option>
                 <option value="Contact Plate Freezer">Contact Plate Freezer</option>
@@ -5459,7 +5462,7 @@ export const ColdstoreView = {
             <!-- 5. SOAKING -->
             <div>
               <label for="os-filter-soaking" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING</label>
-              <select id="os-filter-soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Soaking</option>
                 <option value="Yes (Non-Phosphate)">Yes (Non-Phosphate)</option>
                 <option value="No (Unsoaked)">No (Unsoaked)</option>
@@ -5470,7 +5473,7 @@ export const ColdstoreView = {
             <!-- 6. VARIETY -->
             <div>
               <label for="os-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="os-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Variety</option>
                 <option value="Vannamei (White Shrimp)">Vannamei (White Shrimp)</option>
                 <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
@@ -5482,7 +5485,7 @@ export const ColdstoreView = {
             <!-- 7. GRADE -->
             <div>
               <label for="os-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="os-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Grade</option>
                 <option value="16/20">16/20</option>
                 <option value="21/25">21/25</option>
@@ -5496,7 +5499,7 @@ export const ColdstoreView = {
             <!-- 8. PACKING STYLE -->
             <div>
               <label for="os-filter-packingstyle" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-              <select id="os-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Packing Style</option>
                 <option value="10x1kg Net">10x1kg Net</option>
                 <option value="6x2kg Block">6x2kg Block</option>
@@ -5508,7 +5511,7 @@ export const ColdstoreView = {
             <!-- 9. EXPORTERS -->
             <div>
               <label for="os-filter-exporters" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">EXPORTERS</label>
-              <select id="os-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Exporter</option>
                 <option value="Devi Fisheries Ltd">Devi Fisheries Ltd</option>
                 <option value="Devi Aqua Feeds">Devi Aqua Feeds</option>
@@ -5519,7 +5522,7 @@ export const ColdstoreView = {
             <!-- 10. PROCESSOR -->
             <div>
               <label for="os-filter-processor" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PROCESSOR</label>
-              <select id="os-filter-processor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-processor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Processor</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -5531,7 +5534,7 @@ export const ColdstoreView = {
             <!-- 11. PRODUCT CATEGORY -->
             <div>
               <label for="os-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="os-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Product Category</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -5543,7 +5546,7 @@ export const ColdstoreView = {
             <!-- 12. AB STATUS(-) -->
             <div>
               <label for="os-filter-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AB STATUS(-)</label>
-              <select id="os-filter-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="os-filter-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select AB Status</option>
                 <option value="PASSED (AB Negative)">PASSED (AB Negative)</option>
                 <option value="UNDER TEST">UNDER TEST</option>
@@ -5893,7 +5896,7 @@ export const ColdstoreView = {
               <div class="mt-0.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.status === 'Ready for Stuffing' || row.status === 'Shipped' ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#DEEBFF] text-[#0747A6]'}">${row.status}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Order Quantities & Balance Summary -->
@@ -5935,7 +5938,7 @@ export const ColdstoreView = {
                 <div class="text-[10px] font-bold text-[#5E6C84] uppercase">STORE AVAILABILITY</div>
                 <div class="text-xs font-bold text-[#0284C7] font-mono mt-0.5">${Number(row.avalStoreMcs).toLocaleString()} MCs (${Number(row.avalInStoreKgs).toLocaleString()} kg)</div>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Product & Processing Specifications -->
@@ -6070,7 +6073,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="sl-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="sl-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="sl-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Cold Store</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -6082,7 +6085,7 @@ export const ColdstoreView = {
             <!-- 2. SELECT COUNTRY -->
             <div>
               <label for="sl-filter-country" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT COUNTRY</label>
-              <select id="sl-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="sl-filter-country" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Country</option>
                 <option value="U.S.A.">U.S.A.</option>
                 <option value="Japan">Japan</option>
@@ -6097,7 +6100,7 @@ export const ColdstoreView = {
             <!-- 3. EXPORTERS -->
             <div>
               <label for="sl-filter-exporters" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">EXPORTERS</label>
-              <select id="sl-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="sl-filter-exporters" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Exporter</option>
                 <option value="Devi Fisheries Ltd">Devi Fisheries Ltd</option>
                 <option value="Devi Aqua Feeds">Devi Aqua Feeds</option>
@@ -6108,7 +6111,7 @@ export const ColdstoreView = {
             <!-- 4. PRODUCT CATEGORY -->
             <div>
               <label for="sl-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="sl-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="sl-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Product Category</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -6120,7 +6123,7 @@ export const ColdstoreView = {
             <!-- 5. YEAR -->
             <div>
               <label for="sl-filter-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-              <select id="sl-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="sl-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Year</option>
                 <option value="2026">2026</option>
                 <option value="2025">2025</option>
@@ -6306,7 +6309,7 @@ export const ColdstoreView = {
               <div class="mt-0.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.status === 'Delivered' ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#DEEBFF] text-[#0747A6]'}">${row.status || 'In Transit'}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Invoicing & Shipping Dates (User Data Table Columns) -->
@@ -6450,7 +6453,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="vs-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="vs-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Cold Store</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -6462,7 +6465,7 @@ export const ColdstoreView = {
             <!-- 2. STOCK BELONGS TO -->
             <div>
               <label for="vs-filter-belongsto" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="vs-filter-belongsto" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-belongsto" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Ownership</option>
                 <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
                 <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
@@ -6476,13 +6479,13 @@ export const ColdstoreView = {
             <!-- 3. PO NO -->
             <div>
               <label for="vs-filter-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO</label>
-              <input type="text" id="vs-filter-pono" placeholder="Filter by PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+              <input type="text" id="vs-filter-pono" placeholder="Filter by PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
             </div>
 
             <!-- 4. BLOCKS -->
             <div>
               <label for="vs-filter-blocks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BLOCKS</label>
-              <select id="vs-filter-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Block</option>
                 <option value="Block A">Block A</option>
                 <option value="Block B">Block B</option>
@@ -6494,7 +6497,7 @@ export const ColdstoreView = {
             <!-- 5. SPECIES -->
             <div>
               <label for="vs-filter-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select id="vs-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Species</option>
                 <option value="Litopenaeus Vannamei">Litopenaeus Vannamei</option>
                 <option value="Penaeus Monodon">Penaeus Monodon</option>
@@ -6505,7 +6508,7 @@ export const ColdstoreView = {
             <!-- 6. TYPE PRODUCT -->
             <div>
               <label for="vs-filter-typeproduct" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE PRODUCT</label>
-              <select id="vs-filter-typeproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-typeproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Type</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -6517,7 +6520,7 @@ export const ColdstoreView = {
             <!-- 7. FREEZING TYPE -->
             <div>
               <label for="vs-filter-freezingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="vs-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Freezing Type</option>
                 <option value="IQF Tunnel">IQF Tunnel</option>
                 <option value="Contact Plate Freezer">Contact Plate Freezer</option>
@@ -6529,7 +6532,7 @@ export const ColdstoreView = {
             <!-- 8. BRAND -->
             <div>
               <label for="vs-filter-brand" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BRAND</label>
-              <select id="vs-filter-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Brand</option>
                 <option value="Devi Royal">Devi Royal</option>
                 <option value="Bay Harvest">Bay Harvest</option>
@@ -6542,7 +6545,7 @@ export const ColdstoreView = {
             <!-- 9. VARIETY -->
             <div>
               <label for="vs-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="vs-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Variety</option>
                 <option value="Vannamei (White Shrimp)">Vannamei (White Shrimp)</option>
                 <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
@@ -6554,7 +6557,7 @@ export const ColdstoreView = {
             <!-- 10. GRADE -->
             <div>
               <label for="vs-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="vs-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Grade</option>
                 <option value="16/20">16/20</option>
                 <option value="21/25">21/25</option>
@@ -6568,7 +6571,7 @@ export const ColdstoreView = {
             <!-- 11. GROUP -->
             <div>
               <label for="vs-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="vs-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Group</option>
                 <option value="Group A">Group A</option>
                 <option value="Group B">Group B</option>
@@ -6580,7 +6583,7 @@ export const ColdstoreView = {
             <!-- 12. PACKING STYLE -->
             <div>
               <label for="vs-filter-packingstyle" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-              <select id="vs-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Packing Style</option>
                 <option value="10x1kg Net">10x1kg Net</option>
                 <option value="6x2kg Block">6x2kg Block</option>
@@ -6592,7 +6595,7 @@ export const ColdstoreView = {
             <!-- 13. PACKING TYPE -->
             <div>
               <label for="vs-filter-packingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-              <select id="vs-filter-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Packing Type</option>
                 <option value="Master Cartons">Master Cartons</option>
                 <option value="Export Corrugated">Export Corrugated</option>
@@ -6604,7 +6607,7 @@ export const ColdstoreView = {
             <!-- 14. PRODUCT CATEGORY -->
             <div>
               <label for="vs-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="vs-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Category</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -6616,7 +6619,7 @@ export const ColdstoreView = {
             <!-- 15. STOCK TYPE -->
             <div>
               <label for="vs-filter-stocktype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK TYPE</label>
-              <select id="vs-filter-stocktype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="vs-filter-stocktype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="ALL">Select Stock Type</option>
                 <option value="Floor Stock">Floor Stock</option>
                 <option value="Racked Stock">Racked Stock</option>
@@ -6995,7 +6998,7 @@ export const ColdstoreView = {
               <div class="mt-0.5">
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold ${row.abStatus && row.abStatus.includes('PASS') ? 'bg-[#E3FCEF] text-[#006644]' : 'bg-[#FFF0B3] text-[#172B4D]'}">${row.abStatus}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Storage Quantities -->
@@ -7011,7 +7014,7 @@ export const ColdstoreView = {
             <div class="p-2 bg-white rounded border border-[#DFE1E6]">
               <div class="text-[10px] font-bold text-[#5E6C84] uppercase">TOTAL WEIGHT</div>
               <div class="text-base font-black text-[#0284C7] font-mono mt-0.5">${Number(row.totalWeight || 0).toLocaleString(undefined, { minimumFractionDigits: 1 })} kg</div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Product & Processing Identifiers (User Data Table Columns) -->
@@ -7244,7 +7247,7 @@ export const ColdstoreView = {
             <!-- 1. STORE ID * -->
             <div>
               <label for="vsl-filter-store" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STORE ID <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="vsl-filter-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="vsl-filter-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="CS-CH-01" selected>CS-CH-01 (Chamber #1 IQF)</option>
                 <option value="CS-CH-02">CS-CH-02 (Chamber #2 Block)</option>
                 <option value="CS-VLT-03">CS-VLT-03 (Vault #3 Staging)</option>
@@ -7255,7 +7258,7 @@ export const ColdstoreView = {
             <!-- 2. BLOCK ID * -->
             <div>
               <label for="vsl-filter-block" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BLOCK ID <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="vsl-filter-block" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="vsl-filter-block" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="BLK-A" selected>BLK-A (Block A - Primary)</option>
                 <option value="BLK-B">BLK-B (Block B - Secondary)</option>
                 <option value="BLK-C">BLK-C (Block C - Staging)</option>
@@ -7266,7 +7269,7 @@ export const ColdstoreView = {
             <!-- 3. FLOORS * -->
             <div>
               <label for="vsl-filter-floor" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FLOORS <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="vsl-filter-floor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="vsl-filter-floor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="FL-1" selected>Floor 1 (Ground Level)</option>
                 <option value="FL-2">Floor 2 (Tier 2)</option>
                 <option value="FL-3">Floor 3 (High Bay)</option>
@@ -7276,7 +7279,7 @@ export const ColdstoreView = {
             <!-- 4. RACK NAME -->
             <div>
               <label for="vsl-filter-rack" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RACK NAME</label>
-              <input type="text" id="vsl-filter-rack" placeholder="e.g. RACK-A01, RACK-A02..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+              <input type="text" id="vsl-filter-rack" placeholder="e.g. RACK-A01, RACK-A02..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
             </div>
 
             <!-- 5. Action Slot: Search Button -->
@@ -8059,7 +8062,7 @@ export const ColdstoreView = {
             <!-- 1. STORE ID * -->
             <div>
               <label for="rn-filter-store" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STORE ID <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="rn-filter-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="rn-filter-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="CS-CH-01" selected>CS-CH-01 (Chamber #1 IQF)</option>
                 <option value="CS-CH-02">CS-CH-02 (Chamber #2 Block)</option>
                 <option value="CS-VLT-03">CS-VLT-03 (Vault #3 Staging)</option>
@@ -8070,7 +8073,7 @@ export const ColdstoreView = {
             <!-- 2. BLOCK ID * -->
             <div>
               <label for="rn-filter-block" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BLOCK ID <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="rn-filter-block" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="rn-filter-block" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="BLK-A" selected>BLK-A (Block A - Primary)</option>
                 <option value="BLK-B">BLK-B (Block B - Secondary)</option>
                 <option value="BLK-C">BLK-C (Block C - Staging)</option>
@@ -8081,7 +8084,7 @@ export const ColdstoreView = {
             <!-- 3. FLOORS * -->
             <div>
               <label for="rn-filter-floor" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FLOORS <span class="text-[#DE350B] font-bold">*</span></label>
-              <select id="rn-filter-floor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <select id="rn-filter-floor" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                 <option value="FL-1">Floor 1 (Ground Level)</option>
                 <option value="FL-2" selected>Floor 2 (Tier 2)</option>
                 <option value="FL-3">Floor 3 (High Bay)</option>
@@ -8091,13 +8094,13 @@ export const ColdstoreView = {
             <!-- 4. NO. OF ROWS * -->
             <div>
               <label for="rn-filter-rows" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NO. OF ROWS <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="number" id="rn-filter-rows" min="1" max="50" value="13" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <input type="number" id="rn-filter-rows" min="1" max="50" value="13" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
             </div>
 
             <!-- 5. NO. OF COLUMNS * -->
             <div>
               <label for="rn-filter-cols" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NO. OF COLUMNS <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="number" id="rn-filter-cols" min="1" max="50" value="17" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <input type="number" id="rn-filter-cols" min="1" max="50" value="17" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
             </div>
 
             <!-- 6. Action Slot: Search Button -->
@@ -8532,13 +8535,13 @@ export const ColdstoreView = {
             <!-- 1. PRODUCTION DATE * -->
             <div>
               <label for="dpl-filter-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B] font-bold">*</span></label>
-              <input type="date" id="dpl-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+              <input type="date" id="dpl-filter-date" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
             </div>
 
             <!-- 2. STOCK BELONGS TO -->
             <div>
               <label for="dpl-filter-stock-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="dpl-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dpl-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Stock</option>
                 <option value="Own Stock (Devi Fisheries)" selected>Own Stock (Devi Fisheries)</option>
                 <option value="Job Work / Processing">Job Work / Processing</option>
@@ -8549,7 +8552,7 @@ export const ColdstoreView = {
             <!-- 3. PACKING TYPE -->
             <div>
               <label for="dpl-filter-packing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-              <select id="dpl-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dpl-filter-packing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Packing Types</option>
                 <option value="DUMMY">DUMMY</option>
                 <option value="MASTER">MASTER</option>
@@ -8560,7 +8563,7 @@ export const ColdstoreView = {
             <!-- 4. GROUP -->
             <div>
               <label for="dpl-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="dpl-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="dpl-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Groups</option>
                 <option value="Vannamei PD">Vannamei PD</option>
                 <option value="Black Tiger Block">Black Tiger Block</option>
@@ -9036,7 +9039,7 @@ export const ColdstoreView = {
             <!-- 1. COLD STORES -->
             <div>
               <label for="ia-filter-cold-store" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-              <select id="ia-filter-cold-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-cold-store" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Cold Stores</option>
                 <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                 <option value="Chamber #2 (Plate)">Chamber #2 (Plate)</option>
@@ -9049,7 +9052,7 @@ export const ColdstoreView = {
             <!-- 2. STOCK BELONGS TO -->
             <div>
               <label for="ia-filter-stock-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO</label>
-              <select id="ia-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-stock-belongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Stock</option>
                 <option value="Own Stock (Devi Fisheries)">Own Stock (Devi Fisheries)</option>
                 <option value="Devi Fisheries Ltd (DFL)">Devi Fisheries Ltd (DFL)</option>
@@ -9061,19 +9064,19 @@ export const ColdstoreView = {
             <!-- 3. PRODUCTION DATE -->
             <div>
               <label for="ia-filter-prod-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-              <input type="date" id="ia-filter-prod-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="date" id="ia-filter-prod-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 4. PO NO -->
             <div>
               <label for="ia-filter-po-no" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NO</label>
-              <input type="text" id="ia-filter-po-no" placeholder="Search PO Number" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <input type="text" id="ia-filter-po-no" placeholder="Search PO Number" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
             </div>
 
             <!-- 5. SPECIES -->
             <div>
               <label for="ia-filter-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select id="ia-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Species</option>
                 <option value="Vannamei (Litopenaeus vannamei)">Vannamei (Litopenaeus vannamei)</option>
                 <option value="Black Tiger (Penaeus monodon)">Black Tiger (Penaeus monodon)</option>
@@ -9085,7 +9088,7 @@ export const ColdstoreView = {
             <!-- 6. TYPE PRODUCT -->
             <div>
               <label for="ia-filter-type-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE PRODUCT</label>
-              <select id="ia-filter-type-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-type-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Product Types</option>
                 <option value="Head Less Shell On (HLSO)">Head Less Shell On (HLSO)</option>
                 <option value="Peeled & Deveined (PD)">Peeled & Deveined (PD)</option>
@@ -9097,7 +9100,7 @@ export const ColdstoreView = {
             <!-- 7. FREEZING TYPE -->
             <div>
               <label for="ia-filter-freezing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="ia-filter-freezing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-freezing-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Freezing Types</option>
                 <option value="IQF (Individually Quick Frozen)">IQF (Individually Quick Frozen)</option>
                 <option value="Block Frozen">Block Frozen</option>
@@ -9108,7 +9111,7 @@ export const ColdstoreView = {
             <!-- 8. VARIETY -->
             <div>
               <label for="ia-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="ia-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Varieties</option>
                 <option value="Vannamei PD IQF">Vannamei PD IQF</option>
                 <option value="Black Tiger Block">Black Tiger Block</option>
@@ -9121,7 +9124,7 @@ export const ColdstoreView = {
             <!-- 9. GRADE -->
             <div>
               <label for="ia-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="ia-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Grades</option>
                 <option value="16/20">16/20</option>
                 <option value="21/25">21/25</option>
@@ -9135,7 +9138,7 @@ export const ColdstoreView = {
             <!-- 10. PACKING STYLE -->
             <div>
               <label for="ia-filter-packing-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-              <select id="ia-filter-packing-style" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-packing-style" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Packing Styles</option>
                 <option value="6 X 1.8 KGS">6 X 1.8 KGS</option>
                 <option value="6 X 2 KGS">6 X 2 KGS</option>
@@ -9147,7 +9150,7 @@ export const ColdstoreView = {
             <!-- 11. PRODUCT CATEGORY -->
             <div>
               <label for="ia-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="ia-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Categories</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Cooked Frozen">Cooked Frozen</option>
@@ -9158,7 +9161,7 @@ export const ColdstoreView = {
             <!-- 12. STOCK STATUS -->
             <div>
               <label for="ia-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK STATUS</label>
-              <select id="ia-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+              <select id="ia-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                 <option value="">All Statuses</option>
                 <option value="Pending Approval">Pending Approval</option>
                 <option value="Approved">Approved</option>
@@ -9628,7 +9631,7 @@ export const ColdstoreView = {
           <!-- 1. COLD STORES -->
           <div>
             <label for="ibt-filter-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-            <select id="ibt-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="ibt-filter-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="">All Cold Stores</option>
               <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
               <option value="Chamber #2 (Plate)">Chamber #2 (Plate)</option>
@@ -9641,7 +9644,7 @@ export const ColdstoreView = {
           <!-- 2. PRODUCT CATEGORY -->
           <div>
             <label for="ibt-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-            <select id="ibt-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="ibt-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="">All Product Categories</option>
               <option value="Raw Frozen">Raw Frozen</option>
               <option value="Cooked Frozen">Cooked Frozen</option>
@@ -9653,7 +9656,7 @@ export const ColdstoreView = {
           <!-- 3. YEAR -->
           <div>
             <label for="ibt-filter-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YEAR</label>
-            <select id="ibt-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="ibt-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="">All Years</option>
               <option value="2026">2026</option>
               <option value="2025">2025</option>
@@ -9665,7 +9668,7 @@ export const ColdstoreView = {
           <!-- 4. MONTH -->
           <div>
             <label for="ibt-filter-month" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MONTH</label>
-            <select id="ibt-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="ibt-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="">All Months</option>
               <option value="01">January</option>
               <option value="02">February</option>
@@ -9685,7 +9688,7 @@ export const ColdstoreView = {
           <!-- 5. IBT TYPE -->
           <div>
             <label for="ibt-filter-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IBT TYPE</label>
-            <select id="ibt-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="ibt-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="">All IBT Types</option>
               <option value="Inter-Plant Transfer">Inter-Plant Transfer</option>
               <option value="Intra-Plant Relocation">Intra-Plant Relocation</option>
@@ -10045,7 +10048,7 @@ export const ColdstoreView = {
               <!-- 1. COLD STORES -->
               <div>
                 <label for="ibt-cr-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COLD STORES</label>
-                <select id="ibt-cr-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Cold Stores</option>
                   <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
                   <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -10058,7 +10061,7 @@ export const ColdstoreView = {
               <!-- 2. BLOCKS -->
               <div>
                 <label for="ibt-cr-blocks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BLOCKS</label>
-                <select id="ibt-cr-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-blocks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Blocks</option>
                   <option value="Block A">Block A</option>
                   <option value="Block B">Block B</option>
@@ -10070,13 +10073,13 @@ export const ColdstoreView = {
               <!-- 3. PO NUMBER -->
               <div>
                 <label for="ibt-cr-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER</label>
-                <input type="text" id="ibt-cr-pono" placeholder="Enter PO Number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono text-[#172B4D]">
+                <input type="text" id="ibt-cr-pono" placeholder="Enter PO Number..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono text-[#172B4D]">
               </div>
 
               <!-- 4. PRODUCT * -->
               <div>
                 <label for="ibt-cr-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT <span class="text-[#DE350B] font-bold">*</span></label>
-                <select id="ibt-cr-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+                <select id="ibt-cr-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
                   <option value="ALL">All Products</option>
                   <option value="Vannamei PD IQF">Vannamei PD IQF</option>
                   <option value="Black Tiger Block Frozen">Black Tiger Block Frozen</option>
@@ -10092,7 +10095,7 @@ export const ColdstoreView = {
               <!-- 5. GRADE -->
               <div>
                 <label for="ibt-cr-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-                <select id="ibt-cr-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Grades</option>
                   <option value="16/20">16/20</option>
                   <option value="21/25">21/25</option>
@@ -10106,7 +10109,7 @@ export const ColdstoreView = {
               <!-- 6. VARIETY -->
               <div>
                 <label for="ibt-cr-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-                <select id="ibt-cr-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Varieties</option>
                   <option value="Vannamei (White Shrimp)">Vannamei (White Shrimp)</option>
                   <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
@@ -10118,7 +10121,7 @@ export const ColdstoreView = {
               <!-- 7. PACKING STYLE -->
               <div>
                 <label for="ibt-cr-packingstyle" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE</label>
-                <select id="ibt-cr-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-packingstyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Packing Styles</option>
                   <option value="10x1kg Net">10x1kg Net</option>
                   <option value="6x2kg Block">6x2kg Block</option>
@@ -10130,7 +10133,7 @@ export const ColdstoreView = {
               <!-- 8. PACKING TYPE -->
               <div>
                 <label for="ibt-cr-packingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE</label>
-                <select id="ibt-cr-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-packingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Packing Types</option>
                   <option value="Master Cartons">Master Cartons</option>
                   <option value="6x2kg Block">6x2kg Block</option>
@@ -10143,7 +10146,7 @@ export const ColdstoreView = {
               <!-- 9. SPECIES -->
               <div>
                 <label for="ibt-cr-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-                <select id="ibt-cr-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Species</option>
                   <option value="Litopenaeus Vannamei">Litopenaeus Vannamei</option>
                   <option value="Penaeus Monodon">Penaeus Monodon</option>
@@ -10154,7 +10157,7 @@ export const ColdstoreView = {
               <!-- 10. FREEZING TYPE -->
               <div>
                 <label for="ibt-cr-freezingtype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-                <select id="ibt-cr-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-freezingtype" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Freezing Types</option>
                   <option value="IQF Tunnel">IQF Tunnel</option>
                   <option value="Contact Plate Freezer">Contact Plate Freezer</option>
@@ -10166,7 +10169,7 @@ export const ColdstoreView = {
               <!-- 11. TYPE OF PRODUCT -->
               <div>
                 <label for="ibt-cr-typeofproduct" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF PRODUCT</label>
-                <select id="ibt-cr-typeofproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-typeofproduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Types</option>
                   <option value="Raw Frozen">Raw Frozen</option>
                   <option value="Cooked Frozen">Cooked Frozen</option>
@@ -10178,7 +10181,7 @@ export const ColdstoreView = {
               <!-- 12. ABSTATUS -->
               <div>
                 <label for="ibt-cr-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ABSTATUS</label>
-                <select id="ibt-cr-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-abstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All AB Status</option>
                   <option value="PASSED (AB Negative)">PASSED (AB Negative)</option>
                   <option value="UNDER TEST">UNDER TEST</option>
@@ -10189,7 +10192,7 @@ export const ColdstoreView = {
               <!-- 13. PRODUCT CATEGORY -->
               <div>
                 <label for="ibt-cr-productcategory" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-                <select id="ibt-cr-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+                <select id="ibt-cr-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
                   <option value="ALL">All Categories</option>
                   <option value="Raw Frozen">Raw Frozen</option>
                   <option value="Cooked Frozen">Cooked Frozen</option>
@@ -10807,7 +10810,7 @@ export const ColdstoreView = {
           <!-- 1. COLD STORES -->
           <div>
             <label for="cs-shp-coldstore" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">COLD STORES</label>
-            <select id="cs-shp-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-shp-coldstore" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Cold Stores</option>
               <option value="Chamber #1 (IQF)">Chamber #1 (IQF)</option>
               <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
@@ -10821,7 +10824,7 @@ export const ColdstoreView = {
           <!-- 2. STOCK BELONGS TO -->
           <div>
             <label for="cs-shp-stockbelongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">STOCK BELONGS TO</label>
-            <select id="cs-shp-stockbelongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-shp-stockbelongs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Stock Owners</option>
               <option value="Own Production (Devi Fisheries)">Own Production (Devi Fisheries)</option>
               <option value="Job Work (External)">Job Work (External)</option>
@@ -10834,7 +10837,7 @@ export const ColdstoreView = {
           <!-- 3. ORDER STATUS -->
           <div>
             <label for="cs-shp-orderstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">ORDER STATUS</label>
-            <select id="cs-shp-orderstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-shp-orderstatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Order Status</option>
               <option value="Ready for Dispatch">Ready for Dispatch</option>
               <option value="Allocated for Shipment">Allocated for Shipment</option>
@@ -10848,7 +10851,7 @@ export const ColdstoreView = {
           <!-- 4. YEAR -->
           <div>
             <label for="cs-shp-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">YEAR</label>
-            <select id="cs-shp-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-shp-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Years</option>
               <option value="2026">2026</option>
               <option value="2025">2025</option>
@@ -10860,13 +10863,13 @@ export const ColdstoreView = {
           <!-- 5. PO NO -->
           <div>
             <label for="cs-shp-pono" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PO NO</label>
-            <input type="text" id="cs-shp-pono" placeholder="Enter PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-medium text-[#172B4D]" />
+            <input type="text" id="cs-shp-pono" placeholder="Enter PO No..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-medium text-[#172B4D]" />
           </div>
 
           <!-- 6. PRODUCT CATEGORY -->
           <div>
             <label for="cs-shp-productcategory" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PRODUCT CATEGORY</label>
-            <select id="cs-shp-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <select id="cs-shp-productcategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
               <option value="ALL">All Categories</option>
               <option value="Raw Frozen">Raw Frozen</option>
               <option value="Cooked Frozen">Cooked Frozen</option>
@@ -11179,7 +11182,7 @@ export const ColdstoreView = {
                     <td colspan="2" class="border border-[#DFE1E6] px-2 py-3 text-center align-middle">
                       <div class="flex flex-col items-center justify-center">
                         <label for="load-modal-stock-out-date" class="block text-xs font-bold text-[#172B4D] mb-1">Stock Out Date</label>
-                        <input type="date" id="load-modal-stock-out-date" value="${todayStr}" class="text-xs px-3 py-1.5 bg-white border border-[#DFE1E6] rounded-xl focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D] shadow-2xs cursor-pointer hover:border-[#CBD5E1] transition-colors" />
+                        <input type="date" id="load-modal-stock-out-date" value="${todayStr}" class="text-xs px-3 py-1.5 bg-white border border-[#DFE1E6] rounded-xl focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D] shadow-2xs cursor-pointer hover:border-[#CBD5E1] transition-colors" />
                       </div>
                     </td>
                     <td class="border border-[#DFE1E6] px-2 py-3"></td>
@@ -11523,11 +11526,11 @@ export const ColdstoreView = {
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">INTAKE DATE <span class="text-red-500 font-black">*</span></label>
-                <input type="date" name="intakeDate" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold" required>
+                <input type="date" name="intakeDate" value="2026-10-29" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold" required>
               </div>
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">STORAGE CHAMBER <span class="text-red-500 font-black">*</span></label>
-                <select name="chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold" required>
+                <select name="chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold" required>
                   <option value="Chamber #1 (IQF)" selected>Chamber #1 (IQF)</option>
                   <option value="Chamber #2 (Block)">Chamber #2 (Block)</option>
                   <option value="Vault #3 Staging">Vault #3 Staging</option>
@@ -11535,11 +11538,11 @@ export const ColdstoreView = {
               </div>
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">RACK SLOT <span class="text-red-500 font-black">*</span></label>
-                <input type="text" name="rack" value="RACK-A1-T1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold" required>
+                <input type="text" name="rack" value="RACK-A1-T1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold" required>
               </div>
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">SHIFT</label>
-                <select name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold">
+                <select name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold">
                   <option value="Shift A (Day)" selected>Shift A (Day)</option>
                   <option value="Shift B (Evening)">Shift B (Evening)</option>
                   <option value="Shift C (Night)">Shift C (Night)</option>
@@ -11550,18 +11553,17 @@ export const ColdstoreView = {
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">INTAKE MCS <span class="text-red-500 font-black">*</span></label>
-                <input type="number" name="intakeMcs" value="${defaultMcs}" min="1" max="${row.balanceMcs || row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold" required>
+                <input type="number" name="intakeMcs" value="${defaultMcs}" min="1" max="${row.balanceMcs || row.mcs}" step="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold" required>
               </div>
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">NET WEIGHT (KG) <span class="text-red-500 font-black">*</span></label>
-                <input type="number" name="intakeKgs" value="${defaultKgs}" min="0.1" step="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold" required>
+                <input type="number" name="intakeKgs" value="${defaultKgs}" min="0.1" step="0.1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold" required>
               </div>
               <div>
                 <label class="block text-[10px] font-bold text-[#5E6C84] uppercase mb-1">SUPERVISOR</label>
-                <input type="text" name="supervisor" value="K. Rama Rao" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold">
+                <input type="text" name="supervisor" value="K. Rama Rao" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold">
               </div>
             </div>
-          </div>
         </form>
       `,
       footerButtons: [
@@ -11750,29 +11752,33 @@ export const ColdstoreView = {
       title: 'Add Freezing Run',
       size: 'xl',
       content: `
-        <form id="form-add-freezing" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-add-freezing" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Freezing Run Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <!-- 1. PRODUCTION DATE * -->
           <div>
             <label for="fz-add-pdate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input type="date" id="fz-add-pdate" name="productionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+            <input type="date" id="fz-add-pdate" name="productionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
           </div>
 
           <!-- 2. BATCH CODES -->
           <div>
             <label for="fz-add-batch" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BATCH CODES</label>
-            <input type="text" id="fz-add-batch" name="batchCodes" placeholder="e.g. BCH-2026-910" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono text-[#172B4D]">
+            <input type="text" id="fz-add-batch" name="batchCodes" placeholder="e.g. BCH-2026-910" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono text-[#172B4D]">
           </div>
 
           <!-- 3. TRANSACTION DATE * -->
           <div>
             <label for="fz-add-tdate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSACTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input type="date" id="fz-add-tdate" name="transactionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+            <input type="date" id="fz-add-tdate" name="transactionDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
           </div>
 
           <!-- 4. PRODUCTION PLANT * -->
           <div>
             <label for="fz-add-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
               <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
               <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -11784,7 +11790,7 @@ export const ColdstoreView = {
           <!-- 5. GROUP * -->
           <div>
             <label for="fz-add-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Group A" selected>Group A</option>
               <option value="Group B">Group B</option>
               <option value="Group C">Group C</option>
@@ -11795,7 +11801,7 @@ export const ColdstoreView = {
           <!-- 6. STOCK BELONGS TO * -->
           <div>
             <label for="fz-add-belongs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STOCK BELONGS TO <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-belongs" name="stockBelongsTo" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-belongs" name="stockBelongsTo" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Devi Fisheries Ltd (DFL)" selected>Devi Fisheries Ltd (DFL)</option>
               <option value="DFL Unit-5 (JPT)">DFL Unit-5 (JPT)</option>
               <option value="DFL Unit-4 (PND)">DFL Unit-4 (PND)</option>
@@ -11808,7 +11814,7 @@ export const ColdstoreView = {
           <!-- 7. SHIFT * -->
           <div>
             <label for="fz-add-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -11818,13 +11824,13 @@ export const ColdstoreView = {
           <!-- 8. PO NUMBER * -->
           <div>
             <label for="fz-add-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER <span class="text-[#DE350B]">*</span></label>
-            <input type="text" id="fz-add-po" name="poNumber" value="PO-2026-8901" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]" required>
+            <input type="text" id="fz-add-po" name="poNumber" value="PO-2026-8901" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]" required>
           </div>
 
           <!-- 9. VARIETY * -->
           <div>
             <label for="fz-add-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Vannamei (White Shrimp)" selected>Vannamei (White Shrimp)</option>
               <option value="Black Tiger (Monodon)">Black Tiger (Monodon)</option>
               <option value="Sea Pearl / Pink">Sea Pearl / Pink</option>
@@ -11835,7 +11841,7 @@ export const ColdstoreView = {
           <!-- 10. PACKING STYLE * -->
           <div>
             <label for="fz-add-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="10x1kg Net" selected>10x1kg Net</option>
               <option value="6x2kg Block">6x2kg Block</option>
               <option value="5x2kg IQF Poly">5x2kg IQF Poly</option>
@@ -11846,7 +11852,7 @@ export const ColdstoreView = {
           <!-- 11. GRADE * -->
           <div>
             <label for="fz-add-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="31/40" selected>31/40</option>
               <option value="16/20">16/20</option>
               <option value="21/25">21/25</option>
@@ -11860,7 +11866,7 @@ export const ColdstoreView = {
           <!-- 12. PACKING TYPE * -->
           <div>
             <label for="fz-add-ptype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-ptype" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-ptype" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Master Cartons" selected>Master Cartons</option>
               <option value="Dummy Cartons">Dummy Cartons</option>
               <option value="10x1kg Net">10x1kg Net</option>
@@ -11873,7 +11879,7 @@ export const ColdstoreView = {
           <!-- 13. FREEZING TYPE * -->
           <div>
             <label for="fz-add-ftype" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-ftype" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-ftype" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="IQF Tunnel" selected>IQF Tunnel</option>
               <option value="Contact Plate Freezer">Contact Plate Freezer</option>
               <option value="Blast Freezer">Blast Freezer</option>
@@ -11884,7 +11890,7 @@ export const ColdstoreView = {
           <!-- 14. SOAKING * -->
           <div>
             <label for="fz-add-soaking" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-soaking" name="soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-soaking" name="soaking" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Yes (Non-Phosphate)" selected>Yes (Non-Phosphate)</option>
               <option value="Yes (Phosphate Treated)">Yes (Phosphate Treated)</option>
               <option value="No (Unsoaked)">No (Unsoaked)</option>
@@ -11894,7 +11900,7 @@ export const ColdstoreView = {
           <!-- 15. PRODUCT CATEGORY * -->
           <div>
             <label for="fz-add-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <select id="fz-add-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
               <option value="Raw Frozen" selected>Raw Frozen</option>
               <option value="Cooked Frozen">Cooked Frozen</option>
               <option value="Value Added">Value Added</option>
@@ -11905,7 +11911,7 @@ export const ColdstoreView = {
           <!-- 16. ABSTATUS * -->
           <div>
             <label for="fz-add-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ABSTATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="fz-add-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-bold text-[#006644]" required>
+            <select id="fz-add-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-bold text-[#006644]" required>
               <option value="PASSED (AB Negative)" selected>PASSED (AB Negative)</option>
               <option value="UNDER TESTING">UNDER TESTING</option>
               <option value="FAILED">FAILED</option>
@@ -11915,55 +11921,56 @@ export const ColdstoreView = {
           <!-- 17. ARRIVAL DATE * -->
           <div>
             <label for="fz-add-adate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
-            <input type="date" id="fz-add-adate" name="arrivalDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
+            <input type="date" id="fz-add-adate" name="arrivalDate" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required onclick="this.showPicker ? this.showPicker() : this.focus()">
           </div>
 
           <!-- 18. ARRIVAL/LOT CODE * -->
           <div>
             <label for="fz-add-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL/LOT CODE <span class="text-[#DE350B]">*</span></label>
-            <input type="text" id="fz-add-lot" name="arrivalLotCode" value="${defaultLotCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#0284C7]" required>
+            <input type="text" id="fz-add-lot" name="arrivalLotCode" value="${defaultLotCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#0284C7]" required>
           </div>
 
           <!-- 19. HL COUNT * -->
           <div>
             <label for="fz-add-hlcount" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">HL COUNT <span class="text-[#DE350B]">*</span></label>
-            <input type="number" step="0.1" id="fz-add-hlcount" name="hlCount" value="35.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]" required>
+            <input type="number" step="0.1" id="fz-add-hlcount" name="hlCount" value="35.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]" required>
           </div>
 
           <!-- 20. TUB NO -->
           <div>
             <label for="fz-add-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NO</label>
-            <input type="text" id="fz-add-tub" name="tubNo" value="TUB-401" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+            <input type="text" id="fz-add-tub" name="tubNo" value="TUB-401" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
           </div>
 
           <!-- 21. MCS -->
           <div>
             <label for="fz-add-mcs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MCS</label>
-            <input type="number" id="fz-add-mcs" name="mcs" value="400" min="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#172B4D]">
+            <input type="number" id="fz-add-mcs" name="mcs" value="400" min="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#172B4D]">
           </div>
 
           <!-- 22. LOOSE BAGS -->
           <div>
             <label for="fz-add-bags" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOOSE BAGS</label>
-            <input type="number" id="fz-add-bags" name="looseBags" value="0" min="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-semibold text-[#172B4D]">
+            <input type="number" id="fz-add-bags" name="looseBags" value="0" min="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-semibold text-[#172B4D]">
           </div>
 
           <!-- 23. TOTAL WEIGHT -->
           <div>
             <label for="fz-add-totalwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TOTAL WEIGHT (KG)</label>
-            <input type="number" step="0.1" id="fz-add-totalwt" name="totalWeight" value="4000.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#00875A]">
+            <input type="number" step="0.1" id="fz-add-totalwt" name="totalWeight" value="4000.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#00875A]">
           </div>
 
           <!-- 24. BALANCE WEIGHT -->
           <div>
             <label for="fz-add-balwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BALANCE WEIGHT (KG)</label>
-            <input type="number" step="0.1" id="fz-add-balwt" name="balanceWeight" value="4000.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#DE350B]">
+            <input type="number" step="0.1" id="fz-add-balwt" name="balanceWeight" value="4000.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#DE350B]">
           </div>
 
           <!-- 25. REMARKS (Full width) -->
           <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
             <label for="fz-add-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input type="text" id="fz-add-remarks" name="remarks" placeholder="Enter process notes, temperature verification, or pallet layout..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] text-[#172B4D]">
+            <input type="text" id="fz-add-remarks" name="remarks" placeholder="Enter process notes, temperature verification, or pallet layout..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] text-[#172B4D]">
+          </div>
           </div>
         </form>
       `,
@@ -12042,22 +12049,26 @@ export const ColdstoreView = {
       title: `Edit Freezing Run: ${row.arrivalLotCode || row.runCode}`,
       size: 'xl',
       content: `
-        <form id="form-edit-freezing" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-freezing" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Freezing Run</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="fz-edit-pdate" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-            <input type="date" id="fz-edit-pdate" name="productionDate" value="${row.productionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]" required>
+            <input type="date" id="fz-edit-pdate" name="productionDate" value="${row.productionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]" required>
           </div>
           <div>
             <label for="fz-edit-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-            <input type="text" id="fz-edit-plant" name="productionPlant" value="${row.productionPlant || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <input type="text" id="fz-edit-plant" name="productionPlant" value="${row.productionPlant || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
           </div>
           <div>
             <label for="fz-edit-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <input type="text" id="fz-edit-grade" name="grade" value="${row.grade || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-semibold text-[#172B4D]">
+            <input type="text" id="fz-edit-grade" name="grade" value="${row.grade || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-semibold text-[#172B4D]">
           </div>
           <div>
             <label for="fz-edit-abstatus" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AB STATUS</label>
-            <select id="fz-edit-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-bold text-[#006644]">
+            <select id="fz-edit-abstatus" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-bold text-[#006644]">
               <option value="PASSED (AB Negative)" ${row.abStatus === 'PASSED (AB Negative)' ? 'selected' : ''}>PASSED (AB Negative)</option>
               <option value="UNDER TESTING" ${row.abStatus === 'UNDER TESTING' ? 'selected' : ''}>UNDER TESTING</option>
               <option value="FAILED" ${row.abStatus === 'FAILED' ? 'selected' : ''}>FAILED</option>
@@ -12065,23 +12076,24 @@ export const ColdstoreView = {
           </div>
           <div>
             <label for="fz-edit-mcs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">MCS</label>
-            <input type="number" id="fz-edit-mcs" name="mcs" value="${row.mcs || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#172B4D]">
+            <input type="number" id="fz-edit-mcs" name="mcs" value="${row.mcs || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#172B4D]">
           </div>
           <div>
             <label for="fz-edit-loose" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOOSE BAGS</label>
-            <input type="number" id="fz-edit-loose" name="looseBags" value="${row.looseBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono text-[#172B4D]">
+            <input type="number" id="fz-edit-loose" name="looseBags" value="${row.looseBags || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono text-[#172B4D]">
           </div>
           <div>
             <label for="fz-edit-totalwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TOTAL WT (KG)</label>
-            <input type="number" step="0.1" id="fz-edit-totalwt" name="totalWeight" value="${row.totalWeight || row.netWeightKg || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#00875A]">
+            <input type="number" step="0.1" id="fz-edit-totalwt" name="totalWeight" value="${row.totalWeight || row.netWeightKg || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#00875A]">
           </div>
           <div>
             <label for="fz-edit-balwt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BALANCE WT (KG)</label>
-            <input type="number" step="0.1" id="fz-edit-balwt" name="balanceWeight" value="${row.balanceWeight || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono font-bold text-[#DE350B]">
+            <input type="number" step="0.1" id="fz-edit-balwt" name="balanceWeight" value="${row.balanceWeight || 0}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono font-bold text-[#DE350B]">
           </div>
           <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
             <label for="fz-edit-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input type="text" id="fz-edit-remarks" name="remarks" value="${row.remarks || ''}" placeholder="Remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] text-[#172B4D]">
+            <input type="text" id="fz-edit-remarks" name="remarks" value="${row.remarks || ''}" placeholder="Remarks..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] text-[#172B4D]">
+          </div>
           </div>
         </form>
       `,
@@ -12152,7 +12164,7 @@ export const ColdstoreView = {
                   (row.abStatus || '').includes('UNDER') ? 'bg-[#FFF0B3] text-[#172B4D]' : 'bg-[#E3FCEF] text-[#006644]'
                 }">${row.abStatus || row.qcStatus || 'PASSED (AB Negative)'}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Dates & Organization -->
@@ -12191,7 +12203,7 @@ export const ColdstoreView = {
                 <span class="block text-[10px] font-bold text-[#5E6C84] uppercase">PO NUMBER</span>
                 <span class="font-mono font-bold text-xs text-[#0284C7]">${row.poNumber || '-'}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Raw Material, Soaking & Freezing -->
@@ -12230,7 +12242,7 @@ export const ColdstoreView = {
                 <span class="block text-[10px] font-bold text-[#5E6C84] uppercase">TUB NO</span>
                 <span class="font-mono font-bold text-xs text-[#0284C7]">${row.tubNo || '-'}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Packaging & Weight Balances -->
@@ -12252,7 +12264,7 @@ export const ColdstoreView = {
             <div class="bg-white p-2.5 rounded border border-[#EBECF0]">
               <div class="text-[10px] font-bold text-[#5E6C84] uppercase">BALANCE WEIGHT</div>
               <div class="text-lg font-black text-[#DE350B] font-mono mt-0.5">${Number(row.balanceWeight || 0).toFixed(1)} <span class="text-xs font-semibold text-[#6B778C]">Kg</span></div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 4: Remarks -->

@@ -1537,7 +1537,7 @@ export const ProductionView = {
           <div id="soaktrack-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="sk-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="sk-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -1550,17 +1550,17 @@ export const ProductionView = {
 
             <div>
               <label for="sk-filter-trackcode" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE</label>
-              <input type="text" id="sk-filter-trackcode" placeholder="e.g. TRK-SK-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="sk-filter-trackcode" placeholder="e.g. TRK-SK-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <div>
               <label for="sk-filter-soak-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING DATE</label>
-              <input type="date" id="sk-filter-soak-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="sk-filter-soak-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
 
             <div>
               <label for="sk-filter-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="sk-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -1570,7 +1570,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <select id="sk-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-filter-variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Varieties</option>
                 <option value="Vannamei (VM)">Vannamei (VM)</option>
                 <option value="Black Tiger (BT)">Black Tiger (BT)</option>
@@ -1581,7 +1581,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk-filter-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT</label>
-              <select id="sk-filter-treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-filter-treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Treatments</option>
                 <option value="Non-Phosphate">Non-Phosphate</option>
                 <option value="Food Grade STPP">Food Grade STPP</option>
@@ -1593,7 +1593,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk-filter-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE LIST</label>
-              <select id="sk-filter-line" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-filter-line" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Lines</option>
                 <option value="Line #1">Line #1</option>
                 <option value="Line #2">Line #2</option>
@@ -1604,7 +1604,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk-filter-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-              <input type="text" id="sk-filter-tub" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="sk-filter-tub" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <!-- Search Action Button -->
@@ -1891,11 +1891,15 @@ export const ProductionView = {
       title: 'Generate Soaking Track ID',
       size: 'xl',
       content: `
-        <form id="form-gen-soaking-track" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-gen-soaking-track" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Soaking Track Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <!-- 1. PRODUCTION PLANT * -->
           <div>
             <label for="gst-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="gst-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gst-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
               <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
               <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -1909,7 +1913,7 @@ export const ProductionView = {
           <div>
             <label for="gst-arrival-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
             <div class="erp-date-wrapper">
-              <input id="gst-arrival-date" name="arrivalDate" type="date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input id="gst-arrival-date" name="arrivalDate" type="date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
           </div>
 
@@ -1923,20 +1927,20 @@ export const ProductionView = {
           <div>
             <label for="gst-soak-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING DATE <span class="text-[#DE350B]">*</span></label>
             <div class="erp-date-wrapper">
-              <input id="gst-soak-date" name="soakingDate" type="date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input id="gst-soak-date" name="soakingDate" type="date" value="${today}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
           </div>
 
           <!-- 5. START TIME * -->
           <div>
             <label for="gst-start-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME <span class="text-[#DE350B]">*</span></label>
-            <input id="gst-start-time" name="startTime" type="time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gst-start-time" name="startTime" type="time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 6. TIME PERIOD * -->
           <div>
             <label for="gst-time-period" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TIME PERIOD <span class="text-[#DE350B]">*</span></label>
-            <select id="gst-time-period" name="timePeriod" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gst-time-period" name="timePeriod" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="30 Mins">30 Mins</option>
               <option value="45 Mins" selected>45 Mins</option>
               <option value="60 Mins">60 Mins</option>
@@ -1948,7 +1952,7 @@ export const ProductionView = {
           <!-- 7. CHEMICAL * -->
           <div>
             <label for="gst-chemical" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL <span class="text-[#DE350B]">*</span></label>
-            <select id="gst-chemical" name="chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gst-chemical" name="chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Non-Phosphate Blend" selected>Non-Phosphate Blend</option>
               <option value="Food Grade STPP (3%)">Food Grade STPP (3%)</option>
               <option value="Fresh Raw (Untreated)">Fresh Raw (Untreated)</option>
@@ -1961,31 +1965,31 @@ export const ProductionView = {
           <!-- 8. CHEMICAL QUANTITY(KGS) * -->
           <div>
             <label for="gst-chem-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL QUANTITY(KGS) <span class="text-[#DE350B]">*</span></label>
-            <input id="gst-chem-qty" name="chemicalQty" type="number" step="0.1" min="0" value="15.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gst-chem-qty" name="chemicalQty" type="number" step="0.1" min="0" value="15.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 9. SALT(KGS) * -->
           <div>
             <label for="gst-salt-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SALT(KGS) <span class="text-[#DE350B]">*</span></label>
-            <input id="gst-salt-qty" name="saltQty" type="number" step="0.1" min="0" value="10.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gst-salt-qty" name="saltQty" type="number" step="0.1" min="0" value="10.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 10. REMARKS -->
           <div>
             <label for="gst-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="gst-remarks" name="remarks" type="text" placeholder="Observations, temperature notes" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-remarks" name="remarks" type="text" placeholder="Observations, temperature notes" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 11. SOURCE COUNT / IN COUNT -->
           <div>
             <label for="gst-source-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE COUNT / IN COUNT</label>
-            <input id="gst-source-count" name="sourceCount" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-source-count" name="sourceCount" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 12. VARIETY * -->
           <div>
             <label for="gst-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="gst-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gst-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Vannamei (VM)" selected>Vannamei (VM)</option>
               <option value="Black Tiger (BT)">Black Tiger (BT)</option>
               <option value="Sea White">Sea White</option>
@@ -1996,7 +2000,7 @@ export const ProductionView = {
           <!-- 13. GRADE -->
           <div>
             <label for="gst-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <select id="gst-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="gst-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               <option value="Grade 1 (21/25)" selected>Grade 1 (21/25)</option>
               <option value="Grade A (16/20)">Grade A (16/20)</option>
               <option value="Grade 1 (26/30)">Grade 1 (26/30)</option>
@@ -2008,7 +2012,7 @@ export const ProductionView = {
           <!-- 14. SOAKINGTREATMENT * -->
           <div>
             <label for="gst-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKINGTREATMENT <span class="text-[#DE350B]">*</span></label>
-            <select id="gst-treatment" name="soakingTreatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gst-treatment" name="soakingTreatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Non-Phosphate" selected>Non-Phosphate</option>
               <option value="Food Grade STPP">Food Grade STPP</option>
               <option value="Fresh Raw">Fresh Raw</option>
@@ -2020,7 +2024,7 @@ export const ProductionView = {
           <!-- 15. LINE LIST -->
           <div>
             <label for="gst-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE LIST</label>
-            <select id="gst-line" name="lineList" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="gst-line" name="lineList" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               <option value="Line #1" selected>Line #1</option>
               <option value="Line #2">Line #2</option>
               <option value="Line #3">Line #3</option>
@@ -2031,43 +2035,43 @@ export const ProductionView = {
           <!-- 16. TUB NUMBER -->
           <div>
             <label for="gst-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-            <input id="gst-tub" name="tubNumber" type="text" value="Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-tub" name="tubNumber" type="text" value="Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 17. IN COUNT -->
           <div>
             <label for="gst-incount" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN COUNT</label>
-            <input id="gst-incount" name="inCount" type="number" value="35" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-incount" name="inCount" type="number" value="35" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 18. IN QUANTITY -->
           <div>
             <label for="gst-inqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN QUANTITY</label>
-            <input id="gst-inqty" name="inQuantity" type="text" value="450.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-inqty" name="inQuantity" type="text" value="450.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 19. OUT COUNT -->
           <div>
             <label for="gst-outcount" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT COUNT</label>
-            <input id="gst-outcount" name="outCount" type="number" value="32" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-outcount" name="outCount" type="number" value="32" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 20. ICE QTY % -->
           <div>
             <label for="gst-iceqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ICE QTY %</label>
-            <input id="gst-iceqty" name="iceQtyPct" type="text" value="15%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-iceqty" name="iceQtyPct" type="text" value="15%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 21. WATER QTY % -->
           <div>
             <label for="gst-waterqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">WATER QTY %</label>
-            <input id="gst-waterqty" name="waterQtyPct" type="text" value="80%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-waterqty" name="waterQtyPct" type="text" value="80%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 22. SHIFT -->
           <div>
             <label for="gst-form-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-            <select id="gst-form-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="gst-form-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -2077,13 +2081,14 @@ export const ProductionView = {
           <!-- 23. SOAKING IN TEMPERATURE -->
           <div>
             <label for="gst-intemp" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING IN TEMPERATURE</label>
-            <input id="gst-intemp" name="soakingInTemp" type="text" value="2.5°C" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-intemp" name="soakingInTemp" type="text" value="2.5°C" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 24. SOAKING OUT TEMPERATURE -->
           <div>
             <label for="gst-outtemp" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING OUT TEMPERATURE</label>
-            <input id="gst-outtemp" name="soakingOutTemp" type="text" value="1.8°C" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gst-outtemp" name="soakingOutTemp" type="text" value="1.8°C" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -2157,10 +2162,14 @@ export const ProductionView = {
       title: `Edit Soaking Track Code: ${row.trackCode || row.trackId}`,
       size: 'xl',
       content: `
-        <form id="form-edit-soaking-track" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-soaking-track" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Soaking Track</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="est-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="est-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="est-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['DFL UNIT-5 (JPT)', 'DFL UNIT-3 (PSP)', 'DFL UNIT-4 (PND)', 'DFL UNIT-1 (VSP)', 'DFL UNIT-6 (JPT-II)', 'DFL UNIT-2 (KKD)'].map(p => `<option value="${p}" ${p === (row.plant || row.productionPlant) ? 'selected' : ''}>${p}</option>`).join('')}
             </select>
           </div>
@@ -2168,7 +2177,7 @@ export const ProductionView = {
           <div>
             <label for="est-arrival-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
             <div class="erp-date-wrapper">
-              <input id="est-arrival-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input id="est-arrival-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
           </div>
 
@@ -2180,120 +2189,121 @@ export const ProductionView = {
           <div>
             <label for="est-soak-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING DATE <span class="text-[#DE350B]">*</span></label>
             <div class="erp-date-wrapper">
-              <input id="est-soak-date" name="soakingDate" type="date" value="${row.soakingDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input id="est-soak-date" name="soakingDate" type="date" value="${row.soakingDate || ''}" class="erp-date-input w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
           </div>
 
           <div>
             <label for="est-start-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME <span class="text-[#DE350B]">*</span></label>
-            <input id="est-start-time" name="startTime" type="time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="est-start-time" name="startTime" type="time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="est-time-period" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TIME PERIOD <span class="text-[#DE350B]">*</span></label>
-            <select id="est-time-period" name="timePeriod" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="est-time-period" name="timePeriod" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['30 Mins', '45 Mins', '60 Mins', '75 Mins', '90 Mins'].map(t => `<option value="${t}" ${t === row.timePeriod ? 'selected' : ''}>${t}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-chemical" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL <span class="text-[#DE350B]">*</span></label>
-            <select id="est-chemical" name="chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="est-chemical" name="chemical" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Non-Phosphate Blend', 'Food Grade STPP (3%)', 'Fresh Raw (Untreated)', 'Citric Acid & Salt Blend', 'STPP Controlled Soak', 'Non-Phosphate Moisture Retainer'].map(c => `<option value="${c}" ${c === row.chemical ? 'selected' : ''}>${c}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-chem-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL QUANTITY(KGS) <span class="text-[#DE350B]">*</span></label>
-            <input id="est-chem-qty" name="chemicalQty" type="number" step="0.1" min="0" value="${row.chemicalQty ?? 15}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="est-chem-qty" name="chemicalQty" type="number" step="0.1" min="0" value="${row.chemicalQty ?? 15}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="est-salt-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SALT(KGS) <span class="text-[#DE350B]">*</span></label>
-            <input id="est-salt-qty" name="saltQty" type="number" step="0.1" min="0" value="${row.saltQty ?? 10}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="est-salt-qty" name="saltQty" type="number" step="0.1" min="0" value="${row.saltQty ?? 10}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="est-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="est-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-source-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE COUNT / IN COUNT</label>
-            <input id="est-source-count" name="sourceCount" type="text" value="${this.escape(row.sourceCount || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-source-count" name="sourceCount" type="text" value="${this.escape(row.sourceCount || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="est-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="est-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Vannamei (VM)', 'Black Tiger (BT)', 'Sea White', 'Scampi'].map(v => `<option value="${v}" ${v === row.variety ? 'selected' : ''}>${v}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <input id="est-grade" name="grade" type="text" value="${this.escape(row.grade || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-grade" name="grade" type="text" value="${this.escape(row.grade || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKINGTREATMENT <span class="text-[#DE350B]">*</span></label>
-            <select id="est-treatment" name="soakingTreatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="est-treatment" name="soakingTreatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Non-Phosphate', 'Food Grade STPP', 'Fresh Raw', 'Citric Acid & Salt', 'STPP Controlled'].map(t => `<option value="${t}" ${t === (row.treatment || row.soakingTreatment) ? 'selected' : ''}>${t}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE LIST</label>
-            <select id="est-line" name="lineList" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="est-line" name="lineList" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               ${['Line #1', 'Line #2', 'Line #3', 'Line #4'].map(l => `<option value="${l}" ${l === row.lineList ? 'selected' : ''}>${l}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-            <input id="est-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-incount" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN COUNT</label>
-            <input id="est-incount" name="inCount" type="number" value="${row.inCount ?? ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-incount" name="inCount" type="number" value="${row.inCount ?? ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-inqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN QUANTITY</label>
-            <input id="est-inqty" name="inQuantity" type="text" value="${this.escape(row.inQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-inqty" name="inQuantity" type="text" value="${this.escape(row.inQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-outcount" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT COUNT</label>
-            <input id="est-outcount" name="outCount" type="number" value="${row.outCount ?? ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-outcount" name="outCount" type="number" value="${row.outCount ?? ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-iceqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ICE QTY %</label>
-            <input id="est-iceqty" name="iceQtyPct" type="text" value="${this.escape(row.iceQtyPct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-iceqty" name="iceQtyPct" type="text" value="${this.escape(row.iceQtyPct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-waterqty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">WATER QTY %</label>
-            <input id="est-waterqty" name="waterQtyPct" type="text" value="${this.escape(row.waterQtyPct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-waterqty" name="waterQtyPct" type="text" value="${this.escape(row.waterQtyPct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-            <select id="est-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="est-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               ${['Shift A (Day)', 'Shift B (Evening)', 'Shift C (Night)'].map(s => `<option value="${s}" ${s === row.shift ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="est-intemp" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING IN TEMPERATURE</label>
-            <input id="est-intemp" name="soakingInTemp" type="text" value="${this.escape(row.soakingInTemp || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-intemp" name="soakingInTemp" type="text" value="${this.escape(row.soakingInTemp || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="est-outtemp" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOAKING OUT TEMPERATURE</label>
-            <input id="est-outtemp" name="soakingOutTemp" type="text" value="${this.escape(row.soakingOutTemp || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="est-outtemp" name="soakingOutTemp" type="text" value="${this.escape(row.soakingOutTemp || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -2377,11 +2387,10 @@ export const ProductionView = {
               </div>
               <div class="bg-white px-3 py-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs text-center">
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Out Temp</span>
-                <span class="font-mono font-bold text-xs text-[#0284C7]">${this.escape(row.soakingOutTemp || '-')}</span>
+                <span class="font-mono font-bold text-xs text-[#00A4B7]">${this.escape(row.soakingOutTemp || '-')}</span>
               </div>
             </div>
           </div>
-
           <!-- Section 1: Batch & Plant Identification -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
@@ -2407,7 +2416,6 @@ export const ProductionView = {
               </div>
             </div>
           </div>
-
           <!-- Section 2: Timing, Shifts & Line Allocation -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
@@ -2433,7 +2441,6 @@ export const ProductionView = {
               </div>
             </div>
           </div>
-
           <!-- Section 3: Chemical & Salt Formulations -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
@@ -2455,11 +2462,10 @@ export const ProductionView = {
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Soaking Treatment</span>
-                <span class="font-semibold text-[#00875A] text-xs block mt-0.5">${this.escape(row.treatment || row.soakingTreatment || '-')}</span>
+                <span class="font-semibold text-[#00A4B7] text-xs block mt-0.5">${this.escape(row.treatment || row.soakingTreatment || '-')}</span>
               </div>
             </div>
           </div>
-
           <!-- Section 4: Product Specifications & Yield -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
@@ -2497,11 +2503,10 @@ export const ProductionView = {
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Ice / Water Qty %</span>
-                <span class="font-mono font-semibold text-[#0284C7] text-xs block mt-0.5">${this.escape(row.iceQtyPct || '-')} / ${this.escape(row.waterQtyPct || '-')}</span>
+                <span class="font-mono font-semibold text-[#00A4B7] text-xs block mt-0.5">${this.escape(row.iceQtyPct || '-')} / ${this.escape(row.waterQtyPct || '-')}</span>
               </div>
             </div>
           </div>
-
           <!-- Section 5: Temperatures & Remarks -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
@@ -2589,7 +2594,7 @@ export const ProductionView = {
           <div id="freezetrack-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="fz-filter-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="fz-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -2602,17 +2607,17 @@ export const ProductionView = {
 
             <div>
               <label for="fz-filter-trackcode" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE</label>
-              <input type="text" id="fz-filter-trackcode" placeholder="e.g. TRK-FZ-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7] font-mono" />
+              <input type="text" id="fz-filter-trackcode" placeholder="e.g. TRK-FZ-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7] font-mono" />
             </div>
 
             <div>
               <label for="fz-filter-prod-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-              <input type="date" id="fz-filter-prod-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="fz-filter-prod-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
 
             <div>
               <label for="fz-filter-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="fz-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -2622,7 +2627,7 @@ export const ProductionView = {
 
             <div>
               <label for="fz-filter-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP</label>
-              <select id="fz-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Groups</option>
                 <option value="Group A">Group A</option>
                 <option value="Group B">Group B</option>
@@ -2632,7 +2637,7 @@ export const ProductionView = {
 
             <div>
               <label for="fz-filter-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY</label>
-              <select id="fz-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Categories</option>
                 <option value="Raw Frozen">Raw Frozen</option>
                 <option value="Blanched">Blanched</option>
@@ -2643,7 +2648,7 @@ export const ProductionView = {
 
             <div>
               <label for="fz-filter-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE NUMBER</label>
-              <select id="fz-filter-line" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-line" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Lines</option>
                 <option value="Line #1">Line #1</option>
                 <option value="Line #2">Line #2</option>
@@ -2654,7 +2659,7 @@ export const ProductionView = {
 
             <div>
               <label for="fz-filter-ab" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AB STATUS</label>
-              <select id="fz-filter-ab" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="fz-filter-ab" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All AB Statuses</option>
                 <option value="TESTED NEGATIVE">TESTED NEGATIVE</option>
                 <option value="CLEARED">CLEARED</option>
@@ -2936,11 +2941,15 @@ export const ProductionView = {
       title: 'Generate Freezing Track ID',
       size: 'xl',
       content: `
-        <form id="form-gen-freezing-track" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-gen-freezing-track" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Freezing Track Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <!-- 1. PRODUCTION PLANT * -->
           <div>
             <label for="gft-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
               <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
               <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -2953,31 +2962,31 @@ export const ProductionView = {
           <!-- 2. ARRIVAL DATE * -->
           <div>
             <label for="gft-arrival-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="gft-arrival-date" name="arrivalDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="gft-arrival-date" name="arrivalDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <!-- 3. TRACK CODE * -->
           <div>
             <label for="gft-trackcode" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE <span class="text-[#DE350B]">*</span></label>
-            <input id="gft-trackcode" name="trackCode" type="text" value="${defaultTrackCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#0284C7] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gft-trackcode" name="trackCode" type="text" value="${defaultTrackCode}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#0284C7] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 4. PRODUCTION DATE * -->
           <div>
             <label for="gft-prod-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="gft-prod-date" name="productionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="gft-prod-date" name="productionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <!-- 5. TUB NUMBER * -->
           <div>
             <label for="gft-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER <span class="text-[#DE350B]">*</span></label>
-            <input id="gft-tub" name="tubNumber" type="text" value="Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gft-tub" name="tubNumber" type="text" value="Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 6. GROUP * -->
           <div>
             <label for="gft-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Group A" selected>Group A</option>
               <option value="Group B">Group B</option>
               <option value="Group C">Group C</option>
@@ -2987,7 +2996,7 @@ export const ProductionView = {
           <!-- 7. SHIFT * -->
           <div>
             <label for="gft-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -2997,25 +3006,25 @@ export const ProductionView = {
           <!-- 8. START TIMER -->
           <div>
             <label for="gft-start-timer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIMER</label>
-            <input id="gft-start-timer" name="startTimer" type="text" value="08:00 AM" placeholder="e.g. 08:00 AM" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-start-timer" name="startTimer" type="text" value="08:00 AM" placeholder="e.g. 08:00 AM" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 9. END TIMER -->
           <div>
             <label for="gft-end-timer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">END TIMER</label>
-            <input id="gft-end-timer" name="endTimer" type="text" value="08:50 AM" placeholder="e.g. 08:50 AM" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-end-timer" name="endTimer" type="text" value="08:50 AM" placeholder="e.g. 08:50 AM" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 10. PO NUMBER -->
           <div>
             <label for="gft-po-number" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER</label>
-            <input id="gft-po-number" name="poNumber" type="text" value="PO-2026-8830" placeholder="e.g. PO-2026-8830" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-po-number" name="poNumber" type="text" value="PO-2026-8830" placeholder="e.g. PO-2026-8830" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 11. VARIETY * -->
           <div>
             <label for="gft-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Vannamei (VM)" selected>Vannamei (VM)</option>
               <option value="Black Tiger (BT)">Black Tiger (BT)</option>
               <option value="Sea White">Sea White</option>
@@ -3026,7 +3035,7 @@ export const ProductionView = {
           <!-- 12. PACKING TYPE * -->
           <div>
             <label for="gft-pack-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-pack-type" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-pack-type" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="IQF Polybag" selected>IQF Polybag</option>
               <option value="Block Frozen Carton">Block Frozen Carton</option>
               <option value="Pouch Pack">Pouch Pack</option>
@@ -3037,7 +3046,7 @@ export const ProductionView = {
           <!-- 13. PACKING STYLE * -->
           <div>
             <label for="gft-pack-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-pack-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-pack-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="10 x 1 Kg Pouch" selected>10 x 1 Kg Pouch</option>
               <option value="6 x 2 Kg Block">6 x 2 Kg Block</option>
               <option value="5 x 2 Kg Block">5 x 2 Kg Block</option>
@@ -3048,13 +3057,13 @@ export const ProductionView = {
           <!-- 14. GRADE -->
           <div>
             <label for="gft-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <input id="gft-grade" name="grade" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-grade" name="grade" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 15. FREEZING TYPE -->
           <div>
             <label for="gft-freeze-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-            <select id="gft-freeze-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="gft-freeze-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               <option value="IQF Tunnel" selected>IQF Tunnel</option>
               <option value="Plate Freezer (Block Frozen)">Plate Freezer (Block Frozen)</option>
               <option value="Spiral Freezer (IQF)">Spiral Freezer (IQF)</option>
@@ -3065,13 +3074,13 @@ export const ProductionView = {
           <!-- 16. GLAZE(%) -->
           <div>
             <label for="gft-glaze" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GLAZE(%)</label>
-            <input id="gft-glaze" name="glazePct" type="text" value="8%" placeholder="e.g. 8%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-glaze" name="glazePct" type="text" value="8%" placeholder="e.g. 8%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 17. TREATMENT -->
           <div>
             <label for="gft-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT</label>
-            <select id="gft-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="gft-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               <option value="Non-Phosphate" selected>Non-Phosphate</option>
               <option value="Food Grade STPP">Food Grade STPP</option>
               <option value="Fresh Raw">Fresh Raw</option>
@@ -3082,7 +3091,7 @@ export const ProductionView = {
           <!-- 18. PRODUCT CATEGORY * -->
           <div>
             <label for="gft-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Raw Frozen" selected>Raw Frozen</option>
               <option value="Blanched">Blanched</option>
               <option value="Cooked Peeled">Cooked Peeled</option>
@@ -3093,7 +3102,7 @@ export const ProductionView = {
           <!-- 19. AB STATUS * -->
           <div>
             <label for="gft-ab" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AB STATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-ab" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-ab" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="TESTED NEGATIVE" selected>TESTED NEGATIVE</option>
               <option value="CLEARED">CLEARED</option>
               <option value="PENDING LAB">PENDING LAB</option>
@@ -3103,7 +3112,7 @@ export const ProductionView = {
           <!-- 20. LINE NUMBER * -->
           <div>
             <label for="gft-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE NUMBER <span class="text-[#DE350B]">*</span></label>
-            <select id="gft-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="gft-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Line #1" selected>Line #1</option>
               <option value="Line #2">Line #2</option>
               <option value="Line #3">Line #3</option>
@@ -3114,19 +3123,20 @@ export const ProductionView = {
           <!-- 21. PRODUCTION SLABS * -->
           <div>
             <label for="gft-slabs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION SLABS <span class="text-[#DE350B]">*</span></label>
-            <input id="gft-slabs" name="productionSlabs" type="number" value="200" min="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="gft-slabs" name="productionSlabs" type="number" value="200" min="1" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 22. REJECTION WEIGHT -->
           <div>
             <label for="gft-rejection" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REJECTION WEIGHT</label>
-            <input id="gft-rejection" name="rejectionWeight" type="text" value="3.0 Kgs" placeholder="e.g. 3.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#DE350B] focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-rejection" name="rejectionWeight" type="text" value="3.0 Kgs" placeholder="e.g. 3.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#DE350B] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 23. REMARKS -->
           <div class="sm:col-span-2">
             <label for="gft-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="gft-remarks" name="remarks" type="text" value="Batch frozen compliant with operational SOP" placeholder="Operational notes, blast times or yield checks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="gft-remarks" name="remarks" type="text" value="Batch frozen compliant with operational SOP" placeholder="Operational notes, blast times or yield checks" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -3204,11 +3214,15 @@ export const ProductionView = {
       title: `Edit Freezing Track ID: ${row.trackCode || row.trackId}`,
       size: 'xl',
       content: `
-        <form id="form-edit-freezing-track" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-freezing-track" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Freezing Track</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <!-- 1. PRODUCTION PLANT * -->
           <div>
             <label for="eft-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['DFL UNIT-5 (JPT)', 'DFL UNIT-3 (PSP)', 'DFL UNIT-4 (PND)', 'DFL UNIT-1 (VSP)', 'DFL UNIT-6 (JPT-II)', 'DFL UNIT-2 (KKD)'].map(p => `<option value="${p}" ${p === row.productionPlant ? 'selected' : ''}>${p}</option>`).join('')}
             </select>
           </div>
@@ -3216,31 +3230,31 @@ export const ProductionView = {
           <!-- 2. ARRIVAL DATE * -->
           <div>
             <label for="eft-arrival-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="eft-arrival-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="eft-arrival-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <!-- 3. TRACK CODE * -->
           <div>
             <label for="eft-trackcode" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRACK CODE <span class="text-[#DE350B]">*</span></label>
-            <input id="eft-trackcode" name="trackCode" type="text" value="${this.escape(row.trackCode || row.trackId || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#0284C7] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eft-trackcode" name="trackCode" type="text" value="${this.escape(row.trackCode || row.trackId || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#0284C7] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 4. PRODUCTION DATE * -->
           <div>
             <label for="eft-prod-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="eft-prod-date" name="productionDate" type="date" value="${row.productionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="eft-prod-date" name="productionDate" type="date" value="${row.productionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <!-- 5. TUB NUMBER * -->
           <div>
             <label for="eft-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER <span class="text-[#DE350B]">*</span></label>
-            <input id="eft-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || row.tubNo || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eft-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || row.tubNo || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 6. GROUP * -->
           <div>
             <label for="eft-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Group A', 'Group B', 'Group C'].map(g => `<option value="${g}" ${g === row.group ? 'selected' : ''}>${g}</option>`).join('')}
             </select>
           </div>
@@ -3248,7 +3262,7 @@ export const ProductionView = {
           <!-- 7. SHIFT * -->
           <div>
             <label for="eft-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Shift A (Day)', 'Shift B (Evening)', 'Shift C (Night)'].map(s => `<option value="${s}" ${s === row.shift ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
@@ -3256,25 +3270,25 @@ export const ProductionView = {
           <!-- 8. START TIMER -->
           <div>
             <label for="eft-start-timer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIMER</label>
-            <input id="eft-start-timer" name="startTimer" type="text" value="${this.escape(row.startTimer || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-start-timer" name="startTimer" type="text" value="${this.escape(row.startTimer || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 9. END TIMER -->
           <div>
             <label for="eft-end-timer" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">END TIMER</label>
-            <input id="eft-end-timer" name="endTimer" type="text" value="${this.escape(row.endTimer || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-end-timer" name="endTimer" type="text" value="${this.escape(row.endTimer || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 10. PO NUMBER -->
           <div>
             <label for="eft-po-number" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER</label>
-            <input id="eft-po-number" name="poNumber" type="text" value="${this.escape(row.poNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-po-number" name="poNumber" type="text" value="${this.escape(row.poNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 11. VARIETY * -->
           <div>
             <label for="eft-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Vannamei (VM)', 'Black Tiger (BT)', 'Sea White', 'Scampi'].map(v => `<option value="${v}" ${v === row.variety ? 'selected' : ''}>${v}</option>`).join('')}
             </select>
           </div>
@@ -3282,7 +3296,7 @@ export const ProductionView = {
           <!-- 12. PACKING TYPE * -->
           <div>
             <label for="eft-pack-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-pack-type" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-pack-type" name="packingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['IQF Polybag', 'Block Frozen Carton', 'Pouch Pack', 'Bulk Pack'].map(pt => `<option value="${pt}" ${pt === row.packingType ? 'selected' : ''}>${pt}</option>`).join('')}
             </select>
           </div>
@@ -3290,7 +3304,7 @@ export const ProductionView = {
           <!-- 13. PACKING STYLE * -->
           <div>
             <label for="eft-pack-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-pack-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-pack-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['10 x 1 Kg Pouch', '6 x 2 Kg Block', '5 x 2 Kg Block', 'Master Carton 10 Kg'].map(ps => `<option value="${ps}" ${ps === row.packingStyle ? 'selected' : ''}>${ps}</option>`).join('')}
             </select>
           </div>
@@ -3298,13 +3312,13 @@ export const ProductionView = {
           <!-- 14. GRADE -->
           <div>
             <label for="eft-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-            <input id="eft-grade" name="grade" type="text" value="${this.escape(row.grade || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-grade" name="grade" type="text" value="${this.escape(row.grade || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 15. FREEZING TYPE -->
           <div>
             <label for="eft-freeze-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-            <select id="eft-freeze-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="eft-freeze-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               ${['IQF Tunnel', 'Plate Freezer (Block Frozen)', 'Spiral Freezer (IQF)', 'Blast Freezer'].map(ft => `<option value="${ft}" ${ft === row.freezingType ? 'selected' : ''}>${ft}</option>`).join('')}
             </select>
           </div>
@@ -3312,13 +3326,13 @@ export const ProductionView = {
           <!-- 16. GLAZE(%) -->
           <div>
             <label for="eft-glaze" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GLAZE(%)</label>
-            <input id="eft-glaze" name="glazePct" type="text" value="${this.escape(row.glazePct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-glaze" name="glazePct" type="text" value="${this.escape(row.glazePct || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 17. TREATMENT -->
           <div>
             <label for="eft-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT</label>
-            <select id="eft-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+            <select id="eft-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
               ${['Non-Phosphate', 'Food Grade STPP', 'Fresh Raw', 'Citric Acid & Salt'].map(t => `<option value="${t}" ${t === row.treatment ? 'selected' : ''}>${t}</option>`).join('')}
             </select>
           </div>
@@ -3326,7 +3340,7 @@ export const ProductionView = {
           <!-- 18. PRODUCT CATEGORY * -->
           <div>
             <label for="eft-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCT CATEGORY <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-category" name="productCategory" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Raw Frozen', 'Blanched', 'Cooked Peeled', 'Value Added'].map(c => `<option value="${c}" ${c === row.productCategory ? 'selected' : ''}>${c}</option>`).join('')}
             </select>
           </div>
@@ -3334,7 +3348,7 @@ export const ProductionView = {
           <!-- 19. AB STATUS * -->
           <div>
             <label for="eft-ab" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">AB STATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-ab" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-ab" name="abStatus" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['TESTED NEGATIVE', 'CLEARED', 'PENDING LAB'].map(a => `<option value="${a}" ${a === row.abStatus ? 'selected' : ''}>${a}</option>`).join('')}
             </select>
           </div>
@@ -3342,7 +3356,7 @@ export const ProductionView = {
           <!-- 20. LINE NUMBER * -->
           <div>
             <label for="eft-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE NUMBER <span class="text-[#DE350B]">*</span></label>
-            <select id="eft-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eft-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Line #1', 'Line #2', 'Line #3', 'Line #4'].map(l => `<option value="${l}" ${l === (row.lineNumber || row.line) ? 'selected' : ''}>${l}</option>`).join('')}
             </select>
           </div>
@@ -3350,19 +3364,20 @@ export const ProductionView = {
           <!-- 21. PRODUCTION SLABS * -->
           <div>
             <label for="eft-slabs" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION SLABS <span class="text-[#DE350B]">*</span></label>
-            <input id="eft-slabs" name="productionSlabs" type="number" value="${row.productionSlabs || row.slabs || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eft-slabs" name="productionSlabs" type="number" value="${row.productionSlabs || row.slabs || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <!-- 22. REJECTION WEIGHT -->
           <div>
             <label for="eft-rejection" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REJECTION WEIGHT</label>
-            <input id="eft-rejection" name="rejectionWeight" type="text" value="${this.escape(row.rejectionWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#DE350B] focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-rejection" name="rejectionWeight" type="text" value="${this.escape(row.rejectionWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono text-[#DE350B] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <!-- 23. REMARKS -->
           <div class="sm:col-span-2">
             <label for="eft-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="eft-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="eft-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -3414,9 +3429,9 @@ export const ProductionView = {
       content: `
         <div class="space-y-4 text-xs">
           <!-- Top Hero / Freezing Summary Card -->
-          <div class="bg-gradient-to-r from-[#F0FDF4] to-[#F8FAFC] p-4 rounded-xl border border-[#BBF7D0] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
+          <div class="bg-gradient-to-r from-[#F0F9FF] to-[#F8FAFC] p-4 rounded-xl border border-[#BAE6FD] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-[#00875A] text-white flex items-center justify-center font-bold shadow-xs">
+              <div class="w-10 h-10 rounded-xl bg-[#00A4B7] text-white flex items-center justify-center font-bold shadow-xs">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
               </div>
               <div>
@@ -3456,16 +3471,15 @@ export const ProductionView = {
               <div class="bg-white px-3 py-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs text-center">
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">AB Status</span>
                 <span class="font-mono font-bold text-xs ${
-                  row.abStatus === 'TESTED NEGATIVE' || row.abStatus === 'CLEARED' ? 'text-[#166534]' : 'text-[#92400E]'
+                  row.abStatus === 'TESTED NEGATIVE' || row.abStatus === 'CLEARED' ? 'text-[#006644]' : 'text-[#92400E]'
                 }">${this.escape(row.abStatus || '-')}</span>
               </div>
             </div>
           </div>
-
           <!-- Section 1: Primary Track & Facility Identification -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">1</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Batch &amp; Facility Identification</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5">
@@ -3495,11 +3509,10 @@ export const ProductionView = {
               </div>
             </div>
           </div>
-
           <!-- Section 2: Production Operations & Timers -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">2</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Production Operations, Lines &amp; Timers</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3.5">
@@ -3533,11 +3546,10 @@ export const ProductionView = {
               </div>
             </div>
           </div>
-
           <!-- Section 3: Product & Freezing Specifications -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">3</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Product &amp; Freezing Specifications</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5">
@@ -3563,15 +3575,14 @@ export const ProductionView = {
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Treatment</span>
-                <span class="font-semibold text-[#00875A] text-xs block mt-0.5">${this.escape(row.treatment || '-')}</span>
+                <span class="font-semibold text-[#00A4B7] text-xs block mt-0.5">${this.escape(row.treatment || '-')}</span>
               </div>
             </div>
           </div>
-
           <!-- Section 4: Packaging, Yield & Quality Audit -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">4</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">4</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Packaging, Yield &amp; Quality Audit</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5">
@@ -3601,13 +3612,13 @@ export const ProductionView = {
                   row.abStatus === 'TESTED NEGATIVE' || row.abStatus === 'CLEARED' ? 'text-[#166534]' : 'text-[#92400E]'
                 }">${this.escape(row.abStatus || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 5: Operational Remarks & Notes -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">5</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">5</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Operational Remarks &amp; Notes</h4>
             </div>
             <div class="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0]">
@@ -3681,7 +3692,7 @@ export const ProductionView = {
           <div id="yields-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="yd-filter-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES</label>
-              <select id="yd-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="yd-filter-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Species</option>
                 <option value="Vannamei">Vannamei</option>
                 <option value="Black Tiger">Black Tiger</option>
@@ -3692,12 +3703,12 @@ export const ProductionView = {
 
             <div>
               <label for="yd-filter-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <input type="text" id="yd-filter-variety" placeholder="e.g. Aquaculture, Sea Caught" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="yd-filter-variety" placeholder="e.g. Aquaculture, Sea Caught" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="yd-filter-type-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF PRODUCT</label>
-              <select id="yd-filter-type-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="yd-filter-type-product" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Product Types</option>
                 <option value="HLSO">HLSO</option>
                 <option value="PD">PD</option>
@@ -3710,17 +3721,17 @@ export const ProductionView = {
 
             <div>
               <label for="yd-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <input type="text" id="yd-filter-grade" placeholder="e.g. 31/40, 26/30, 16/20" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="yd-filter-grade" placeholder="e.g. 31/40, 26/30, 16/20" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="yd-filter-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT</label>
-              <input type="text" id="yd-filter-count" placeholder="e.g. 31-40 pcs/lb" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="yd-filter-count" placeholder="e.g. 31-40 pcs/lb" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="yd-filter-freezing" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="yd-filter-freezing" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="yd-filter-freezing" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Freezing Types</option>
                 <option value="IQF">IQF</option>
                 <option value="Block Frozen">Block Frozen</option>
@@ -3730,7 +3741,7 @@ export const ProductionView = {
 
             <div>
               <label for="yd-filter-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT</label>
-              <select id="yd-filter-treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="yd-filter-treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Treatments</option>
                 <option value="Non-Phosphate">Non-Phosphate</option>
                 <option value="Food Grade STPP">Food Grade STPP</option>
@@ -3741,12 +3752,12 @@ export const ProductionView = {
 
             <div>
               <label for="yd-filter-material" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF MATERIAL</label>
-              <input type="text" id="yd-filter-material" placeholder="e.g. Headless Shell-On" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="yd-filter-material" placeholder="e.g. Headless Shell-On" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="yd-filter-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS</label>
-              <select id="yd-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="yd-filter-status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Statuses</option>
                 <option value="Active">Active</option>
                 <option value="Pending Review">Pending Review</option>
@@ -3756,7 +3767,7 @@ export const ProductionView = {
 
             <div>
               <label for="yd-filter-search" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">KEYWORD SEARCH</label>
-              <input type="text" id="yd-filter-search" placeholder="Search any column..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="yd-filter-search" placeholder="Search any column..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- Search Button Slot -->
@@ -3951,10 +3962,14 @@ export const ProductionView = {
       title: 'Set Production Standard Yield',
       size: 'xl',
       content: `
-        <form id="form-set-yield" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-set-yield" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Production Yield Settings</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="sy-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES <span class="text-[#DE350B]">*</span></label>
-            <select id="sy-species" name="species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sy-species" name="species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Vannamei" selected>Vannamei</option>
               <option value="Black Tiger">Black Tiger</option>
               <option value="Asian Seabass">Asian Seabass</option>
@@ -3964,12 +3979,12 @@ export const ProductionView = {
 
           <div>
             <label for="sy-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <input id="sy-variety" name="variety" type="text" value="Aquaculture" placeholder="e.g. Aquaculture, Sea Caught" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sy-variety" name="variety" type="text" value="Aquaculture" placeholder="e.g. Aquaculture, Sea Caught" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sy-type-of-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF PRODUCT <span class="text-[#DE350B]">*</span></label>
-            <select id="sy-type-of-product" name="typeOfProduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sy-type-of-product" name="typeOfProduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="HLSO" selected>HLSO</option>
               <option value="PD">PD</option>
               <option value="PDTO">PDTO</option>
@@ -3981,17 +3996,17 @@ export const ProductionView = {
 
           <div>
             <label for="sy-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE <span class="text-[#DE350B]">*</span></label>
-            <input id="sy-grade" name="grade" type="text" value="31/40" placeholder="e.g. 31/40, 26/30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sy-grade" name="grade" type="text" value="31/40" placeholder="e.g. 31/40, 26/30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sy-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT <span class="text-[#DE350B]">*</span></label>
-            <input id="sy-count" name="count" type="text" value="31-40 pcs/lb" placeholder="e.g. 31-40 pcs/lb" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sy-count" name="count" type="text" value="31-40 pcs/lb" placeholder="e.g. 31-40 pcs/lb" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sy-freezing" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="sy-freezing" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sy-freezing" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="IQF" selected>IQF</option>
               <option value="Block Frozen">Block Frozen</option>
               <option value="Semi-IQF">Semi-IQF</option>
@@ -4000,7 +4015,7 @@ export const ProductionView = {
 
           <div>
             <label for="sy-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT <span class="text-[#DE350B]">*</span></label>
-            <select id="sy-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sy-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Non-Phosphate" selected>Non-Phosphate</option>
               <option value="Food Grade STPP">Food Grade STPP</option>
               <option value="Fresh Raw (Untreated)">Fresh Raw (Untreated)</option>
@@ -4010,21 +4025,22 @@ export const ProductionView = {
 
           <div>
             <label for="sy-material" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF MATERIAL <span class="text-[#DE350B]">*</span></label>
-            <input id="sy-material" name="typeOfMaterial" type="text" value="Headless Shell-On" placeholder="e.g. Headless Shell-On" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sy-material" name="typeOfMaterial" type="text" value="Headless Shell-On" placeholder="e.g. Headless Shell-On" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sy-yield" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YIELD % <span class="text-[#DE350B]">*</span></label>
-            <input id="sy-yield" name="yield" type="text" value="66.5%" placeholder="e.g. 66.5%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sy-yield" name="yield" type="text" value="66.5%" placeholder="e.g. 66.5%" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sy-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="sy-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sy-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Active" selected>Active</option>
               <option value="Pending Review">Pending Review</option>
               <option value="Inactive">Inactive</option>
             </select>
+          </div>
           </div>
         </form>
       `,
@@ -4078,65 +4094,70 @@ export const ProductionView = {
       title: `Edit Standard Yield: ${row.species} - ${row.variety}`,
       size: 'xl',
       content: `
-        <form id="form-edit-yield" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-yield" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Production Yield</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="ey-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SPECIES <span class="text-[#DE350B]">*</span></label>
-            <select id="ey-species" name="species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ey-species" name="species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Vannamei', 'Black Tiger', 'Asian Seabass', 'Scampi'].map(s => `<option value="${s}" ${s === row.species ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="ey-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <input id="ey-variety" name="variety" type="text" value="${this.escape(row.variety)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ey-variety" name="variety" type="text" value="${this.escape(row.variety)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ey-type-of-product" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF PRODUCT <span class="text-[#DE350B]">*</span></label>
-            <select id="ey-type-of-product" name="typeOfProduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ey-type-of-product" name="typeOfProduct" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['HLSO', 'PD', 'PDTO', 'HOSO', 'Fillet', 'Easy Peel'].map(tp => `<option value="${tp}" ${tp === (row.typeOfProduct || row.typeProduct) ? 'selected' : ''}>${tp}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="ey-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE <span class="text-[#DE350B]">*</span></label>
-            <input id="ey-grade" name="grade" type="text" value="${this.escape(row.grade)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ey-grade" name="grade" type="text" value="${this.escape(row.grade)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ey-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT <span class="text-[#DE350B]">*</span></label>
-            <input id="ey-count" name="count" type="text" value="${this.escape(row.count)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ey-count" name="count" type="text" value="${this.escape(row.count)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ey-freezing" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="ey-freezing" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ey-freezing" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['IQF', 'Block Frozen', 'Semi-IQF'].map(fz => `<option value="${fz}" ${fz === row.freezingType ? 'selected' : ''}>${fz}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="ey-treatment" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TREATMENT <span class="text-[#DE350B]">*</span></label>
-            <select id="ey-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ey-treatment" name="treatment" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Non-Phosphate', 'Food Grade STPP', 'Fresh Raw (Untreated)', 'Salt Treated'].map(trt => `<option value="${trt}" ${trt === row.treatment ? 'selected' : ''}>${trt}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="ey-material" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE OF MATERIAL <span class="text-[#DE350B]">*</span></label>
-            <input id="ey-material" name="typeOfMaterial" type="text" value="${this.escape(row.typeOfMaterial)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ey-material" name="typeOfMaterial" type="text" value="${this.escape(row.typeOfMaterial)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ey-yield" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">YIELD % <span class="text-[#DE350B]">*</span></label>
-            <input id="ey-yield" name="yield" type="text" value="${this.escape(row.yield)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ey-yield" name="yield" type="text" value="${this.escape(row.yield)}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ey-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="ey-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ey-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Active', 'Pending Review', 'Inactive'].map(st => `<option value="${st}" ${st === row.status ? 'selected' : ''}>${st}</option>`).join('')}
             </select>
+          </div>
           </div>
         </form>
       `,
@@ -4179,19 +4200,19 @@ export const ProductionView = {
       content: `
         <div class="space-y-4 text-xs">
           <!-- Hero Card -->
-          <div class="bg-gradient-to-r from-[#F0FDF4] to-[#F8FAFC] p-4 rounded-xl border border-[#BBF7D0] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
+          <div class="bg-gradient-to-r from-[#F0F9FF] to-[#F8FAFC] p-4 rounded-xl border border-[#BAE6FD] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-[#00875A] text-white flex items-center justify-center font-bold shadow-xs">
+              <div class="w-10 h-10 rounded-xl bg-[#00A4B7] text-white flex items-center justify-center font-bold shadow-xs">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
               </div>
               <div>
                 <div class="flex items-center gap-2 flex-wrap">
                   <span class="font-mono font-extrabold text-[#0F172A] text-base">${this.escape(row.species)} &bull; ${this.escape(row.variety)}</span>
                   <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold tracking-wide uppercase ${
-                    String(row.status).toUpperCase() === 'ACTIVE' ? 'bg-[#DCFCE7] text-[#166534] border border-[#86EFAC]' : 'bg-[#FEF3C7] text-[#92400E] border border-[#FCD34D]'
+                    String(row.status).toUpperCase() === 'ACTIVE' ? 'bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]' : 'bg-[#FEF3C7] text-[#92400E] border border-[#FCD34D]'
                   }">${this.escape(row.status || 'Active')}</span>
                   <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#EAE6FF] text-[#403294] border border-[#D3C7FF]">${this.escape(row.freezingType)}</span>
-                  <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#E0F2FE] text-[#0369A1] border border-[#BAE6FD]">${this.escape(row.treatment)}</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[#E0F2FE] text-[#00A4B7] border border-[#BAE6FD]">${this.escape(row.treatment)}</span>
                 </div>
                 <p class="text-[11px] text-[#64748B] mt-0.5 font-medium flex items-center gap-1.5 flex-wrap">
                   <span>Type of Product: <strong class="text-[#334155]">${this.escape(productType)}</strong></span>
@@ -4206,21 +4227,21 @@ export const ProductionView = {
             <div class="flex items-center gap-2">
               <div class="bg-white px-3 py-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs text-center">
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Standard Yield</span>
-                <span class="font-mono font-extrabold text-base text-[#00875A]">${this.escape(row.yield)}</span>
+                <span class="font-mono font-extrabold text-base text-[#00A4B7]">${this.escape(row.yield)}</span>
               </div>
             </div>
           </div>
 
           <!-- Section 1: Standard Yield Specifications -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">1</span>
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Standard Yield Benchmark Specifications</h4>
             </div>
-            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3.5">
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3.5 mt-3">
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">SPECIES</span>
-                <span class="font-bold text-[#0284C7] text-xs block mt-0.5">${this.escape(row.species)}</span>
+                <span class="font-bold text-[#00A4B7] text-xs block mt-0.5">${this.escape(row.species)}</span>
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">VARIETY</span>
@@ -4240,7 +4261,7 @@ export const ProductionView = {
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">FREEZING TYPE</span>
-                <span class="font-semibold text-[#0369A1] text-xs block mt-0.5">${this.escape(row.freezingType)}</span>
+                <span class="font-semibold text-[#00A4B7] text-xs block mt-0.5">${this.escape(row.freezingType)}</span>
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">TREATMENT</span>
@@ -4252,7 +4273,7 @@ export const ProductionView = {
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">YIELD %</span>
-                <span class="font-mono font-extrabold text-[#00875A] text-xs block mt-0.5">${this.escape(row.yield)}</span>
+                <span class="font-mono font-extrabold text-[#006644] text-xs block mt-0.5">${this.escape(row.yield)}</span>
               </div>
               <div>
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">STATUS</span>
@@ -4263,11 +4284,13 @@ export const ProductionView = {
 
           <!-- Section 2: Quality & Compliance Notes -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
-            <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">2</span>
+            <div class="flex items-center gap-2 border-b border-[#F1F5F9] pb-2">
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Benchmark &amp; Compliance Notes</h4>
             </div>
-            <p class="text-xs text-[#334155] leading-relaxed">${this.escape(row.remarks || 'Standard production yield target applied across all processing lines.')}</p>
+            <div class="mt-3">
+              <p class="text-xs text-[#334155] leading-relaxed">${this.escape(row.remarks || 'Standard production yield target applied across all processing lines.')}</p>
+            </div>
           </div>
         </div>
       `,
@@ -4332,17 +4355,17 @@ export const ProductionView = {
           <div id="soak-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="sk-op-arrival-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE</label>
-              <input type="date" id="sk-op-arrival-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="sk-op-arrival-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
 
             <div>
               <label for="sk-op-lot-code" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL/LOT CODE</label>
-              <input type="text" id="sk-op-lot-code" placeholder="e.g. LOT-SK-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="sk-op-lot-code" placeholder="e.g. LOT-SK-2026" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="sk-op-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT</label>
-              <select id="sk-op-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-op-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Production Plants</option>
                 <option value="DFL UNIT-5 (JPT)">DFL UNIT-5 (JPT)</option>
                 <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
@@ -4355,17 +4378,17 @@ export const ProductionView = {
 
             <div>
               <label for="sk-op-source-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE STATION</label>
-              <input type="text" id="sk-op-source-station" placeholder="e.g. Receiving Bay #2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="sk-op-source-station" placeholder="e.g. Receiving Bay #2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="sk-op-tx-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSACTION DATE</label>
-              <input type="date" id="sk-op-tx-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="sk-op-tx-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
 
             <div>
               <label for="sk-op-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT SHIFT</label>
-              <select id="sk-op-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]">
+              <select id="sk-op-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -4375,17 +4398,17 @@ export const ProductionView = {
 
             <div>
               <label for="sk-op-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-              <input type="text" id="sk-op-variety" placeholder="e.g. Vannamei, Black Tiger" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="sk-op-variety" placeholder="e.g. Vannamei, Black Tiger" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="sk-op-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-              <input type="text" id="sk-op-tub" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="sk-op-tub" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <div>
               <label for="sk-op-search" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">KEYWORD SEARCH</label>
-              <input type="text" id="sk-op-search" placeholder="Search any column..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+              <input type="text" id="sk-op-search" placeholder="Search any column..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
             </div>
 
             <!-- Search Button Slot -->
@@ -4612,10 +4635,14 @@ export const ProductionView = {
       title: 'Log Soaking Batch',
       size: 'xl',
       content: `
-        <form id="form-log-soaking" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-log-soaking" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Soaking Operation Log</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="sl-arr-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-arr-date" name="arrivalDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="sl-arr-date" name="arrivalDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
@@ -4625,7 +4652,7 @@ export const ProductionView = {
 
           <div>
             <label for="sl-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="sl-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sl-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="DFL UNIT-5 (JPT)" selected>DFL UNIT-5 (JPT)</option>
               <option value="DFL UNIT-3 (PSP)">DFL UNIT-3 (PSP)</option>
               <option value="DFL UNIT-4 (PND)">DFL UNIT-4 (PND)</option>
@@ -4637,17 +4664,17 @@ export const ProductionView = {
 
           <div>
             <label for="sl-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE STATION <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-station" name="sourceStation" type="text" value="Receiving Bay #2" placeholder="e.g. Receiving Bay #2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sl-station" name="sourceStation" type="text" value="Receiving Bay #2" placeholder="e.g. Receiving Bay #2" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sl-tx-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSACTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-tx-date" name="transactionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="sl-tx-date" name="transactionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
             <label for="sl-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="sl-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="sl-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -4656,62 +4683,63 @@ export const ProductionView = {
 
           <div>
             <label for="sl-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-time" name="startTime" type="time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sl-time" name="startTime" type="time" value="08:30" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sl-period" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TIME PERIOD <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-period" name="timePeriod" type="text" value="45 Mins" placeholder="e.g. 45 Mins" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sl-period" name="timePeriod" type="text" value="45 Mins" placeholder="e.g. 45 Mins" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sl-salt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SALT/KG <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-salt" name="saltPerKg" type="number" step="0.1" value="10.0" placeholder="e.g. 10.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sl-salt" name="saltPerKg" type="number" step="0.1" value="10.0" placeholder="e.g. 10.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sl-chem-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL QUANTITY <span class="text-[#DE350B]">*</span></label>
-            <input id="sl-chem-qty" name="chemicalQuantity" type="number" step="0.1" value="15.0" placeholder="e.g. 15.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="sl-chem-qty" name="chemicalQuantity" type="number" step="0.1" value="15.0" placeholder="e.g. 15.0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="sl-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-            <input id="sl-variety" name="variety" type="text" value="Vannamei (VM)" placeholder="e.g. Vannamei (VM)" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-variety" name="variety" type="text" value="Vannamei (VM)" placeholder="e.g. Vannamei (VM)" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-            <input id="sl-tub" name="tubNumber" type="text" value="Tub-01" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-tub" name="tubNumber" type="text" value="Tub-01" placeholder="e.g. Tub-01" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-src-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE COUNT</label>
-            <input id="sl-src-count" name="sourceCount" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-src-count" name="sourceCount" type="text" value="31/40" placeholder="e.g. 31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-in-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN COUNT</label>
-            <input id="sl-in-count" name="inCount" type="number" value="35" placeholder="e.g. 35" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-in-count" name="inCount" type="number" value="35" placeholder="e.g. 35" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-in-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN QUANTITY</label>
-            <input id="sl-in-qty" name="inQuantity" type="text" value="450.0 Kgs" placeholder="e.g. 450.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-in-qty" name="inQuantity" type="text" value="450.0 Kgs" placeholder="e.g. 450.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-out-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT COUNT</label>
-            <input id="sl-out-count" name="outCount" type="number" value="32" placeholder="e.g. 32" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-out-count" name="outCount" type="number" value="32" placeholder="e.g. 32" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="sl-out-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT QUANTITY</label>
-            <input id="sl-out-qty" name="outQuantity" type="text" value="472.5 Kgs" placeholder="e.g. 472.5 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-out-qty" name="outQuantity" type="text" value="472.5 Kgs" placeholder="e.g. 472.5 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div class="sm:col-span-3">
             <label for="sl-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="sl-remarks" name="remarks" type="text" value="Pre-chill water maintained at 1.8°C, optimal absorption" placeholder="Operational notes..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="sl-remarks" name="remarks" type="text" value="Pre-chill water maintained at 1.8°C, optimal absorption" placeholder="Operational notes..." class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -4773,10 +4801,14 @@ export const ProductionView = {
       title: `Edit Soaking Batch: ${row.arrivalLotCode || row.soakBatchNo}`,
       size: 'xl',
       content: `
-        <form id="form-edit-soaking-op" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-soaking-op" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Soaking Operation</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="esl-arr-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ARRIVAL DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-arr-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="esl-arr-date" name="arrivalDate" type="date" value="${row.arrivalDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
@@ -4786,86 +4818,87 @@ export const ProductionView = {
 
           <div>
             <label for="esl-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION PLANT <span class="text-[#DE350B]">*</span></label>
-            <select id="esl-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="esl-plant" name="productionPlant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['DFL UNIT-5 (JPT)', 'DFL UNIT-3 (PSP)', 'DFL UNIT-4 (PND)', 'DFL UNIT-1 (VSP)', 'DFL UNIT-6 (JPT-II)', 'DFL UNIT-2 (KKD)'].map(p => `<option value="${p}" ${p === row.productionPlant ? 'selected' : ''}>${p}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="esl-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE STATION <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-station" name="sourceStation" type="text" value="${this.escape(row.sourceStation || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esl-station" name="sourceStation" type="text" value="${this.escape(row.sourceStation || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esl-tx-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TRANSACTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-tx-date" name="transactionDate" type="date" value="${row.transactionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="esl-tx-date" name="transactionDate" type="date" value="${row.transactionDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
             <label for="esl-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SELECT SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="esl-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="esl-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Shift A (Day)', 'Shift B (Evening)', 'Shift C (Night)'].map(s => `<option value="${s}" ${s === row.shift ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="esl-time" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">START TIME <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-time" name="startTime" type="time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esl-time" name="startTime" type="time" value="${row.startTime || '08:30'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esl-period" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TIME PERIOD <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-period" name="timePeriod" type="text" value="${this.escape(row.timePeriod || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esl-period" name="timePeriod" type="text" value="${this.escape(row.timePeriod || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esl-salt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SALT/KG <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-salt" name="saltPerKg" type="number" step="0.1" value="${row.saltPerKg || '10.0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esl-salt" name="saltPerKg" type="number" step="0.1" value="${row.saltPerKg || '10.0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esl-chem-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CHEMICAL QUANTITY <span class="text-[#DE350B]">*</span></label>
-            <input id="esl-chem-qty" name="chemicalQuantity" type="number" step="0.1" value="${row.chemicalQuantity || '15.0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esl-chem-qty" name="chemicalQuantity" type="number" step="0.1" value="${row.chemicalQuantity || '15.0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esl-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY</label>
-            <input id="esl-variety" name="variety" type="text" value="${this.escape(row.variety || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-variety" name="variety" type="text" value="${this.escape(row.variety || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NUMBER</label>
-            <input id="esl-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-tub" name="tubNumber" type="text" value="${this.escape(row.tubNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-src-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SOURCE COUNT</label>
-            <input id="esl-src-count" name="sourceCount" type="text" value="${this.escape(row.sourceCount || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-src-count" name="sourceCount" type="text" value="${this.escape(row.sourceCount || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-in-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN COUNT</label>
-            <input id="esl-in-count" name="inCount" type="number" value="${row.inCount || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-in-count" name="inCount" type="number" value="${row.inCount || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-in-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN QUANTITY</label>
-            <input id="esl-in-qty" name="inQuantity" type="text" value="${this.escape(row.inQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-in-qty" name="inQuantity" type="text" value="${this.escape(row.inQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-out-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT COUNT</label>
-            <input id="esl-out-count" name="outCount" type="number" value="${row.outCount || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-out-count" name="outCount" type="number" value="${row.outCount || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div>
             <label for="esl-out-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OUT QUANTITY</label>
-            <input id="esl-out-qty" name="outQuantity" type="text" value="${this.escape(row.outQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-out-qty" name="outQuantity" type="text" value="${this.escape(row.outQuantity || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" />
           </div>
 
           <div class="sm:col-span-3">
             <label for="esl-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="esl-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="esl-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -4939,7 +4972,7 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Out Quantity</span>
                 <span class="font-mono font-bold text-xs text-[#00875A]">${this.escape(row.outQuantity || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Detailed Log Parameters -->
@@ -5017,7 +5050,7 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Out Quantity</span>
                 <span class="font-mono font-bold text-[#00875A] text-xs block mt-0.5">${this.escape(row.outQuantity || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Remarks -->
@@ -5086,7 +5119,7 @@ export const ProductionView = {
           <div id="soakv2-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="sk2-filter-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ALL STATIONS</label>
-              <select id="sk2-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="sk2-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL" selected>All Stations</option>
                 <option value="Station #1">Station #1</option>
                 <option value="Station #2">Station #2</option>
@@ -5098,7 +5131,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk2-filter-month" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">OCTOBER</label>
-              <select id="sk2-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="sk2-filter-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Months</option>
                 <option value="01">January</option>
                 <option value="02">February</option>
@@ -5117,7 +5150,7 @@ export const ProductionView = {
 
             <div>
               <label for="sk2-filter-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">2026</label>
-              <select id="sk2-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="sk2-filter-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Years</option>
                 <option value="2024">2024</option>
                 <option value="2025">2025</option>
@@ -5250,7 +5283,11 @@ export const ProductionView = {
       title: `Edit Soaking Lot (V2): ${row.lot || row.lotCode}`,
       size: 'xl',
       content: `
-        <form id="form-edit-soak-v2" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+        <form id="form-edit-soak-v2" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit Soaking Process</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           <div>
             <label for="esk2-id" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">ID</label>
             <input id="esk2-id" name="id" type="text" value="${row.id != null ? row.id : ''}" readonly class="w-full text-xs px-2.5 py-1.5 bg-[#F4F5F7] border border-[#DFE1E6] rounded font-mono font-bold text-[#5E6C84] focus:outline-none" />
@@ -5263,38 +5300,39 @@ export const ProductionView = {
 
           <div>
             <label for="esk2-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">RM DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="esk2-date" name="rmDate" type="date" value="${row.rmDate || row.date || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="esk2-date" name="rmDate" type="date" value="${row.rmDate || row.date || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
             <label for="esk2-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATION <span class="text-[#DE350B]">*</span></label>
-            <select id="esk2-station" name="station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="esk2-station" name="station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Station #1', 'Station #2', 'Station #3', 'Station #4', 'Station #5'].map(s => `<option value="${s}" ${s === row.station ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="esk2-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="esk2-type" name="type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="esk2-type" name="type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['HLSO', 'PD', 'PDTO', 'HOSO', 'EZ Peel', 'PUD'].map(t => `<option value="${t}" ${t === (row.type || row.variety) ? 'selected' : ''}>${t}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="esk2-in-qty" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">IN QTY (KGS) <span class="text-[#DE350B]">*</span></label>
-            <input id="esk2-in-qty" name="inQty" type="text" value="${this.escape(row.inQty || row.inwardWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="esk2-in-qty" name="inQty" type="text" value="${this.escape(row.inQty || row.inwardWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="esk2-status" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">STATUS <span class="text-[#DE350B]">*</span></label>
-            <select id="esk2-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="esk2-status" name="status" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['APPROVED', 'IN_PROCESS'].map(st => `<option value="${st}" ${st === row.status ? 'selected' : ''}>${st}</option>`).join('')}
             </select>
           </div>
 
           <div class="sm:col-span-2">
             <label for="esk2-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">REMARKS</label>
-            <input id="esk2-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="esk2-remarks" name="remarks" type="text" value="${this.escape(row.remarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -5342,9 +5380,9 @@ export const ProductionView = {
       content: `
         <div class="space-y-4 text-xs">
           <!-- Hero Card -->
-          <div class="bg-gradient-to-r from-[#F0FDF4] to-[#F8FAFC] p-4 rounded-xl border border-[#BBF7D0] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
+          <div class="bg-gradient-to-r from-[#F0F9FF] to-[#F8FAFC] p-4 rounded-xl border border-[#BAE6FD] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-[#00875A] text-white flex items-center justify-center font-bold shadow-xs">
+              <div class="w-10 h-10 rounded-xl bg-[#00A4B7] text-white flex items-center justify-center font-bold shadow-xs">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
               </div>
               <div>
@@ -5379,13 +5417,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Net Gain</span>
                 <span class="font-mono font-extrabold text-sm text-[#00875A]">${this.escape(row.netGainPct || '0%')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Soaking & Station Specifications -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">1</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Soaking &amp; Station Specifications</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
@@ -5405,13 +5443,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">In Qty (Kgs)</span>
                 <span class="font-mono font-bold text-[#172B4D] text-xs block mt-0.5">${this.escape(row.inQty || row.inwardWeight)}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Chemical Formulation & Physics -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">2</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Chemical Dosing &amp; Bath Physics</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
@@ -5431,13 +5469,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Solution pH</span>
                 <span class="font-mono font-bold text-[#403294] text-xs block mt-0.5">${this.escape(row.phLevel || '7.2 pH')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Notes & Supervision -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">3</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Lot Supervision &amp; Notes</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
@@ -5522,12 +5560,12 @@ export const ProductionView = {
           <div id="fzstore-top-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs transition-all duration-200" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
             <div>
               <label for="fzs-filter-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE</label>
-              <input type="date" id="fzs-filter-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
+              <input type="date" id="fzs-filter-date" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" onclick="this.showPicker ? this.showPicker() : this.focus()" />
             </div>
 
             <div>
               <label for="fzs-filter-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NAME OF STATION</label>
-              <select id="fzs-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fzs-filter-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Stations</option>
                 <option value="Station #1">Station #1</option>
                 <option value="Station #2">Station #2</option>
@@ -5539,7 +5577,7 @@ export const ProductionView = {
 
             <div>
               <label for="fzs-filter-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE</label>
-              <select id="fzs-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fzs-filter-grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Grades</option>
                 <option value="11/15">11/15</option>
                 <option value="16/20">16/20</option>
@@ -5552,7 +5590,7 @@ export const ProductionView = {
 
             <div>
               <label for="fzs-filter-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE</label>
-              <select id="fzs-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fzs-filter-type" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Freezing Types</option>
                 <option value="IQF">IQF</option>
                 <option value="Block Frozen">Block Frozen</option>
@@ -5563,7 +5601,7 @@ export const ProductionView = {
 
             <div>
               <label for="fzs-filter-brand" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BRAND</label>
-              <select id="fzs-filter-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fzs-filter-brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Brands</option>
                 <option value="Devi Gold">Devi Gold</option>
                 <option value="Ocean Crown">Ocean Crown</option>
@@ -5575,7 +5613,7 @@ export const ProductionView = {
 
             <div>
               <label for="fzs-filter-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT</label>
-              <select id="fzs-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]">
+              <select id="fzs-filter-shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]">
                 <option value="ALL">All Shifts</option>
                 <option value="Shift A (Day)">Shift A (Day)</option>
                 <option value="Shift B (Evening)">Shift B (Evening)</option>
@@ -5738,15 +5776,19 @@ export const ProductionView = {
       title: 'Add IQF / Freezing Report',
       size: 'xl',
       content: `
-        <form id="form-add-iqf-report" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-add-iqf-report" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">IQF Freezing Report Information</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="ir-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-date" name="productionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="ir-date" name="productionDate" type="date" value="${today}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
             <label for="ir-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NAME OF STATION <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-station" name="stationName" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-station" name="stationName" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Station #1" selected>Station #1</option>
               <option value="Station #2">Station #2</option>
               <option value="Station #3">Station #3</option>
@@ -5757,7 +5799,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-carton-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DUMMY/MASTER CARTONS <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-carton-type" name="cartonType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-carton-type" name="cartonType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Master Cartons" selected>Master Cartons</option>
               <option value="Dummy Cartons">Dummy Cartons</option>
             </select>
@@ -5765,12 +5807,12 @@ export const ProductionView = {
 
           <div>
             <label for="ir-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-po" name="poNumber" type="text" value="PO-2026-${4400 + nextSeq}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-po" name="poNumber" type="text" value="PO-2026-${4400 + nextSeq}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Vannamei (VM)" selected>Vannamei (VM)</option>
               <option value="Black Tiger (BT)">Black Tiger (BT)</option>
               <option value="Sea White">Sea White</option>
@@ -5780,7 +5822,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-freezing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-freezing-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-freezing-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="IQF" selected>IQF</option>
               <option value="Block Frozen">Block Frozen</option>
               <option value="Semi-IQF">Semi-IQF</option>
@@ -5790,7 +5832,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Group A" selected>Group A</option>
               <option value="Group B">Group B</option>
               <option value="Group C">Group C</option>
@@ -5800,12 +5842,12 @@ export const ProductionView = {
 
           <div>
             <label for="ir-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NO <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-tub" name="tubNo" type="text" value="TUB-${100 + nextSeq}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-tub" name="tubNo" type="text" value="TUB-${100 + nextSeq}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-brand" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BRAND <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-brand" name="brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-brand" name="brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Devi Gold" selected>Devi Gold</option>
               <option value="Ocean Crown">Ocean Crown</option>
               <option value="Blue Wave">Blue Wave</option>
@@ -5816,17 +5858,17 @@ export const ProductionView = {
 
           <div>
             <label for="ir-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-count" name="count" type="text" value="31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-count" name="count" type="text" value="31/40" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-cartons" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NO.OF.CARTONS <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-cartons" name="noOfCartons" type="number" min="1" value="48" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-cartons" name="noOfCartons" type="number" min="1" value="48" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="11/15">11/15</option>
               <option value="16/20">16/20</option>
               <option value="21/25">21/25</option>
@@ -5838,7 +5880,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="10x1kg Net" selected>10x1kg Net</option>
               <option value="6x2kg Block">6x2kg Block</option>
               <option value="5x2kg IQF Poly">5x2kg IQF Poly</option>
@@ -5848,17 +5890,17 @@ export const ProductionView = {
 
           <div>
             <label for="ir-net-wt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NET WEIGHT <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-net-wt" name="netWeight" type="text" value="480.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-net-wt" name="netWeight" type="text" value="480.0 Kgs" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-loose" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOOSE BOXES <span class="text-[#DE350B]">*</span></label>
-            <input id="ir-loose" name="looseBoxes" type="number" min="0" value="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="ir-loose" name="looseBoxes" type="number" min="0" value="0" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="ir-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Shift A (Day)" selected>Shift A (Day)</option>
               <option value="Shift B (Evening)">Shift B (Evening)</option>
               <option value="Shift C (Night)">Shift C (Night)</option>
@@ -5867,7 +5909,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CATEGORY <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-category" name="category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-category" name="category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Raw" selected>Raw</option>
               <option value="Cooked">Cooked</option>
               <option value="Blanched">Blanched</option>
@@ -5877,7 +5919,7 @@ export const ProductionView = {
 
           <div>
             <label for="ir-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE NUMBER <span class="text-[#DE350B]">*</span></label>
-            <select id="ir-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="ir-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               <option value="Line #1" selected>Line #1</option>
               <option value="Line #2">Line #2</option>
               <option value="Line #3">Line #3</option>
@@ -5887,7 +5929,8 @@ export const ProductionView = {
 
           <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
             <label for="ir-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE REMARKS</label>
-            <input id="ir-remarks" name="lineRemarks" type="text" value="Glaze uniform, exit temp compliant, transferred to chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="ir-remarks" name="lineRemarks" type="text" value="Glaze uniform, exit temp compliant, transferred to chamber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -5953,7 +5996,11 @@ export const ProductionView = {
       title: `Edit IQF Freezing Report: ${row.lotNo || row.batchNo}`,
       size: 'xl',
       content: `
-        <form id="form-edit-iqf-report" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
+        <form id="form-edit-iqf-report" class="space-y-4 text-xs">
+          <div class="flex items-center justify-between pb-2 border-b border-[#DFE1E6]">
+            <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Edit IQF Freezing Report</h4>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-xs">
           <div>
             <label for="eir-lot" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOT NO</label>
             <input id="eir-lot" name="lotNo" type="text" value="${row.lotNo || row.batchNo}" readonly class="w-full text-xs px-2.5 py-1.5 bg-[#F4F5F7] border border-[#DFE1E6] rounded font-mono font-bold text-[#0284C7] focus:outline-none" />
@@ -5961,119 +6008,120 @@ export const ProductionView = {
 
           <div>
             <label for="eir-date" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PRODUCTION DATE <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-date" name="productionDate" type="date" value="${row.productionDate || row.reportDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
+            <input id="eir-date" name="productionDate" type="date" value="${row.productionDate || row.reportDate || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" required onclick="this.showPicker ? this.showPicker() : this.focus()" />
           </div>
 
           <div>
             <label for="eir-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NAME OF STATION <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-station" name="stationName" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-station" name="stationName" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Station #1', 'Station #2', 'Station #3', 'Station #4', 'Station #5'].map(s => `<option value="${s}" ${s === row.stationName ? 'selected' : ''}>${s}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-carton-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">DUMMY/MASTER CARTONS <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-carton-type" name="cartonType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-carton-type" name="cartonType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Master Cartons', 'Dummy Cartons'].map(c => `<option value="${c}" ${c === row.cartonType ? 'selected' : ''}>${c}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PO NUMBER <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-po" name="poNumber" type="text" value="${this.escape(row.poNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-po" name="poNumber" type="text" value="${this.escape(row.poNumber || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-variety" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">VARIETY <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-variety" name="variety" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Vannamei (VM)', 'Black Tiger (BT)', 'Sea White', 'Scampi'].map(v => `<option value="${v}" ${v === row.variety ? 'selected' : ''}>${v}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-freezing-type" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">FREEZING TYPE <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-freezing-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-freezing-type" name="freezingType" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['IQF', 'Block Frozen', 'Semi-IQF', 'Blast Frozen'].map(ft => `<option value="${ft}" ${ft === row.freezingType ? 'selected' : ''}>${ft}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-group" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GROUP <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-group" name="group" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Group A', 'Group B', 'Group C', 'Group D'].map(g => `<option value="${g}" ${g === row.group ? 'selected' : ''}>${g}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-tub" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">TUB NO <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-tub" name="tubNo" type="text" value="${this.escape(row.tubNo || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-tub" name="tubNo" type="text" value="${this.escape(row.tubNo || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-semibold focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-brand" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">BRAND <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-brand" name="brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-brand" name="brand" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Devi Gold', 'Ocean Crown', 'Blue Wave', 'Sea Pearl', 'Royal Harvest'].map(b => `<option value="${b}" ${b === row.brand ? 'selected' : ''}>${b}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-count" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">COUNT <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-count" name="count" type="text" value="${this.escape(row.count || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-count" name="count" type="text" value="${this.escape(row.count || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-cartons" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NO.OF.CARTONS <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-cartons" name="noOfCartons" type="number" min="1" value="${row.noOfCartons || row.mcs || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-cartons" name="noOfCartons" type="number" min="1" value="${row.noOfCartons || row.mcs || ''}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#00875A] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-grade" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">GRADE <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-grade" name="grade" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['11/15', '16/20', '21/25', '26/30', '31/40', '41/50'].map(gr => `<option value="${gr}" ${gr === row.grade ? 'selected' : ''}>${gr}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-style" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">PACKING STYLE <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-style" name="packingStyle" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['10x1kg Net', '6x2kg Block', '5x2kg IQF Poly', '10x2lb Pouch'].map(ps => `<option value="${ps}" ${ps === row.packingStyle ? 'selected' : ''}>${ps}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-net-wt" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">NET WEIGHT <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-net-wt" name="netWeight" type="text" value="${this.escape(row.netWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-net-wt" name="netWeight" type="text" value="${this.escape(row.netWeight || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono font-bold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-loose" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LOOSE BOXES <span class="text-[#DE350B]">*</span></label>
-            <input id="eir-loose" name="looseBoxes" type="number" min="0" value="${row.looseBoxes != null ? row.looseBoxes : '0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#0284C7]" required />
+            <input id="eir-loose" name="looseBoxes" type="number" min="0" value="${row.looseBoxes != null ? row.looseBoxes : '0'}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-mono focus:outline-none focus:border-[#00A4B7]" required />
           </div>
 
           <div>
             <label for="eir-shift" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">SHIFT <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-shift" name="shift" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Shift A (Day)', 'Shift B (Evening)', 'Shift C (Night)'].map(sh => `<option value="${sh}" ${sh === row.shift ? 'selected' : ''}>${sh}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-category" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">CATEGORY <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-category" name="category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-category" name="category" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Raw', 'Cooked', 'Blanched', 'Breaded'].map(cat => `<option value="${cat}" ${cat === row.category ? 'selected' : ''}>${cat}</option>`).join('')}
             </select>
           </div>
 
           <div>
             <label for="eir-line" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE NUMBER <span class="text-[#DE350B]">*</span></label>
-            <select id="eir-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#0284C7]" required>
+            <select id="eir-line" name="lineNumber" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7]" required>
               ${['Line #1', 'Line #2', 'Line #3', 'Line #4'].map(ln => `<option value="${ln}" ${ln === row.lineNumber ? 'selected' : ''}>${ln}</option>`).join('')}
             </select>
           </div>
 
           <div class="sm:col-span-2 md:col-span-3 lg:col-span-4">
             <label for="eir-remarks" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-0">LINE REMARKS</label>
-            <input id="eir-remarks" name="lineRemarks" type="text" value="${this.escape(row.lineRemarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#0284C7]" />
+            <input id="eir-remarks" name="lineRemarks" type="text" value="${this.escape(row.lineRemarks || '')}" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded focus:outline-none focus:border-[#00A4B7]" />
+          </div>
           </div>
         </form>
       `,
@@ -6133,9 +6181,9 @@ export const ProductionView = {
       content: `
         <div class="space-y-4 text-xs">
           <!-- Hero Card -->
-          <div class="bg-gradient-to-r from-[#F0FDF4] to-[#F8FAFC] p-4 rounded-xl border border-[#BBF7D0] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
+          <div class="bg-gradient-to-r from-[#F0F9FF] to-[#F8FAFC] p-4 rounded-xl border border-[#BAE6FD] flex flex-wrap items-center justify-between gap-3 shadow-2xs">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-xl bg-[#00875A] text-white flex items-center justify-center font-bold shadow-xs">
+              <div class="w-10 h-10 rounded-xl bg-[#00A4B7] text-white flex items-center justify-center font-bold shadow-xs">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
               </div>
               <div>
@@ -6171,13 +6219,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Net Wt</span>
                 <span class="font-mono font-bold text-xs text-[#0F172A]">${this.escape(row.netWeight || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 1: Production & Station Information -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">1</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">1</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Production &amp; Station Allocation</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5">
@@ -6205,13 +6253,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Tub No</span>
                 <span class="font-mono font-semibold text-[#00875A] text-xs block mt-0.5">${this.escape(row.tubNo || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 2: Product & Packaging Specifications -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">2</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">2</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Product &amp; Packaging Specifications</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
@@ -6247,13 +6295,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">Dummy / Master Cartons</span>
                 <span class="font-semibold text-[#172B4D] text-xs block mt-0.5">${this.escape(row.cartonType || 'Master Cartons')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 3: Quantity & Weights -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">3</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">3</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity &amp; Weight Breakdown</h4>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
@@ -6273,13 +6321,13 @@ export const ProductionView = {
                 <span class="text-[10px] font-bold text-[#64748B] uppercase tracking-wider block">PO Number</span>
                 <span class="font-mono text-xs font-semibold text-[#403294] block mt-0.5">${this.escape(row.poNumber || '-')}</span>
               </div>
-            </div>
+          </div>
           </div>
 
           <!-- Section 4: Line Remarks -->
           <div class="bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-2xs">
             <div class="flex items-center gap-2 border-b border-[#F1F5F9]">
-              <span class="w-6 h-6 rounded-md bg-[#DCFCE7] text-[#166534] flex items-center justify-center font-bold text-xs">4</span>
+              <span class="w-6 h-6 rounded-md bg-[#E0F2FE] text-[#00A4B7] flex items-center justify-center font-bold text-xs">4</span>
               <h4 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Line Remarks</h4>
             </div>
             <p class="text-xs text-[#334155] leading-relaxed">${this.escape(row.lineRemarks || 'No remarks recorded for this freezing intake lot.')}</p>
