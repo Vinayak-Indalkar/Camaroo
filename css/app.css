@@ -3896,6 +3896,17 @@ table.erp-table tbody td:not(.sticky-action-col),
 table.erp-table tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]),
 .data-table-container table tbody td:not(.sticky-action-col) > span:not([class*="rounded-full"]):not([class*="status-badge"]):not([class*="lozenge"]) {
   font-weight: 400 !important;
+  white-space: nowrap !important;
+}
+
+.erp-table tbody td .flex-col,
+.dt-table-scroll tbody td .flex-col,
+table.erp-table tbody td .flex-col,
+.data-table-container table tbody td .flex-col {
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 6px !important;
+  white-space: nowrap !important;
 }
 
 /* 8. Modal Table Action / Remove Buttons - Circular 32x32 Delete Action */

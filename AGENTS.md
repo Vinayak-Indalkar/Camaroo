@@ -88,6 +88,7 @@ All screens, views, components, and user workflows MUST strictly conform to the 
 - Always construct using `new DataTable({...})`.
 - **Title**: `${sectionTitle} (${recordCount})`
 - **Cell Font Size & Weight Standard**: Strictly 13px regular font (`text-[13px] font-normal text-[#172B4D] whitespace-nowrap` for standard/text cells, `text-right font-mono font-normal text-[13px] text-[#172B4D] whitespace-nowrap` for amounts and numbers) across all data tables and staged preview tables in the application.
+- **Single-Line Cells Only**: Every DataTable cell must render on a single horizontal line (`whitespace-nowrap`); never use `flex-col` or stacked two-line sub-labels inside table cells.
 - **Toolbar**: Column visibility dropdown, Export menu (Excel, CSV, PDF), quick search.
 - **Selection**: When selection is needed, set `selectable: true` and `showSelectedCount: false` so that popup count banners are suppressed.
 - **Action Column**:

@@ -1830,12 +1830,7 @@ export const SettingsView = {
             const roleName = roleObj ? roleObj.name : val;
             const roleCode = roleObj ? roleObj.code : (row.roleCode || '');
 
-            return `
-              <div>
-                <span class="font-bold text-xs text-[#172B4D] block truncate">${this.escape(roleName)}</span>
-                ${roleCode ? `<span class="font-mono text-[10.5px] font-semibold text-[#00A4B7] block mt-0.5">${this.escape(roleCode)}</span>` : ''}
-              </div>
-            `;
+            return `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${this.escape(roleName)}${roleCode ? ` (${this.escape(roleCode)})` : ''}</span>`;
           }
         },
         {

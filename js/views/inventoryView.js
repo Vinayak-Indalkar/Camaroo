@@ -1198,12 +1198,7 @@ export const InventoryView = {
             field: 'docNo',
             header: 'Doc No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col cursor-pointer" title="Click to view full indent details">
-                <span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline whitespace-nowrap">${v}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.department} (${r.items?.length || 0} items)</span>
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:underline cursor-pointer whitespace-nowrap" title="Click to view full indent details">${v}</span>`
           },
           // 3. Date
           {
@@ -1970,12 +1965,7 @@ export const InventoryView = {
             field: 'supplier',
             header: 'Supplier',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.paymentTerms} • ${r.freightType}</span>
-              </div>
-            `
+            render: (v) => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || '-'}</span>`
           }
         ],
         onRowClick: (row) => {
@@ -2887,12 +2877,7 @@ export const InventoryView = {
             field: 'supplier',
             header: 'Vendor',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.freightType || 'Standard'} • ${r.status || 'Received'}</span>
-              </div>
-            `
+            render: (v) => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || '-'}</span>`
           },
           // 3. Date
           {
@@ -2913,12 +2898,7 @@ export const InventoryView = {
             field: 'invoiceNumber',
             header: 'Invoice No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v || '-'}</span>
-                <span class="text-[10px] text-[#5E6C84] font-mono">Inv Dt: ${r.invoiceDate || '-'}</span>
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || '-'}</span>`
           },
           // 6. Code
           {
@@ -4756,12 +4736,7 @@ export const InventoryView = {
             field: 'docNo',
             header: 'Doc No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#172B4D] hover:text-[#00A4B7] cursor-pointer">${v || r.piNumber || '-'}</span>
-                <span class="text-[13px] text-[#5E6C84] truncate max-w-[200px]">${r.consignee || r.supplierName || ''}</span>
-              </div>
-            `
+            render: (v, r) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || r.piNumber || '-'}</span>`
           },
           {
             field: 'date',
@@ -5727,12 +5702,7 @@ export const InventoryView = {
             field: 'docNo',
             header: 'Doc No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>
-                ${r.subject ? `<span class="text-[10px] text-[#5E6C84] truncate max-w-[200px]">${r.subject}</span>` : ''}
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>`
           },
           {
             field: 'date',
@@ -5744,12 +5714,7 @@ export const InventoryView = {
             field: 'supplier',
             header: 'Supplier',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v || r.vendorAccount || '-'}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.paymentTerms || ''} ${r.freightType ? '• ' + r.freightType : ''}</span>
-              </div>
-            `
+            render: (v, r) => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || r.vendorAccount || '-'}</span>`
           },
           {
             field: 'status',
@@ -6950,12 +6915,7 @@ export const InventoryView = {
             field: 'docNo',
             header: 'Doc No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>
-                ${r.narration ? `<span class="text-[10px] text-[#5E6C84] truncate max-w-[200px]">${r.narration}</span>` : ''}
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>`
           },
           {
             field: 'date',
@@ -6967,12 +6927,7 @@ export const InventoryView = {
             field: 'vendor',
             header: 'Vendor',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v || r.vendorAccount || r.supplier || '-'}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.freightType || ''}</span>
-              </div>
-            `
+            render: (v, r) => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || r.vendorAccount || r.supplier || '-'}</span>`
           },
           {
             field: 'invoiceNumber',
@@ -8243,12 +8198,7 @@ export const InventoryView = {
             field: 'docNo',
             header: 'Doc No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>
-                ${r.proNumber ? `<span class="text-[10px] text-[#5E6C84]">PRO: ${r.proNumber}</span>` : ''}
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:text-[#00A4B7] cursor-pointer whitespace-nowrap">${v || '-'}</span>`
           },
           {
             field: 'date',
@@ -9279,12 +9229,7 @@ export const InventoryView = {
             field: 'proNo',
             header: 'PRO No',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#00A4B7] hover:underline cursor-pointer whitespace-nowrap">${v || '-'}</span>
-                <span class="text-[10px] text-[#5E6C84]">Approved: ${r.poApprovalDate || '-'}</span>
-              </div>
-            `
+            render: (v) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] hover:underline cursor-pointer whitespace-nowrap">${v || '-'}</span>`
           },
           {
             field: 'shipmentDate',
@@ -9296,12 +9241,7 @@ export const InventoryView = {
             field: 'finalDestination',
             header: 'Destination',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-semibold text-xs text-[#172B4D] whitespace-nowrap">${v || '-'}</span>
-                <span class="text-[10px] text-[#5E6C84]">${r.countryOfFinalDestination || '-'}</span>
-              </div>
-            `
+            render: (v, r) => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v ? (r.countryOfFinalDestination ? `${v} (${r.countryOfFinalDestination})` : v) : (r.countryOfFinalDestination || '-')}</span>`
           },
           {
             field: 'portOfDischarge',
@@ -9331,12 +9271,7 @@ export const InventoryView = {
             field: 'commissionPercent',
             header: 'Commission',
             sortable: true,
-            render: (v, r) => `
-              <div class="flex flex-col">
-                <span class="font-mono font-bold text-xs text-[#172B4D]">${v || 0}%</span>
-                <span class="text-[10px] text-[#00875A] font-mono">${Number(r.commissionValue || 0).toLocaleString('en-US', { minimumFractionDigits: 2 })}</span>
-              </div>
-            `
+            render: (v, r) => `<span class="font-mono text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${v || 0}% (${Number(r.commissionValue || 0).toLocaleString('en-US', { minimumFractionDigits: 2 })})</span>`
           },
           {
             field: 'approvedBy',
