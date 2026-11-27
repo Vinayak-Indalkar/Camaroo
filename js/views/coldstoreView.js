@@ -1746,6 +1746,14 @@ export const ColdstoreView = {
     ]
   },
 
+  escape(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  },
+
   render(containerId, subPage = 'overview', activeHash = '#/coldstore/dashboard/overview') {
     const container = document.getElementById(containerId);
     if (!container) return;
@@ -1767,7 +1775,13 @@ export const ColdstoreView = {
 
     switch (subId) {
       case 'dashboard':
-        this.renderDashboard(contentEl);
+        if (tabId === 'cs-dashboard-new') {
+          this.renderCsDashboardNew(contentEl);
+        } else if (tabId === 'coldstore-dashboard') {
+          this.renderColdstoreDashboardView(contentEl);
+        } else {
+          this.renderDashboard(contentEl);
+        }
         break;
       case 'production':
         if (tabId.includes('stockout')) {
@@ -1822,239 +1836,1055 @@ export const ColdstoreView = {
     }
   },
 
-  // 1. DASHBOARD (MINIMALIST EXECUTIVE OVERVIEW WITH CHARTS)
-  renderDashboard(container) {
+  // 1. CS DASHBOARD (EXECUTIVE COLDSTORE ANALYTICS & STOCK OVERVIEW)
+  renderDashboard(container, filters = {}, pageTitle = 'CS Dashboard') {
     try {
-      const totalStored = this.state.chambers.reduce((acc, c) => acc + (Number(c.currentStockMt) || 0), 0).toFixed(1);
-      const totalCapacity = this.state.chambers.reduce((acc, c) => acc + (Number(c.totalCapacityMt) || 0), 0);
-      const overallUtil = totalCapacity > 0 ? ((totalStored / totalCapacity) * 100).toFixed(1) : '74.2';
-      const activePalletsCount = this.state.floorStockList ? this.state.floorStockList.length : 12;
+      const station = filters.station || 'All Station';
+      const year = filters.year || '2026';
+      const month = filters.month || 'November';
+      const unit = filters.unit || 'MCS';
+      const species = filters.species || 'All';
 
-      const dailyProdCount = this.state.dailyProductionList?.length || 6;
-      const stockInCount = this.state.stockInList?.length || 8;
-      const stockOutCount = this.state.stockOutList?.length || 6;
-      const ordersCount = this.state.runningOrdersList?.length || this.state.orders?.length || 8;
-      const ibtCount = this.state.ibtTransfers?.length || 5;
+      const unitLabel = unit === 'KGS' ? 'Kgs' : (unit === 'LBS' ? 'Lbs' : 'Mcs');
+      const unitFactor = unit === 'KGS' ? 20 : (unit === 'LBS' ? 44.09 : 1);
+      const stationFactor = station === 'All Station' ? 1 : 0.18;
+      const speciesFactor = species === 'All' ? 1 : (species === 'Vannamei' ? 0.84 : 0.16);
+      const scale = unitFactor * stationFactor * speciesFactor;
 
-      // 6 Coldstore & Warehouse Menu Overview Cards (Static overview cards, zero click events)
-      const coldstoreTabs = [
-        {
-          title: 'Daily Production',
-          section: 'Production',
-          count: `${dailyProdCount} Batches`,
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>`
-        },
-        {
-          title: 'Stock In (Inward)',
-          section: 'Stock Management',
-          count: `${stockInCount} Records`,
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>`
-        },
-        {
-          title: 'Stock Out (Dispatch)',
-          section: 'Stock Management',
-          count: `${stockOutCount} Orders`,
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>`
-        },
-        {
-          title: 'Running Orders',
-          section: 'Customer Orders',
-          count: `${ordersCount} Orders`,
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>`
-        },
-        {
-          title: 'Deep Freeze Chambers',
-          section: 'Storage Vaults',
-          count: '3 Vaults',
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>`
-        },
-        {
-          title: 'IBT Transfers',
-          section: 'Inter-Branch',
-          count: `${ibtCount} Transfers`,
-          icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>`
-        }
+      const fmt = (val) => Number((val * scale).toFixed(2)).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const fmtInt = (val) => Math.round(val * scale).toLocaleString('en-IN');
+
+      const ibtPendingRows = [
+        { id: 'JPT-025', ibtOrderNo: 'JPT-025', orderDate: '2026-10-29', fromPlant: 'JAGGAMPE-1', status: 'Active' },
+        { id: 'KKD-007', ibtOrderNo: 'KKD-007', orderDate: '2026-09-16', fromPlant: 'SARPAVARAM', status: 'Active' }
+      ];
+
+      const storeDetailsList = [
+        { name: 'DFL U1 B1', val: 110, color: '#00A4B7' },
+        { name: 'DFL U1 B2', val: 1841.83, color: '#00875A' },
+        { name: 'DFL U1 B3', val: 3777.5, color: '#0284C7' },
+        { name: 'DFL U2 B1', val: 6717, color: '#FF8B00' },
+        { name: 'DFL U2 B2', val: 507.33, color: '#DE350B' },
+        { name: 'DFL U3 B1', val: 10743.91, color: '#403294' },
+        { name: 'DFL U5 (JPT)', val: 164820.44, color: '#006644' },
+        { name: 'DFL U6 (JPT-II)', val: 112450.00, color: '#2684FF' },
+        { name: 'PND Coldstore', val: 81544.00, color: '#6554C0' }
+      ];
+
+      const agingRows = [
+        { group: '0–30 Days', qty: 118550.22, count: 4473 },
+        { group: '31–90 Days', qty: 168124.08, count: 7688 },
+        { group: '91–180 Days', qty: 82908.23, count: 2450 },
+        { group: '181–365 Days', qty: 4500.73, count: 300 },
+        { group: '>365 Days', qty: 1197.25, count: 63 }
+      ];
+
+      const varietyAgingMatrix = [
+        { variety: 'PVPDTO-RINGS', buckets: [4210, 2890, 1415, 0, 0] },
+        { variety: 'PVPDTO', buckets: [0, 12, 0, 6, 0] },
+        { variety: 'PVPD-SKEWER', buckets: [0, 0, 0, 14, 0] },
+        { variety: 'PVPD', buckets: [3840, 6120, 2910, 1420, 416] },
+        { variety: 'PV HL', buckets: [274, 0, 0, 0, 0] },
+        { variety: 'PDTO-SKW', buckets: [420, 310, 250, 140, 0] },
+        { variety: 'PDTO-RINGS', buckets: [0, 0, 0, 85, 42] },
+        { variety: 'PDTO', buckets: [46210, 65420, 38120, 2980, 1028] },
+        { variety: 'PD-RED', buckets: [0, 0, 68, 45, 23] },
+        { variety: 'PD-BROKEN', buckets: [1240, 1890, 720, 240, 104] },
+        { variety: 'PD-ANTIBIOTICS', buckets: [0, 0, 0, 0, 319] },
+        { variety: 'PD', buckets: [48920, 68410, 34120, 4890, 810] },
+        { variety: 'HOSO', buckets: [0, 0, 110, 63, 0] },
+        { variety: 'HLSO', buckets: [11890, 14920, 5610, 1420, 522] },
+        { variety: 'EZPL', buckets: [2410, 3120, 1180, 390, 132] },
+        { variety: 'DC', buckets: [24, 28, 14, 0, 0] },
+        { variety: 'BROKEN', buckets: [2, 1, 0, 0, 0] },
+        { variety: 'BFY PDTO', buckets: [310, 0, 0, 0, 174] }
       ];
 
       container.innerHTML = `
-        <div class="space-y-4 animate-fade-in select-none">
+        <div class="space-y-4 animate-fade-in">
           <!-- Page Title (Strictly clean H1 per AGENTS.md Rule 2) -->
-          <div class="flex items-center justify-between mb-1">
-            <h1 class="text-xl font-extrabold text-[#172B4D] tracking-tight">Coldstore &amp; Warehouse Dashboard</h1>
+          <div class="flex items-center justify-between">
+            <h1 class="text-xl font-extrabold text-[#172B4D] tracking-tight">${this.escape(pageTitle)}</h1>
           </div>
 
-          <!-- Coldstore Summary Cards (Clean Minimalist 4-KPI Grid) -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">Total Stock Stored</div>
-              <div class="text-2xl font-black text-[#172B4D] mt-1 font-mono">${totalStored} <span class="text-xs font-semibold text-[#5E6C84]">MT</span></div>
-              <div class="text-[11px] font-semibold text-[#00A4B7] mt-1">Across 3 Deep Freeze Vaults</div>
+          <!-- Search & Filter Card (AGENTS.md Section 3) -->
+          <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs transition-all duration-200">
+            <div class="flex items-center justify-between pb-1">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+                <h3 class="text-xs font-bold text-[#172B4D]">Search &amp; Filters</h3>
+              </div>
+              <div class="inline-flex items-center gap-2">
+                <button type="button" id="cs-dash-reset-btn" class="dt-action-btn dt-top-filter-reset-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Reset all filters">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                </button>
+                <button type="button" id="cs-dash-toggle-btn" class="dt-action-btn dt-top-filter-toggle-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Hide Filter">
+                  <svg class="w-3.5 h-3.5 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+              </div>
             </div>
-            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">Chamber Capacity</div>
-              <div class="text-2xl font-black text-[#006644] mt-1 font-mono">${totalCapacity} <span class="text-xs font-semibold text-[#5E6C84]">MT</span></div>
-              <div class="text-[11px] font-semibold text-[#006644] mt-1">${overallUtil}% Capacity Occupancy</div>
-            </div>
-            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">Average Vault Temp</div>
-              <div class="text-2xl font-black text-[#172B4D] mt-1 font-mono">-25.1 <span class="text-xs font-semibold text-[#5E6C84]">°C</span></div>
-              <div class="text-[11px] font-semibold text-[#00A4B7] mt-1">Optimal Cold Chain</div>
-            </div>
-            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">Active Pallets Stored</div>
-              <div class="text-2xl font-black text-[#172B4D] mt-1 font-mono">${activePalletsCount} <span class="text-xs font-semibold text-[#5E6C84]">Pallets</span></div>
-              <div class="text-[11px] font-semibold text-[#5E6C84] mt-1">${(activePalletsCount * 48).toLocaleString()} Racked Cartons</div>
+            <div id="cs-dash-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+              <div>
+                <label for="cs-flt-station" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">STATION</label>
+                <select id="cs-flt-station" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                  ${['All Station', 'DFL U1 B1', 'DFL U1 B2', 'DFL U1 B3', 'DFL U2 B1', 'DFL U2 B2', 'DFL U3 B1', 'DFL U5 (JPT)', 'DFL U6 (JPT-II)', 'PND'].map(s => `<option value="${s}" ${station === s ? 'selected' : ''}>${s}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label for="cs-flt-year" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">YEAR</label>
+                <select id="cs-flt-year" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                  ${['2026', '2025', '2024'].map(y => `<option value="${y}" ${year === y ? 'selected' : ''}>${y}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label for="cs-flt-month" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">MONTH</label>
+                <select id="cs-flt-month" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                  ${['November', 'October', 'September', 'August', 'July', 'June', 'May', 'April', 'March', 'February', 'January'].map(m => `<option value="${m}" ${month === m ? 'selected' : ''}>${m}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label for="cs-flt-unit" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">UNIT</label>
+                <select id="cs-flt-unit" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                  ${['MCS', 'KGS', 'LBS'].map(u => `<option value="${u}" ${unit === u ? 'selected' : ''}>${u}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label for="cs-flt-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">SPECIES</label>
+                <select id="cs-flt-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                  ${['All', 'Vannamei', 'Black Tiger'].map(sp => `<option value="${sp}" ${species === sp ? 'selected' : ''}>${sp}</option>`).join('')}
+                </select>
+              </div>
+              <div class="flex items-end">
+                <button type="button" id="cs-dash-search-btn" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                  <span>Search</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <!-- Coldstore Menu Sections (Minimalist 6-Card Grid, Static Display) -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-            ${coldstoreTabs.map(tab => `
-              <div class="bg-white border border-[#DFE1E6] rounded-xl p-3.5 shadow-xs flex items-center justify-between cursor-default">
-                <div class="flex items-center gap-3">
-                  <div class="w-9 h-9 rounded-lg bg-[#F0F9FF] border border-[#BAE6FD] text-[#00A4B7] flex items-center justify-center shrink-0">
-                    ${tab.icon}
-                  </div>
-                  <div>
-                    <div class="text-xs font-bold text-[#172B4D]">${tab.title}</div>
-                    <div class="text-[10px] font-semibold text-[#5E6C84] uppercase tracking-wider mt-0.5">${tab.section}</div>
-                  </div>
+          <!-- 5 Executive KPI Summary Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+            <!-- 1. CURRENT STOCK -->
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">CURRENT STOCK</div>
+                  <div class="text-xl font-extrabold text-[#172B4D] mt-1 font-mono">${fmt(382512.01)} <span class="text-xs font-semibold text-[#5E6C84]">${unitLabel}</span></div>
                 </div>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold font-mono bg-[#F4F5F7] text-[#172B4D] border border-[#DFE1E6]">${tab.count}</span>
+                <div class="w-9 h-9 rounded-xl bg-[#F0F9FF] border border-[#BAE6FD] text-[#00A4B7] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                </div>
               </div>
-            `).join('')}
-          </div>
+              <div class="text-[11px] font-medium text-[#5E6C84] mt-2 pt-2 border-t border-[#F1F5F9]">Active stock ${unitLabel.toLowerCase()}</div>
+            </div>
 
-          <!-- Coldstore Visual Graphs (Replacing Heavy Tables with Clean Visual Charts) -->
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            <!-- Graph 1: Chamber Storage Utilization by Vault -->
-            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="flex items-center justify-between pb-3 border-b border-[#F4F5F7] mb-3">
-                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Chamber Storage Utilization by Vault (MT)</h3>
-                <span class="text-[11px] font-semibold text-[#5E6C84]">Live Capacity</span>
+            <!-- 2. RAW -->
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">RAW</div>
+                  <div class="text-xl font-extrabold text-[#006644] mt-1 font-mono">${fmt(315249.61)} <span class="text-xs font-semibold text-[#5E6C84]">${unitLabel}</span></div>
+                </div>
+                <div class="w-9 h-9 rounded-xl bg-[#E3FCEF] border border-[#ABF5D1] text-[#006644] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v18m0-18l3 3m-3-3l-3 3m0 12l3 3m0 0l3-3m-6-6h18m-18 0l3-3m-3 3l3 3m12-6l3 3m0 0l-3 3"/></svg>
+                </div>
               </div>
-              <div class="h-64 w-full">
-                <canvas id="cs-chamber-chart"></canvas>
+              <div class="text-[10px] text-[#5E6C84] mt-2 pt-2 border-t border-[#F1F5F9] space-y-0.5 font-mono">
+                <div><strong class="text-[#006644]">IQF: ${fmt(273298.51)}</strong> <span class="text-[#5E6C84]">(M: ${fmt(96897.97)} | D: ${fmt(176400.53)})</span></div>
+                <div><strong class="text-[#006644]">BLK: ${fmt(41951.10)}</strong> <span class="text-[#5E6C84]">(M: ${fmt(5251.00)} | D: ${fmt(36700.10)})</span></div>
               </div>
             </div>
 
-            <!-- Graph 2: 24-Hour Vault Temperature Monitoring -->
+            <!-- 3. COOKED -->
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">COOKED</div>
+                  <div class="text-xl font-extrabold text-[#DE350B] mt-1 font-mono">${fmt(67262.39)} <span class="text-xs font-semibold text-[#5E6C84]">${unitLabel}</span></div>
+                </div>
+                <div class="w-9 h-9 rounded-xl bg-[#FFEBE6] border border-[#FFBDAD] text-[#DE350B] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg>
+                </div>
+              </div>
+              <div class="text-[10px] text-[#5E6C84] mt-2 pt-2 border-t border-[#F1F5F9] font-mono">
+                Master: <strong class="text-[#172B4D]">${fmt(24219.08)}</strong> &bull; Dummy: <strong class="text-[#172B4D]">${fmt(42865.05)}</strong>
+              </div>
+            </div>
+
+            <!-- 4. DAILY PRODUCTION PENDING -->
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">DAILY PRODUCTION PENDING</div>
+                  <div class="text-xl font-extrabold text-[#FF8B00] mt-1 font-mono">${fmt(4346.66)} <span class="text-xs font-semibold text-[#5E6C84]">${unitLabel}</span></div>
+                </div>
+                <div class="w-9 h-9 rounded-xl bg-[#FFFAE6] border border-[#FFE380] text-[#FF8B00] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+              </div>
+              <div class="text-[11px] font-medium text-[#5E6C84] mt-2 pt-2 border-t border-[#F1F5F9]">Daily Production Pending ${unitLabel.toLowerCase()}</div>
+            </div>
+
+            <!-- 5. ONFLOOR -->
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs flex flex-col justify-between">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <div class="text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">ONFLOOR</div>
+                  <div class="text-xl font-extrabold text-[#172B4D] mt-1 font-mono">${fmt(3256.88)} <span class="text-xs font-semibold text-[#5E6C84]">${unitLabel}</span></div>
+                </div>
+                <div class="w-9 h-9 rounded-xl bg-[#F4F5F7] border border-[#DFE1E6] text-[#172B4D] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                </div>
+              </div>
+              <div class="text-[11px] font-medium text-[#5E6C84] mt-2 pt-2 border-t border-[#F1F5F9]">OnFloor ${unitLabel.toLowerCase()}</div>
+            </div>
+          </div>
+
+          <!-- Chart 1: Daily Inward Vs OutWard -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Daily Inward Vs OutWard (${unitLabel})</h3>
+              <div class="flex items-center gap-3 text-[11px] font-mono font-semibold">
+                <span class="inline-flex items-center gap-1.5 text-[#172B4D]"><span class="w-2.5 h-2.5 rounded-full bg-[#00A4B7]"></span>Inward: ${fmt(152452.73)} ${unitLabel}</span>
+                <span class="inline-flex items-center gap-1.5 text-[#172B4D]"><span class="w-2.5 h-2.5 rounded-full bg-[#006644]"></span>OutWard: ${fmt(149948.24)} ${unitLabel}</span>
+              </div>
+            </div>
+            <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+              <canvas id="cs-inward-outward-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 2: Brand-wise / Grade-wise Stock Quantity -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Brand-wise / Grade-wise Stock Quantity</h3>
+              <span class="text-[11px] font-semibold text-[#5E6C84]">53 Brands &bull; Stacked by Grade</span>
+            </div>
+            <div class="h-80 w-full" style="position: relative; height: 320px; width: 100%;">
+              <canvas id="cs-brand-grade-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 3: Daily Production Trend (Last 7 Days) -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Daily Production Trend (Last 7 Days)</h3>
+              <div class="flex items-center gap-3 text-[11px] font-semibold">
+                <span class="inline-flex items-center gap-1.5 text-[#172B4D]"><span class="w-2.5 h-2.5 rounded-full bg-[#00A4B7]"></span>Completed (${unitLabel})</span>
+                <span class="inline-flex items-center gap-1.5 text-[#172B4D]"><span class="w-2.5 h-2.5 rounded-full bg-[#DE350B]"></span>Pending (${unitLabel})</span>
+              </div>
+            </div>
+            <div class="h-64 w-full" style="position: relative; height: 256px; width: 100%;">
+              <canvas id="cs-prod-trend-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 4: Available Dummy Stock -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Available Dummy Stock : ${fmt(256143.95)} ${unitLabel}</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E0F2FE] text-[#00A4B7] border border-[#BAE6FD]">Grade Breakdown</span>
+            </div>
+            <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+              <canvas id="cs-dummy-stock-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Row: IBT Pending & Shipment -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div id="cs-ibt-pending-table-container"></div>
+
             <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
-              <div class="flex items-center justify-between pb-3 border-b border-[#F4F5F7] mb-3">
-                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">24-Hour Vault Temperature Monitoring (°C)</h3>
-                <span class="text-[11px] font-semibold text-[#006644] font-mono">Target: -25.0°C</span>
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F1F5F9] mb-3">
+                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Shipment</h3>
+                <div class="flex flex-wrap items-center gap-2 text-[10px] font-bold">
+                  <span class="px-2 py-0.5 rounded bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1]">Shipments: 58</span>
+                  <span class="px-2 py-0.5 rounded bg-[#E0F2FE] text-[#00A4B7] border border-[#BAE6FD]">Pending Shipments: 79</span>
+                  <span class="px-2 py-0.5 rounded bg-[#FFFAE6] text-[#FF8B00] border border-[#FFE380]">Stock out pending: 7</span>
+                </div>
               </div>
-              <div class="h-64 w-full">
-                <canvas id="cs-temp-chart"></canvas>
+              <div class="grid grid-cols-1 sm:grid-cols-5 gap-3 items-center">
+                <div class="sm:col-span-2 h-56" style="position: relative; height: 224px; width: 100%;">
+                  <canvas id="cs-shipment-donut-chart"></canvas>
+                </div>
+                <div class="sm:col-span-3 h-56" style="position: relative; height: 224px; width: 100%;">
+                  <canvas id="cs-shipment-unit-chart"></canvas>
+                </div>
               </div>
+            </div>
+          </div>
+
+          <!-- Chart 6: Store Availability -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Store Availability</h3>
+              <span class="text-[11px] font-semibold text-[#5E6C84]">Total / Filled / Available Racks</span>
+            </div>
+            <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+              <canvas id="cs-store-availability-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 7: Order Status -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Status</h3>
+              <div class="flex items-center gap-3 text-[11px] font-bold">
+                <span class="text-[#006644]">Completed: 2.8%</span>
+                <span class="text-[#FF8B00]">Partial: 23.6%</span>
+                <span class="text-[#DE350B]">Pending: 73.6%</span>
+              </div>
+            </div>
+            <div class="h-64 max-w-md mx-auto" style="position: relative; height: 256px; width: 100%;">
+              <canvas id="cs-order-status-pie-chart"></canvas>
+            </div>
+          </div>
+
+          <!-- Row: Total Store Details & Stock Details -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+              <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Total Store Details : ${fmt(382512.01)} ${unitLabel}</h3>
+              </div>
+              <div class="h-44 mb-4" style="position: relative; height: 180px; width: 100%;">
+                <canvas id="cs-store-details-donut-chart"></canvas>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                ${storeDetailsList.map(s => `
+                  <div class="bg-[#F8FAFC] border border-[#DFE1E6] rounded-lg p-2.5 text-center">
+                    <div class="text-[11px] font-bold text-[#5E6C84] flex items-center justify-center gap-1.5">
+                      <span class="w-2 h-2 rounded-full shrink-0" style="background:${s.color}"></span>
+                      <span class="truncate">${s.name}</span>
+                    </div>
+                    <div class="text-xs font-mono font-bold text-[#172B4D] mt-1">${fmt(s.val)} ${unitLabel}</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+              <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Stock Details : ${fmt(382512.01)} ${unitLabel}</h3>
+                <span class="text-[11px] font-semibold text-[#5E6C84]">By Product Type</span>
+              </div>
+              <div class="h-[360px] w-full" style="position: relative; height: 360px; width: 100%;">
+                <canvas id="cs-stock-details-bar-chart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row: Stock Aging By Percentage & Aging by group -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+              <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Stock Aging By Percentage</h3>
+              </div>
+              <div class="h-64" style="position: relative; height: 256px; width: 100%;">
+                <canvas id="cs-aging-pct-donut-chart"></canvas>
+              </div>
+            </div>
+
+            <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+              <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+                <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Aging by group</h3>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="erp-table w-full text-left border-collapse">
+                  <thead class="bg-[#FAFBFC] border-b border-[#DFE1E6] text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">
+                    <tr>
+                      <th class="py-2.5 px-3">Aging</th>
+                      <th class="py-2.5 px-3 text-right">Quantity</th>
+                      <th class="py-2.5 px-3 text-right">Stock Count</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#F1F5F9]">
+                    ${agingRows.map(r => `
+                      <tr class="hover:bg-[#F8FAFC]">
+                        <td class="py-2.5 px-3 text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${r.group}</td>
+                        <td class="py-2.5 px-3 text-right font-mono text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${fmt(r.qty)} ${unitLabel.toUpperCase()}</td>
+                        <td class="py-2.5 px-3 text-right font-mono text-[13px] font-normal text-[#00A4B7] whitespace-nowrap">${fmtInt(r.count)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                  <tfoot class="bg-[#F8FAFC] border-t-2 border-[#DFE1E6] font-bold">
+                    <tr>
+                      <td class="py-2.5 px-3 text-[13px] text-[#172B4D] uppercase">Total</td>
+                      <td class="py-2.5 px-3 text-right font-mono text-[13px] text-[#172B4D]">${fmt(375280.51)}</td>
+                      <td class="py-2.5 px-3 text-right font-mono text-[13px] text-[#00A4B7]">${fmtInt(14974)}</td>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stock Aging by Variety (Mcs) -->
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Stock Aging by Variety (${unitLabel})</h3>
+              <span class="text-[11px] font-semibold text-[#5E6C84]">Aging (Days) Heatmap</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="erp-table w-full text-left border-collapse">
+                <thead class="bg-[#FAFBFC] border-b border-[#DFE1E6] text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider">
+                  <tr>
+                    <th class="py-2 px-3">Variety</th>
+                    <th class="py-2 px-3 text-center">0–30 Days</th>
+                    <th class="py-2 px-3 text-center">31–90 Days</th>
+                    <th class="py-2 px-3 text-center">91–180 Days</th>
+                    <th class="py-2 px-3 text-center">181–365 Days</th>
+                    <th class="py-2 px-3 text-center">&gt;365 Days</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#F1F5F9]">
+                  ${varietyAgingMatrix.map(row => {
+                    const ageLabels = ['0–30', '31–90', '91–180', '181–365', '>365'];
+                    const blockPool = 'OnFloor, DFL U1 B2, DFL U1 B3, DFL U2 B1, DFL U2 B2, DFL U3 B1, DFL U3 B2, DFL U3 B3, DFL U3 B4, DFL U3 B5, DFL U6 -Cs-A, DFL U6 -Cs-B, JPT -Cs-A, JPT -Cs-B, JPT -Cs-C, PND Cs-A, PND Cs-B';
+                    return `
+                    <tr class="hover:bg-[#F8FAFC]">
+                      <td class="py-2 px-3 text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${row.variety}</td>
+                      ${row.buckets.map((val, bIdx) => {
+                        const v = Number((val * scale).toFixed(2));
+                        let badgeCls = 'bg-[#F8FAFC] text-[#94A3B8] border-[#F1F5F9]';
+                        let swatch = '#E2E8F0';
+                        if (v > 20000) { badgeCls = 'bg-[#FFEBE6] text-[#DE350B] border-[#FFBDAD]'; swatch = '#DE350B'; }
+                        else if (v > 5000) { badgeCls = 'bg-[#FFFAE6] text-[#FF8B00] border-[#FFE380]'; swatch = '#FF8B00'; }
+                        else if (v > 0) { badgeCls = 'bg-[#F0F9FF] text-[#00A4B7] border-[#BAE6FD]'; swatch = '#00A4B7'; }
+                        if (v <= 0) {
+                          return `<td class="py-1.5 px-2 text-center"><span class="inline-block min-w-[72px] px-2 py-0.5 rounded border font-mono text-[12px] ${badgeCls}">-</span></td>`;
+                        }
+                        const masterVal = Number((v * 0.14).toFixed(2));
+                        const dummyVal = Number((v - masterVal).toFixed(2));
+                        const iqfVal = row.variety.includes('HL') || row.variety.includes('PD') ? Number((v * 0.65).toFixed(2)) : 0;
+                        return `<td class="py-1.5 px-2 text-center"><span class="cs-aging-cell inline-block min-w-[72px] px-2 py-0.5 rounded border font-mono text-[12px] cursor-pointer transition-transform hover:scale-105 ${badgeCls}" data-variety="${this.escape(row.variety)}" data-age="${ageLabels[bIdx]}" data-blocks="${blockPool}" data-total="${fmt(val)}" data-master="${masterVal.toLocaleString('en-IN', { minimumFractionDigits: 1, maximumFractionDigits: 2 })}" data-dummy="${dummyVal.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}" data-iqf="${iqfVal > 0 ? iqfVal.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '0'}" data-unit="${unitLabel}" data-swatch="${swatch}">${Math.round(v).toLocaleString('en-IN')}</span></td>`;
+                      }).join('')}
+                    </tr>
+                  `; }).join('')}
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
       `;
 
-      // Render Charts after DOM injection
-      setTimeout(() => {
-        const chartHelper = typeof Charts !== 'undefined' ? Charts : (typeof window !== 'undefined' ? window.Charts : null);
-        if (chartHelper) {
-          // 1. Chamber Storage Utilization Bar Chart
-          if (typeof chartHelper.renderBarChart === 'function') {
-            chartHelper.renderBarChart(
-              'cs-chamber-chart',
-              ['Chamber #1 (IQF)', 'Chamber #2 (Block)', 'Vault #3 (Staging)'],
-              [
-                {
-                  label: 'Current Stock (MT)',
-                  data: [312.4, 498.2, 84.5],
-                  backgroundColor: '#00A4B7',
-                  borderRadius: 6
-                },
-                {
-                  label: 'Total Capacity (MT)',
-                  data: [450, 600, 200],
-                  backgroundColor: '#DFE1E6',
-                  borderRadius: 6
-                }
-              ],
-              {
-                plugins: {
-                  legend: {
-                    display: true,
-                    position: 'top',
-                    labels: {
-                      boxWidth: 12,
-                      font: { size: 10, family: 'Noto Sans', weight: 'bold' },
-                      color: '#172B4D'
-                    }
-                  }
-                },
-                scales: {
-                  y: {
-                    grid: { color: '#F1F5F9' },
-                    ticks: {
-                      font: { size: 10, family: 'Noto Sans' },
-                      color: '#5E6C84',
-                      callback: v => `${v} MT`
-                    }
-                  },
-                  x: {
-                    grid: { display: false },
-                    ticks: { font: { size: 10, family: 'Noto Sans', weight: 'bold' }, color: '#172B4D' }
-                  }
-                }
-              }
-            );
-          }
+      // Stock Aging by Variety rich hover tooltip
+      let agingTooltip = document.getElementById('cs-aging-variety-tooltip');
+      if (!agingTooltip) {
+        agingTooltip = document.createElement('div');
+        agingTooltip.id = 'cs-aging-variety-tooltip';
+        agingTooltip.className = 'fixed z-[9999] pointer-events-none hidden bg-[#1E293B]/95 text-white rounded-lg shadow-xl border border-[#334155] px-3.5 py-2.5 text-xs leading-relaxed max-w-xl';
+        document.body.appendChild(agingTooltip);
+      }
 
-          // 2. 24-Hour Temperature Monitoring Line Chart
-          if (typeof chartHelper.renderLineChart === 'function') {
-            chartHelper.renderLineChart(
-              'cs-temp-chart',
-              ['00:00', '04:00', '08:00', '12:00', '16:00', '20:00'],
-              [
-                {
-                  label: 'Live Temperature (°C)',
-                  data: [-25.2, -25.6, -24.8, -24.5, -24.9, -25.1],
-                  borderColor: '#00A4B7',
-                  backgroundColor: 'rgba(0, 164, 183, 0.1)',
-                  fill: true,
-                  pointBackgroundColor: '#00A4B7',
-                  pointRadius: 4
-                },
-                {
-                  label: 'Standard Baseline (-25.0°C)',
-                  data: [-25.0, -25.0, -25.0, -25.0, -25.0, -25.0],
-                  borderColor: '#5E6C84',
-                  borderDash: [4, 4],
-                  backgroundColor: 'transparent',
-                  pointRadius: 3
-                }
-              ],
-              {
-                scales: {
-                  y: {
-                    min: -30,
-                    max: -20,
-                    grid: { color: '#F1F5F9' },
-                    ticks: {
-                      font: { size: 10, family: 'Noto Sans' },
-                      color: '#5E6C84',
-                      callback: v => `${v}°C`
-                    }
-                  },
-                  x: {
-                    grid: { display: false },
-                    ticks: { font: { size: 10, family: 'Noto Sans', weight: 'bold' }, color: '#172B4D' }
-                  }
-                }
-              }
-            );
-          }
+      const positionTooltip = (e) => {
+        const pad = 14;
+        const rect = agingTooltip.getBoundingClientRect();
+        let left = e.clientX + pad;
+        let top = e.clientY + pad;
+        if (left + rect.width > window.innerWidth - 12) left = Math.max(12, e.clientX - rect.width - pad);
+        if (top + rect.height > window.innerHeight - 12) top = Math.max(12, e.clientY - rect.height - pad);
+        agingTooltip.style.left = `${left}px`;
+        agingTooltip.style.top = `${top}px`;
+      };
+
+      container.querySelectorAll('.cs-aging-cell').forEach(cell => {
+        cell.addEventListener('mouseenter', (e) => {
+          const d = cell.dataset;
+          agingTooltip.innerHTML = `
+            <div class="font-bold text-white mb-1">${this.escape(d.age)}</div>
+            <div class="flex items-center gap-1.5 mb-0.5">
+              <span class="inline-block w-2.5 h-2.5 rounded-xs border border-white/70 shrink-0" style="background:${this.escape(d.swatch)}"></span>
+              <span>Variety: <strong class="font-semibold">${this.escape(d.variety)}</strong></span>
+            </div>
+            <div>Age: ${this.escape(d.age)} days</div>
+            <div class="text-slate-200">Block: ${this.escape(d.blocks)}</div>
+            <div>Total: <strong class="font-mono">${this.escape(d.total)} ${this.escape(d.unit)}</strong></div>
+            <div>Master: <span class="font-mono">${this.escape(d.master)} ${this.escape(d.unit)}</span></div>
+            <div>Dummy: <span class="font-mono">${this.escape(d.dummy)} ${this.escape(d.unit)}</span></div>
+            <div>IQF: <span class="font-mono">${this.escape(d.iqf)} ${this.escape(d.unit)}</span></div>
+          `;
+          agingTooltip.classList.remove('hidden');
+          positionTooltip(e);
+        });
+        cell.addEventListener('mousemove', positionTooltip);
+        cell.addEventListener('mouseleave', () => agingTooltip.classList.add('hidden'));
+      });
+
+      // Bind Filter Card actions
+      const filterBody = document.getElementById('cs-dash-filter-body');
+      const toggleBtn = document.getElementById('cs-dash-toggle-btn');
+      if (toggleBtn && filterBody) {
+        toggleBtn.addEventListener('click', () => {
+          const isHidden = filterBody.classList.toggle('hidden');
+          const icon = toggleBtn.querySelector('svg');
+          if (icon) icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+          toggleBtn.title = isHidden ? 'Show Filter' : 'Hide Filter';
+        });
+      }
+
+      document.getElementById('cs-dash-search-btn')?.addEventListener('click', () => {
+        const nextFilters = {
+          station: document.getElementById('cs-flt-station')?.value || 'All Station',
+          year: document.getElementById('cs-flt-year')?.value || '2026',
+          month: document.getElementById('cs-flt-month')?.value || 'November',
+          unit: document.getElementById('cs-flt-unit')?.value || 'MCS',
+          species: document.getElementById('cs-flt-species')?.value || 'All'
+        };
+        this.renderDashboard(container, nextFilters, pageTitle);
+        Toast.show(`${pageTitle} updated`, 'success');
+      });
+
+      document.getElementById('cs-dash-reset-btn')?.addEventListener('click', () => {
+        this.renderDashboard(container, {}, pageTitle);
+        Toast.show('Filters reset', 'info');
+      });
+
+      // Render IBT Pending DataTable
+      new DataTable({
+        containerId: 'cs-ibt-pending-table-container',
+        title: `IBT Pending (${ibtPendingRows.length})`,
+        data: ibtPendingRows,
+        columns: [
+          { field: 'ibtOrderNo', header: 'IBT Order Number', sortable: true, render: v => `<span class="font-mono text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${this.escape(v)}</span>` },
+          { field: 'orderDate', header: 'Order Date', sortable: true, render: v => `<span class="font-mono text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${this.escape(v)}</span>` },
+          { field: 'fromPlant', header: 'From Plant', sortable: true, render: v => `<span class="text-[13px] font-normal text-[#172B4D] whitespace-nowrap">${this.escape(v)}</span>` },
+          { field: 'status', header: 'Status', sortable: true, render: v => `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E3FCEF] text-[#006644] border border-[#ABF5D1] whitespace-nowrap">${this.escape(v)}</span>` }
+        ]
+      });
+
+      // Render all Charts cleanly after DOM injection (uses Chart.js when loaded, or instant SVG fallback)
+      const renderAllCsCharts = (attempt = 0) => {
+        if (!document.getElementById('cs-inward-outward-chart')) return;
+        if (typeof window.Chart === 'undefined' && attempt < 2) {
+          setTimeout(() => renderAllCsCharts(attempt + 1), 150);
+          return;
         }
-      }, 60);
+        const chartHelper = typeof Charts !== 'undefined' ? Charts : (typeof window !== 'undefined' ? window.Charts : null);
+        if (!chartHelper) return;
+        const safeChart = (fn) => { try { fn(); } catch (err) { console.warn('CS chart render error:', err); } };
 
+        // 1. Daily Inward Vs OutWard
+        chartHelper.renderBarChart(
+          'cs-inward-outward-chart',
+          ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '16', '19', '25', '26'],
+          [
+            {
+              label: `Inward (${unitLabel})`,
+              data: [7210, 15224, 12522, 11326, 11372, 10124, 17535, 6280, 11246, 17097, 19483, 12918, 100, 0, 2, 3, 9].map(x => Math.round(x * scale)),
+              backgroundColor: '#00A4B7',
+              borderRadius: 4
+            },
+            {
+              label: `OutWard (${unitLabel})`,
+              data: [2746, 10055, 15036, 18460, 13448, 2350, 390, 18015, 16025, 22382, 25140, 5901, 0, 0, 0, 0, 0].map(x => Math.round(x * scale)),
+              backgroundColor: '#006644',
+              borderRadius: 4
+            }
+          ]
+        );
+
+        // 2. Brand-wise / Grade-wise Stock Quantity (Stacked)
+        const brands = [
+          'ADMIRAL OF THE FLEET', 'AMAZON GROCERY', 'AQUA STAR', 'ARO', 'ATLANTIC TREASURE', 'BAY WINDS',
+          'BLUE SEA', 'BOUNTY BAY', "CAPTAIN'S CATCH", 'CRUSTA C', 'DE GAVERBEEK', 'DUMMY', 'FOOD LION',
+          'FRESH FROM THE DOCK', 'FRESHLY NETTED', 'GELPECHE', 'GOLDEN SEAFOOD', 'GREAT VALUE', 'HANNAFORD',
+          'HARBOR BANKS', 'HELLO FRESH', 'KIRKLAND SIGNATURE', 'KROGER', 'LITTLE TIGER', 'MARINERO',
+          'MEMBERS MARK', 'METRO CHEF', 'MORNINGS HARVEST', 'NAVITO', 'NETTO', 'NEUTRAL', 'OCEAN DELIGHT',
+          'OCEAN ROYAL', 'OUR FINEST', 'PACIFIC SEAFOOD', 'PACIFIC TREASURE', 'PLUS', 'PORTICO CLASSIC',
+          'PORTICO IMPERIAL', "RALEY'S", 'SAIL', 'SALLING', 'SEA COVE', 'SEA PORT', 'SEA RAY', 'SHORE MARINER',
+          'SINDHU', 'SINDHU CLASSIC', 'SINDHU SPECIAL', 'TOWN & COUNTRY', 'VISMARINE', 'VOLGA CLASSIC', 'WINCO'
+        ];
+        const baseBrandTotals = [
+          450, 2800, 520, 1900, 610, 820, 740, 580, 910, 3800, 420, 19500, 380, 410, 590, 640, 480, 21800,
+          490, 610, 720, 310, 290, 550, 440, 16200, 9100, 8200, 3100, 240, 51400, 890, 420, 4600, 2900,
+          7600, 620, 219500, 480, 510, 490, 440, 710, 880, 460, 590, 640, 4900, 1800, 1900, 610, 7400, 820
+        ];
+        chartHelper.renderBarChart(
+          'cs-brand-grade-chart',
+          brands,
+          [
+            { label: '16/20 - 21/25', data: baseBrandTotals.map(v => Math.round(v * 0.45 * scale)), backgroundColor: '#00A4B7' },
+            { label: '26/30 - 31/40', data: baseBrandTotals.map(v => Math.round(v * 0.25 * scale)), backgroundColor: '#006644' },
+            { label: '41/50 - 51/60', data: baseBrandTotals.map(v => Math.round(v * 0.18 * scale)), backgroundColor: '#FF8B00' },
+            { label: '71/90 & Other', data: baseBrandTotals.map(v => Math.round(v * 0.12 * scale)), backgroundColor: '#403294' }
+          ],
+          {
+            scales: {
+              x: { stacked: true, grid: { display: false }, ticks: { color: '#5E6C84', font: { size: 9 }, maxRotation: 45, minRotation: 45 } },
+              y: { stacked: true, grid: { color: '#F1F5F9' }, ticks: { color: '#5E6C84', font: { size: 10 } } }
+            }
+          }
+        );
+
+        // 3. Daily Production Trend (Last 7 Days)
+        chartHelper.renderBarChart(
+          'cs-prod-trend-chart',
+          ['2026-11-24', '2026-11-25', '2026-11-26'],
+          [
+            { label: `Completed (${unitLabel})`, data: [7.5, 0, 9.0].map(v => Number((v * scale).toFixed(2))), backgroundColor: '#00A4B7', borderRadius: 4, barThickness: 28 },
+            { label: `Pending (${unitLabel})`, data: [0.05, 3.9, 3.3].map(v => Number((v * scale).toFixed(2))), backgroundColor: '#DE350B', borderRadius: 4, barThickness: 28 }
+          ],
+          {
+            scales: {
+              x: { stacked: true, grid: { display: false } },
+              y: { stacked: true, grid: { color: '#F1F5F9' } }
+            }
+          }
+        );
+
+        // 4. Available Dummy Stock by Grade
+        const dummyGrades = [
+          'DC', 'BROKEN', '4/6', '6/8', '8/12', '13/15', '16/20', '16/22', '20/40', '20/30', '21/25', '21/30',
+          '26/30', '30/40', '31/35', '31/40', '32/37', '36/40', '40/60', '40/130', '41/60', '41/50', '41/45',
+          '45/50', '50/70', '51/60', '57/62', '60/90', '60/80', '61/80', '61/70', '71/90', '71/130',
+          '80/120 Small Broken', '80/120', '90/120', '91/110', '100/150', '100/200', '110/130', '111/130',
+          '130/150', '150/200', '200/250', '200/300', '250/300', '300/500'
+        ];
+        const dummyVals = [
+          65, 24, 0, 83, 2902, 18885, 70540, 2, 292, 172, 25462, 28, 13140, 0, 242, 33852, 0, 982, 902,
+          223, 565, 14585, 834, 2, 1136, 19845, 19, 0, 1334, 3, 8724, 28457, 0, 3, 1133, 0, 2841, 4538,
+          524, 768, 38, 265, 3989, 561, 148, 55, 58
+        ];
+        chartHelper.renderBarChart(
+          'cs-dummy-stock-chart',
+          dummyGrades,
+          [{ label: `Dummy Stock (${unitLabel})`, data: dummyVals.map(v => Math.round(v * scale)), backgroundColor: '#00A4B7', borderRadius: 4 }],
+          {
+            scales: {
+              x: { grid: { display: false }, ticks: { color: '#5E6C84', font: { size: 9 }, maxRotation: 45, minRotation: 45 } },
+              y: { grid: { color: '#F1F5F9' } }
+            }
+          }
+        );
+
+        // 5A. Shipment Donut
+        chartHelper.renderDonutChart(
+          'cs-shipment-donut-chart',
+          ['Shipments (58)', 'Pending Shipments (79)', 'Stock out pending (7)'],
+          [58, 79, 7],
+          ['#006644', '#00A4B7', '#FF8B00']
+        );
+
+        // 5B. Shipment Unit Bar Chart
+        chartHelper.renderBarChart(
+          'cs-shipment-unit-chart',
+          ['Unit 1 (853)', 'Unit 2 (857)', 'Unit 3 (990)', 'Unit 4 (1936)', 'Unit 5 (1889)', 'Unit 6 (1978)'],
+          [
+            { label: 'Total', data: [4, 54, 80, 68, 214, 66], backgroundColor: '#00A4B7', borderRadius: 3 },
+            { label: 'Shipped', data: [2, 11, 11, 17, 10, 12], backgroundColor: '#006644', borderRadius: 3 },
+            { label: 'Pending', data: [2, 43, 69, 51, 204, 54], backgroundColor: '#FF8B00', borderRadius: 3 }
+          ]
+        );
+
+        // 6. Store Availability
+        const bays = [
+          'PND Cs-A', 'PND Cs-B', 'JPT-Cs-A', 'JPT-Cs-B', 'JPT-Cs-A2', 'JPT-Cs-B2', 'JPT-Cs-C', 'JPT-Cs-D',
+          'DFL U2 B1', 'DFL U2 B2', 'DFL U3 B1', 'DFL U3 B2', 'DFL U3 B3', 'DFL U3 B4', 'DFL U3 B5',
+          'DFL U1 B1', 'DFL U1 B2', 'DFL U1 B3', 'DFL U6-Cs-A', 'DFL U6-Cs-B'
+        ];
+        chartHelper.renderBarChart(
+          'cs-store-availability-chart',
+          bays,
+          [
+            { label: 'Total Racks', data: [780, 960, 150, 42, 800, 790, 790, 520, 160, 18, 170, 38, 14, 18, 12, 16, 22, 14, 1520, 1520], backgroundColor: '#00A4B7' },
+            { label: 'Filled Racks', data: [555, 570, 10, 4, 480, 450, 470, 120, 18, 8, 8, 18, 8, 10, 6, 8, 10, 6, 390, 400], backgroundColor: '#006644' },
+            { label: 'Available Racks', data: [225, 390, 140, 38, 320, 340, 320, 400, 142, 10, 162, 20, 6, 8, 6, 8, 12, 8, 1130, 1120], backgroundColor: '#FF8B00' }
+          ],
+          {
+            scales: {
+              x: { grid: { display: false }, ticks: { color: '#5E6C84', font: { size: 9 }, maxRotation: 45, minRotation: 45 } },
+              y: { grid: { color: '#F1F5F9' } }
+            }
+          }
+        );
+
+        // 7. Order Status Pie
+        chartHelper.renderDonutChart(
+          'cs-order-status-pie-chart',
+          ['Completed (2.8%)', 'Partial (23.6%)', 'Pending (73.6%)'],
+          [2.8, 23.6, 73.6],
+          ['#006644', '#FF8B00', '#DE350B'],
+          { cutout: '0%' }
+        );
+
+        // 8A. Total Store Details Donut
+        chartHelper.renderDonutChart(
+          'cs-store-details-donut-chart',
+          storeDetailsList.map(s => s.name),
+          storeDetailsList.map(s => Math.round(s.val * scale)),
+          storeDetailsList.map(s => s.color),
+          { plugins: { legend: { display: false } } }
+        );
+
+        // 8B. Stock Details Horizontal Bar
+        const stockTypes = [
+          'BFY PDTO', 'BROKEN', 'DC', 'EZPL', 'HLSO', 'HOSO', 'PD', 'PD-ANTIBIOTICS',
+          'PD-BROKEN', 'PD-RED', 'PDTO', 'PDTO-SKW', 'PV HL', 'PVPD', 'PVPDTO', 'PVPDTO-RINGS'
+        ];
+        const stockTypeVals = [484, 3, 66, 7232, 34362, 173, 157150, 319, 4194, 136, 153758, 1120, 274, 14706, 18, 8515];
+        chartHelper.renderBarChart(
+          'cs-stock-details-bar-chart',
+          stockTypes,
+          [{
+            label: `Stock (${unitLabel})`,
+            data: stockTypeVals.map(v => Math.round(v * scale)),
+            backgroundColor: '#00A4B7',
+            borderRadius: 4
+          }],
+          {
+            indexAxis: 'y',
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { grid: { color: '#F1F5F9' }, ticks: { font: { size: 10 }, color: '#5E6C84' } },
+              y: { grid: { display: false }, ticks: { font: { size: 10, weight: 'bold' }, color: '#172B4D' } }
+            }
+          }
+        );
+
+        // 9. Stock Aging By Percentage Donut
+        safeChart(() => chartHelper.renderDonutChart(
+          'cs-aging-pct-donut-chart',
+          ['0–30 Days (29.87%)', '31–90 Days (51.34%)', '91–180 Days (16.36%)', '181–365 Days (2.06%)', '>365 Days (0.37%)'],
+          [29.87, 51.34, 16.36, 2.06, 0.37],
+          ['#00A4B7', '#006644', '#FF8B00', '#403294', '#DE350B']
+        ));
+      };
+      setTimeout(() => renderAllCsCharts(0), 60);
     } catch (e) {
       console.error('Error rendering Coldstore Dashboard:', e);
     }
+  },
+
+  // 1B. CS DASHBOARD NEW
+  renderCsDashboardNew(container) {
+    this.renderDashboard(container, {}, 'CS Dashboard New');
+  },
+
+  // 1C. COLDSTORE DASHBOARD
+  renderColdstoreDashboardView(container, filters = {}) {
+    const speciesFlt = filters.species || 'All';
+    const plantFlt = filters.plant || 'All';
+    const consigneeFlt = filters.consignee || 'All';
+    const poFlt = filters.poNumber || 'All';
+
+    const speciesScale = speciesFlt === 'All' ? 1 : (speciesFlt === 'VM' ? 0.96 : 0.04);
+    const plantScale = plantFlt === 'All' ? 1 : 0.42;
+    const consigneeScale = consigneeFlt === 'All' ? 1 : 0.28;
+    const scale = speciesScale * plantScale * consigneeScale;
+
+    container.innerHTML = `
+      <div class="space-y-4 animate-fade-in">
+        <!-- Page Title (Strictly clean H1 per AGENTS.md Rule 2) -->
+        <div class="flex items-center justify-between">
+          <h1 class="text-xl font-extrabold text-[#172B4D] tracking-tight">ColdStore DashBoard</h1>
+        </div>
+
+        <!-- Search & Filter Card (AGENTS.md Section 3) -->
+        <div class="dt-top-filter-card bg-white rounded-xl border border-[#DFE1E6] p-4 shadow-xs transition-all duration-200">
+          <div class="flex items-center justify-between pb-1">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-[#00A4B7]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+              <h3 class="text-xs font-bold text-[#172B4D]">Search &amp; Filters</h3>
+            </div>
+            <div class="inline-flex items-center gap-2">
+              <button type="button" id="csdb-reset-btn" class="dt-action-btn dt-top-filter-reset-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Reset all filters">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+              </button>
+              <button type="button" id="csdb-toggle-btn" class="dt-action-btn dt-top-filter-toggle-btn w-8 h-8 min-w-[32px] min-h-[32px] inline-flex items-center justify-center bg-white hover:bg-[#F0F9FF] border border-[#CBD5E1] hover:border-[#00A4B7] text-[#334155] hover:text-[#00A4B7] rounded-full transition-colors cursor-pointer select-none" title="Hide Filter">
+                <svg class="w-3.5 h-3.5 transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="csdb-filter-body" class="dt-top-filter-body grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-xs" style="margin-top: 0px !important; border-top: none !important; padding-top: 0px !important;">
+            <div>
+              <label for="csdb-flt-species" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Species</label>
+              <select id="csdb-flt-species" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                ${['All', 'VM', 'BT'].map(s => `<option value="${s}" ${speciesFlt === s ? 'selected' : ''}>${s === 'All' ? 'Select' : s}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label for="csdb-flt-plant" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Plant</label>
+              <select id="csdb-flt-plant" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                ${['All', 'DFL UNIT-6 (JPT-II)', 'DFL UNIT-5 (JPT)', 'DFL UNIT-3 (PSP)', 'DFL UNIT-4 (PND)', 'DFL UNIT-1 (VSP)', 'DFL UNIT-2 (KKD)'].map(p => `<option value="${p}" ${plantFlt === p ? 'selected' : ''}>${p === 'All' ? 'Select' : p}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label for="csdb-flt-consignee" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">Consignee</label>
+              <select id="csdb-flt-consignee" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                ${['All', 'PORTICO CLASSIC', 'NEUTRAL', 'GREAT VALUE', 'MEMBERS MARK', 'METRO CHEF', 'PACIFIC TREASURE'].map(c => `<option value="${c}" ${consigneeFlt === c ? 'selected' : ''}>${c === 'All' ? 'Select' : c}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label for="csdb-flt-po" class="block text-[11px] font-bold text-[#5E6C84] uppercase tracking-wider mb-1">PO Number</label>
+              <select id="csdb-flt-po" class="w-full text-xs px-2.5 py-1.5 bg-white border border-[#DFE1E6] rounded font-semibold text-[#172B4D] focus:outline-none focus:border-[#00A4B7] shadow-2xs">
+                ${['All', 'PO-2026-0891', 'PO-2026-0894', 'PO-2026-0902', 'PO-2026-0915'].map(po => `<option value="${po}" ${poFlt === po ? 'selected' : ''}>${po === 'All' ? 'Select' : po}</option>`).join('')}
+              </select>
+            </div>
+            <div class="flex items-end">
+              <button type="button" id="csdb-search-btn" class="dt-top-filter-search-btn btn-primary px-5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5 shadow-xs bg-[#00A4B7] hover:bg-[#008F9F] text-white transition-all cursor-pointer h-[32px] w-auto">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                <span>Search</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 1: Quantity by SPECIES & Quantity by PLANT -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by SPECIES</h3>
+            </div>
+            <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+              <canvas id="csdb-species-chart"></canvas>
+            </div>
+          </div>
+
+          <div class="lg:col-span-2 bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by PLANT</h3>
+            </div>
+            <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+              <canvas id="csdb-plant-chart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: 3-Column Pie Charts (Category, Variety, PackingType) -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by Category</h3>
+            </div>
+            <div class="h-64 w-full" style="position: relative; height: 256px; width: 100%;">
+              <canvas id="csdb-category-chart"></canvas>
+            </div>
+          </div>
+
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by Variety</h3>
+            </div>
+            <div class="h-64 w-full" style="position: relative; height: 256px; width: 100%;">
+              <canvas id="csdb-variety-chart"></canvas>
+            </div>
+          </div>
+
+          <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+            <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+              <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by PackingType</h3>
+            </div>
+            <div class="h-64 w-full" style="position: relative; height: 256px; width: 100%;">
+              <canvas id="csdb-packing-chart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: Quantity by Group -->
+        <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+          <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+            <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Quantity by Group</h3>
+            <span class="text-[11px] font-semibold text-[#5E6C84]">Count / Grade Distribution</span>
+          </div>
+          <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+            <canvas id="csdb-group-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- Row 4: Store Availability -->
+        <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+          <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+            <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Store Availability</h3>
+            <span class="text-[11px] font-semibold text-[#5E6C84]">Total Racks vs Filled Racks</span>
+          </div>
+          <div class="h-72 w-full" style="position: relative; height: 288px; width: 100%;">
+            <canvas id="csdb-store-availability-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- Row 5: Order Status -->
+        <div class="bg-white border border-[#DFE1E6] rounded-xl p-4 shadow-xs">
+          <div class="flex items-center justify-between pb-3 border-b border-[#F1F5F9] mb-3">
+            <h3 class="text-xs font-bold text-[#172B4D] uppercase tracking-wider">Order Status</h3>
+          </div>
+          ${poFlt === 'All' ? `
+            <div class="py-12 text-center">
+              <div class="flex flex-col items-center justify-center gap-2.5">
+                ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
+                <span class="font-bold text-sm text-[#334155]">No Data Available</span>
+                <span class="text-xs text-[#64748B]">Select a PO Number above and click Search to view Order Status details.</span>
+              </div>
+            </div>
+          ` : `
+            <div class="h-56 max-w-md mx-auto" style="position: relative; height: 224px; width: 100%;">
+              <canvas id="csdb-order-status-chart"></canvas>
+            </div>
+          `}
+        </div>
+      </div>
+    `;
+
+    // Bind Filter Card actions
+    const filterBody = document.getElementById('csdb-filter-body');
+    const toggleBtn = document.getElementById('csdb-toggle-btn');
+    if (toggleBtn && filterBody) {
+      toggleBtn.addEventListener('click', () => {
+        const isHidden = filterBody.classList.toggle('hidden');
+        const icon = toggleBtn.querySelector('svg');
+        if (icon) icon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        toggleBtn.title = isHidden ? 'Show Filter' : 'Hide Filter';
+      });
+    }
+
+    document.getElementById('csdb-search-btn')?.addEventListener('click', () => {
+      const nextFilters = {
+        species: document.getElementById('csdb-flt-species')?.value || 'All',
+        plant: document.getElementById('csdb-flt-plant')?.value || 'All',
+        consignee: document.getElementById('csdb-flt-consignee')?.value || 'All',
+        poNumber: document.getElementById('csdb-flt-po')?.value || 'All'
+      };
+      this.renderColdstoreDashboardView(container, nextFilters);
+      Toast.show('ColdStore DashBoard updated', 'success');
+    });
+
+    document.getElementById('csdb-reset-btn')?.addEventListener('click', () => {
+      this.renderColdstoreDashboardView(container, {});
+      Toast.show('Filters reset', 'info');
+    });
+
+    // Render charts with Chart.js / instant SVG fallback
+    const renderCsdbCharts = (attempt = 0) => {
+      if (!document.getElementById('csdb-species-chart')) return;
+      if (typeof window.Chart === 'undefined' && attempt < 2) {
+        setTimeout(() => renderCsdbCharts(attempt + 1), 150);
+        return;
+      }
+      const chartHelper = typeof Charts !== 'undefined' ? Charts : (typeof window !== 'undefined' ? window.Charts : null);
+      if (!chartHelper) return;
+      const safeChart = (fn) => { try { fn(); } catch (err) { console.warn('CSDB chart error:', err); } };
+
+      // 1. Quantity by SPECIES
+      safeChart(() => chartHelper.renderBarChart(
+        'csdb-species-chart',
+        ['VM', 'BT'],
+        [{
+          label: 'Quantity',
+          data: [Math.round(2360000 * scale), Math.round(85000 * scale)],
+          backgroundColor: '#00A4B7',
+          borderRadius: 4,
+          barThickness: 28
+        }],
+        { plugins: { legend: { display: false } } }
+      ));
+
+      // 2. Quantity by PLANT
+      const plantLabels = plantFlt === 'All' ? ['DFL UNIT-6 (JPT-II)'] : [plantFlt];
+      safeChart(() => chartHelper.renderBarChart(
+        'csdb-plant-chart',
+        plantLabels,
+        [{
+          label: 'Quantity',
+          data: [Math.round(2445000 * scale)],
+          backgroundColor: '#00A4B7',
+          borderRadius: 4,
+          barThickness: 90
+        }],
+        { plugins: { legend: { display: false } } }
+      ));
+
+      // 3. Quantity by Category
+      safeChart(() => chartHelper.renderDonutChart(
+        'csdb-category-chart',
+        ['RAW-IQF', 'RAW-BLOCK', 'COOKED-IQF', 'BLANCHED-IQF', 'RAW-SIQF'],
+        [68, 16, 15, 0.6, 0.4],
+        ['#00A4B7', '#006644', '#FF8B00', '#DE350B', '#403294'],
+        { cutout: '0%' }
+      ));
+
+      // 4. Quantity by Variety
+      safeChart(() => chartHelper.renderDonutChart(
+        'csdb-variety-chart',
+        ['PD', 'PDTO', 'HLSO', 'PVPD', 'EZPL', 'PD-BROKEN', 'PVPDTO-RINGS', 'PDTO-SKW', 'BFY PDTO', 'PD-ANTIBIOTICS', 'PD-RED', 'HOSO', 'PV HL', 'DC', 'PVPDTO', 'BROKEN', 'PVPD-SKEWER', 'PDTO-RINGS'],
+        [41.08, 35.2, 13.98, 5.84, 1.89, 1.1, 0.4, 0.15, 0.1, 0.08, 0.04, 0.05, 0.04, 0.02, 0.01, 0.01, 0.005, 0.005],
+        ['#00A4B7', '#006644', '#FF8B00', '#DE350B', '#403294', '#2684FF', '#36B37E', '#FFAB00', '#6554C0', '#00B8D9', '#FF5630', '#5E6C84', '#00875A', '#0284C7', '#998DD9', '#4C9AFF', '#57D9A3', '#FFC400'],
+        { cutout: '0%' }
+      ));
+
+      // 5. Quantity by PackingType
+      safeChart(() => chartHelper.renderDonutChart(
+        'csdb-packing-chart',
+        ['DUMMY', 'MASTER'],
+        [68, 32],
+        ['#00A4B7', '#006644'],
+        { cutout: '0%' }
+      ));
+
+      // 6. Quantity by Group
+      const groupLabels = [
+        'BROKEN', 'DC', '4/6', '6/8', '8/12', '13/15', '16/22', '16/20', '20/30', '20/40', '21/25', '21/30',
+        '26/30', '30/40', '31/40', '31/35', '32/37', '36/40', '40/130', '40/60', '41/45', '41/50', '41/60',
+        '45/51', '45/50', '50/70', '51/60', '56/74', '57/62', '60/80', '60/90', '61/80', '61/70', '71/130',
+        '71/90', '80/120', '80/120 Small Broken', '90/120', '91/110', '100/150', '100/200', '110/130',
+        '111/130', '130/150', '150/200', '200/250', '200/300', '250/300', '300/500'
+      ];
+      const groupVals = [
+        2400, 3100, 1200, 4200, 19500, 108000, 2100, 526000, 3400, 4800, 285000, 5200,
+        184000, 3200, 345000, 21000, 2400, 16200, 4100, 10800, 15200, 204000, 31000,
+        42000, 1900, 64000, 142000, 2800, 3100, 9800, 2200, 2900, 88000, 1800,
+        218000, 8400, 1900, 2100, 44000, 26500, 5800, 9600, 2400, 4800, 22000, 5600, 3400, 2100, 1800
+      ];
+      safeChart(() => chartHelper.renderBarChart(
+        'csdb-group-chart',
+        groupLabels,
+        [{
+          label: 'Quantity',
+          data: groupVals.map(v => Math.round(v * scale)),
+          backgroundColor: '#00A4B7',
+          borderRadius: 3
+        }],
+        {
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#5E6C84', font: { size: 9 }, maxRotation: 45, minRotation: 45 } },
+            y: { grid: { color: '#F1F5F9' } }
+          }
+        }
+      ));
+
+      // 7. Store Availability
+      const csdbBays = [
+        'PND Cs-A', 'PND Cs-B', 'JPT-Cs-A', 'JPT-Cs-B', 'JPT-Cs-C', 'JPT-Cs-D',
+        'DFL U2 B1', 'DFL U2 B2', 'DFL U3 B1', 'DFL U3 B2', 'DFL U3 B3', 'DFL U3 B4', 'DFL U3 B5',
+        'DFL U1 B1', 'DFL U1 B2', 'DFL U1 B3', 'DFL U6-Cs-A', 'DFL U6-Cs-B'
+      ];
+      safeChart(() => chartHelper.renderBarChart(
+        'csdb-store-availability-chart',
+        csdbBays,
+        [
+          { label: 'Total Racks', data: [780, 960, 950, 850, 790, 540, 160, 20, 250, 60, 35, 30, 25, 20, 25, 20, 1520, 1520], backgroundColor: '#00A4B7', borderRadius: 3 },
+          { label: 'Filled Racks', data: [720, 905, 625, 615, 630, 240, 20, 15, 60, 55, 32, 28, 22, 18, 20, 18, 770, 810], backgroundColor: '#006644', borderRadius: 3 }
+        ],
+        {
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#5E6C84', font: { size: 9 }, maxRotation: 45, minRotation: 45 } },
+            y: { grid: { color: '#F1F5F9' } }
+          }
+        }
+      ));
+
+      // 8. Order Status (when PO selected)
+      if (poFlt !== 'All') {
+        safeChart(() => chartHelper.renderDonutChart(
+          'csdb-order-status-chart',
+          ['Completed (45%)', 'Partial (35%)', 'Pending (20%)'],
+          [45, 35, 20],
+          ['#006644', '#FF8B00', '#DE350B'],
+          { cutout: '0%' }
+        ));
+      }
+    };
+    setTimeout(() => renderCsdbCharts(0), 60);
   },
 
   // 2. PRODUCTION - DAILY PRODUCTION

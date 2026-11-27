@@ -268,7 +268,9 @@ export const ADMIN_NAV_HIERARCHY = [
         title: "Dashboard",
         defaultTab: "overview",
         tabs: [
-          { id: "overview", label: "Dashboard", hash: "#/coldstore/dashboard/overview" }
+          { id: "overview", label: "CS Dashboard", hash: "#/coldstore/dashboard/overview" },
+          { id: "cs-dashboard-new", label: "CS Dashboard New", hash: "#/coldstore/dashboard/cs-dashboard-new" },
+          { id: "coldstore-dashboard", label: "ColdStore DashBoard", hash: "#/coldstore/dashboard/coldstore-dashboard" }
         ]
       },
       {

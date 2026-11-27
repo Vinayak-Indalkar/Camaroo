@@ -2060,9 +2060,7 @@ export const PreprocessingView = {
                     <tr>
                       <td colspan="17" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
                         <div class="flex flex-col items-center justify-center gap-2.5">
-                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
-                          </div>
+                          ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                           <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                           <span class="text-xs text-[#64748B]">No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
                         </div>
@@ -2120,9 +2118,7 @@ export const PreprocessingView = {
           <tr>
             <td colspan="17" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
                         <div class="flex flex-col items-center justify-center gap-2.5">
-                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
-                          </div>
+                          ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                           <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                           <span class="text-xs text-[#64748B]">No deheading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
                         </div>
@@ -2591,9 +2587,7 @@ export const PreprocessingView = {
                     <tr>
                       <td colspan="15" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
                         <div class="flex flex-col items-center justify-center gap-2.5">
-                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
-                          </div>
+                          ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                           <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                           <span class="text-xs text-[#64748B]">No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
                         </div>
@@ -2646,9 +2640,7 @@ export const PreprocessingView = {
           <tr>
             <td colspan="15" class="text-center py-12 text-[#6B778C] bg-[#FAFBFC]">
                         <div class="flex flex-col items-center justify-center gap-2.5">
-                          <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                            <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"></path></svg>
-                          </div>
+                          ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                           <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                           <span class="text-xs text-[#64748B]">No grading record added yet. Fill the form above and click <strong>Save</strong> to display here.</span>
                         </div>
@@ -4084,9 +4076,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="12" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify primary details and display arrival bill/lot inspection data.</span>
                       </div>
@@ -4670,9 +4660,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="12" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify primary details and display arrival bill/lot inspection data.</span>
                       </div>
@@ -5648,9 +5636,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="10" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify primary details and display de-heading cutting table lots.</span>
                       </div>
@@ -6178,9 +6164,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="10" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify primary details and display de-heading cutting table lots.</span>
                       </div>
@@ -7231,9 +7215,7 @@ export const PreprocessingView = {
           <tr>
             <td colspan="10" class="text-center py-16 text-[#6B778C]">
               <div class="flex flex-col items-center justify-center gap-2.5">
-                <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                  <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                </div>
+                ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                 <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                 <span class="text-xs text-[#64748B]">There are currently no crate allocation rows in this table. Click "Add Crate Row" to allocate crates.</span>
               </div>
@@ -7584,9 +7566,7 @@ export const PreprocessingView = {
           <tr>
             <td colspan="10" class="text-center py-16 text-[#6B778C]">
               <div class="flex flex-col items-center justify-center gap-2.5">
-                <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                  <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                </div>
+                ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                 <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                 <span class="text-xs text-[#64748B]">There are currently no crate allocation rows in this table. Click "Add Crate Row" to allocate crates.</span>
               </div>
@@ -8455,9 +8435,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="14" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify primary details and display value addition lots.</span>
                       </div>
@@ -9049,9 +9027,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="14" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">There are currently no lots in this table.</span>
                       </div>
@@ -10089,9 +10065,7 @@ export const PreprocessingView = {
                   <tr>
                     <td colspan="11" class="text-center py-16 text-[#6B778C]">
                       <div class="flex flex-col items-center justify-center gap-2.5">
-                        <div class="w-12 h-12 rounded-full bg-[#F4F5F7] border border-[#DFE1E6] flex items-center justify-center">
-                          <svg class="w-6 h-6 text-[#94A3B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/></svg>
-                        </div>
+                        ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(150, 112) : ''}
                         <span class="font-bold text-sm text-[#334155]">No Data Available</span>
                         <span class="text-xs text-[#64748B]">Click "Save" above to verify transfer details and display HON quantity transfer items.</span>
                       </div>

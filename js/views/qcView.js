@@ -2736,7 +2736,10 @@ export const QCView = {
       if (!mbRows || mbRows.length === 0) {
         container.innerHTML = `
           <div class="border-y border-[#DFE1E6] py-8 text-center bg-[#FAFBFC]">
-            <h4 class="text-xs font-bold text-[#172B4D]">No Data Available</h4>
+            <div class="flex flex-col items-center justify-center gap-2">
+              ${typeof window !== 'undefined' && typeof window.renderNoDataSvg === 'function' ? window.renderNoDataSvg(140, 105) : ''}
+              <h4 class="text-xs font-bold text-[#172B4D]">No Data Available</h4>
+            </div>
           </div>
         `;
         return;

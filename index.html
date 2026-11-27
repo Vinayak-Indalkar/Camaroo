@@ -628,7 +628,50 @@
 </head>
 <body class="bg-[#F2F5F9] text-[#0F172A] antialiased overflow-x-hidden min-h-screen">
   <!-- Master Application Mount Point -->
-  <div id="app-root"></div>
+  <div id="app-root">
+    <div style="min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="120" height="120" role="img" aria-label="Animated fish with rising bubbles outline icon">
+        <defs>
+          <clipPath id="bootCircleClip"><circle cx="200" cy="200" r="181.5"/></clipPath>
+          <style><![CDATA[
+            .fish-swim { animation: swimBob 2.2s ease-in-out infinite; transform-origin: 185px 235px; }
+            @keyframes swimBob { 0%, 100% { transform: translate(0px, 0px) rotate(0deg); } 25% { transform: translate(-4px, -9px) rotate(2.2deg); } 50% { transform: translate(0px, -2px) rotate(0deg); } 75% { transform: translate(4px, 7px) rotate(-2.2deg); } }
+            .tail-wag { animation: tailSwish 1.1s ease-in-out infinite; transform-origin: 274px 236px; }
+            @keyframes tailSwish { 0%, 100% { transform: scaleX(1) rotate(0deg); } 25% { transform: scaleX(0.84) rotate(5deg); } 50% { transform: scaleX(1) rotate(0deg); } 75% { transform: scaleX(0.86) rotate(-5deg); } }
+            .pec-fin { animation: finRow 1.1s ease-in-out -0.25s infinite; transform-origin: 160px 245px; }
+            @keyframes finRow { 0%, 100% { transform: rotate(0deg) scaleX(1); } 50% { transform: rotate(-10deg) scaleX(0.92); } }
+            .dorsal-fin { animation: dorsalFlex 1.1s ease-in-out -0.15s infinite; transform-origin: 205px 168px; }
+            @keyframes dorsalFlex { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(4deg); } }
+            .mouth-puff { animation: mouthPulse 2.2s ease-in-out infinite; transform-origin: 54px 236px; }
+            @keyframes mouthPulse { 0%, 100% { transform: scale(1); } 18% { transform: scale(1.12, 1.35); } 34% { transform: scale(1); } }
+            .bubble-1 { animation: bubbleRise 2.4s ease-out 0s infinite; transform-origin: 50px 186px; }
+            .bubble-2 { animation: bubbleRise 2.4s ease-out -1.2s infinite; transform-origin: 50px 186px; }
+            @keyframes bubbleRise { 0% { transform: translate(0px, 14px) scale(0.32); opacity: 0; } 15% { transform: translate(0px, -16px) scale(0.68); opacity: 1; } 52% { transform: translate(42px, -78px) scale(1.06); opacity: 1; } 82% { transform: translate(34px, -130px) scale(1.18); opacity: 0.72; } 100% { transform: translate(46px, -158px) scale(1.28); opacity: 0; } }
+          ]]></style>
+        </defs>
+        <circle cx="200" cy="200" r="184" fill="#f3fbfc" stroke="#00A4B7" stroke-width="5"/>
+        <g clip-path="url(#bootCircleClip)">
+          <g transform="translate(200, 204) scale(0.72) translate(-204, -208)">
+            <g fill="none" stroke="#00A4B7" stroke-width="12">
+              <circle class="bubble-1" cx="50" cy="186" r="18"/>
+              <circle class="bubble-2" cx="50" cy="186" r="18"/>
+            </g>
+            <g class="fish-swim" fill="none" stroke="#00A4B7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+              <path class="dorsal-fin" d="M 152,158 C 160,126 178,120 198,128 C 224,138 248,158 262,175 L 252,188"/>
+              <path d="M 172,300 C 194,310 218,314 228,314 C 237,314 236,300 229,289"/>
+              <path class="tail-wag" d="M 272,200 C 304,200 336,184 360,174 L 322,235 L 348,307 C 322,290 296,277 264,277"/>
+              <path d="M 48,234 C 78,194 114,158 158,159 C 208,160 258,184 276,208 C 288,225 288,252 273,270 C 262,282 240,282 214,292 C 180,305 138,303 102,286 C 76,273 58,252 48,234 Z"/>
+              <path d="M 96,186 C 122,205 133,222 132,240 C 131,257 120,273 98,284"/>
+              <path class="mouth-puff" d="M 49,235 C 58,238 66,240 73,241"/>
+              <circle cx="93" cy="222" r="9" fill="#00A4B7" stroke="none"/>
+              <path class="pec-fin" d="M 159,236 C 178,226 208,222 214,236 C 219,248 214,264 198,266 C 184,268 170,264 159,258"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+      <span style="font-size: 12px; font-weight: 700; color: #5E6C84; letter-spacing: 0.06em; text-transform: uppercase;">Loading Devi Fisheries ERP...</span>
+    </div>
+  </div>
 
   <!-- Boot Module -->
   <script type="module" src="js/app.js"></script>
